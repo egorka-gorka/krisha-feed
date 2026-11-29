@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-11-29T23:52:36+03:00</generation-date>
+  <generation-date>2026-11-29T23:54:39+03:00</generation-date>
   <offer internal-id="20803557">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -27523,6 +27523,60 @@ S квартиры =47м2.
     <built-year>1989</built-year>
     <floor-covering>линолеум</floor-covering>
   </offer>
+  <offer internal-id="1013264266">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1013264266</url>
+    <newobject-id />
+    <last-update-date>2026-11-29T23:53:38+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Потанина, 16</address>
+      <latitude>49.95815909799</latitude>
+      <longitude>82.595810911452</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>24500000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/84/849cd7a3-d1b0-49ec-84ad-b48e0e4f9508/1-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/84/849cd7a3-d1b0-49ec-84ad-b48e0e4f9508/2-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/84/849cd7a3-d1b0-49ec-84ad-b48e0e4f9508/3-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/84/849cd7a3-d1b0-49ec-84ad-b48e0e4f9508/4-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/84/849cd7a3-d1b0-49ec-84ad-b48e0e4f9508/5-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/84/849cd7a3-d1b0-49ec-84ad-b48e0e4f9508/6-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/84/849cd7a3-d1b0-49ec-84ad-b48e0e4f9508/7-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/84/849cd7a3-d1b0-49ec-84ad-b48e0e4f9508/8-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/84/849cd7a3-d1b0-49ec-84ad-b48e0e4f9508/9-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/84/849cd7a3-d1b0-49ec-84ad-b48e0e4f9508/10-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/84/849cd7a3-d1b0-49ec-84ad-b48e0e4f9508/11-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/84/849cd7a3-d1b0-49ec-84ad-b48e0e4f9508/12-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/84/849cd7a3-d1b0-49ec-84ad-b48e0e4f9508/13-full.jpg</image>
+    <description>Есть ТОРГ. Продам 2х ком. квартиру по ул. Потанина, район Студгородок.
+Дом кирпичный. Остается частично мебель и техника. Лоджии имеется.
+Сан. узел раздельный (в кафеле). Входная дверь металлическая. Отличная локация, все необходимое объекты, инфраструктуры в шаговой доступности.
+Подходит под ипотечное кредитование в любом банке.
+Помощь в оформлении ипотеки.</description>
+    <area>
+      <value>48</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <floor>3</floor>
+    <floors-total>5</floors-total>
+    <building-type>кирпичный</building-type>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>1985</built-year>
+  </offer>
   <offer internal-id="1013295543">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -29837,6 +29891,68 @@ S квартиры =47м2.
     <balcony>балкон</balcony>
     <ceiling-height>2.5</ceiling-height>
     <built-year>1979</built-year>
+    <floor-covering>линолеум</floor-covering>
+  </offer>
+  <offer internal-id="1013951259">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1013951259</url>
+    <newobject-id />
+    <last-update-date>2026-11-29T23:54:39+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>30 Гв. Дивизии, 24</address>
+      <latitude>49.961342</latitude>
+      <longitude>82.593569</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>14200000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/4e/4e739cad-7b24-4ef4-92a4-79949edae80d/4-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/4e/4e739cad-7b24-4ef4-92a4-79949edae80d/1-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/4e/4e739cad-7b24-4ef4-92a4-79949edae80d/2-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/4e/4e739cad-7b24-4ef4-92a4-79949edae80d/3-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/4e/4e739cad-7b24-4ef4-92a4-79949edae80d/5-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/4e/4e739cad-7b24-4ef4-92a4-79949edae80d/6-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/4e/4e739cad-7b24-4ef4-92a4-79949edae80d/7-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/4e/4e739cad-7b24-4ef4-92a4-79949edae80d/8-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/4e/4e739cad-7b24-4ef4-92a4-79949edae80d/9-full.jpg</image>
+    <description>Пластиковые окна, не угловая, улучшенная, комнаты изолированы, новая сантехника, счётчики, тихий двор, удобно под коммерцию.
+
+Продается светлая и уютная 1, 5-комнатная квартира общей площадью 35 м², расположенная на 1 этаже 5-этажного панельного дома.
+Преимущества квартиры:
+хороший современный ремонт, не требует вложений;
+отдельная просторная кухня;
+светлая жилая комната;
+раздельный санузел;
+пластиковые окна;
+квартира продается полностью с мебелью — можно сразу заехать и жить;
+чистый подъезд с домофоном;
+спокойные соседи.
+Отличное расположение: Рядом находятся остановки общественного транспорта, магазины, школы, детские сады, университеты, аптеки и все необходимое для комфортной жизни.
+Квартира отлично подойдет как для собственного проживания, так и для сдачи в аренду. Квартира без обременения. Подходит под ипотеку в любом банке.
+Звоните, отвечу на все вопросы. Агентства и риэлторов прошу не беспокоить. Торг возможен при просмотре</description>
+    <area>
+      <value>35</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>1</floor>
+    <floors-total>5</floors-total>
+    <building-type>панельный</building-type>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>1972</built-year>
     <floor-covering>линолеум</floor-covering>
   </offer>
   <offer internal-id="1013982175">

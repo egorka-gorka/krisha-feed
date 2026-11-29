@@ -1,0 +1,13 @@
+{
+  "counts": {
+    "feed.xml": 891,
+    "removed.json": 18
+  },
+  "revision": "d599a7aa9984a3d097176e4481d8b368c7743bedebd46de331e3b0843b95b42c",
+  "schema": 1,
+  "sequence": 1,
+  "sha256": {
+    "feed.xml": "dda33b46573ca326fb4dfd0177e86a5084e836814965b4f428b6ad1ffaa9b173",
+    "removed.json": "7683f393c7dae3ad25a7340dbb8e3b2b1b7e1c3475568f5e6bdc7f3b3f10de4e"
+  }
+}

@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-11-30T02:04:54+03:00</generation-date>
+  <generation-date>2026-11-30T02:10:26+03:00</generation-date>
   <offer internal-id="20803557">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -16824,43 +16824,6 @@ S квартиры =47м2.
     <balcony>балкон</balcony>
     <built-year>1970</built-year>
     <floor-covering>линолеум</floor-covering>
-  </offer>
-  <offer internal-id="1008120319">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <url>https://krisha.kz/a/show/1008120319</url>
-    <newobject-id />
-    <last-update-date>2026-11-27T19:46:41+03:00</last-update-date>
-    <location>
-      <country>Казахстан</country>
-      <region>Восточно-Казахстанская область</region>
-      <locality-name>Усть-Каменогорск</locality-name>
-      <address>Нуржау, 8</address>
-      <latitude>49.874033089629</latitude>
-      <longitude>82.488878135542</longitude>
-    </location>
-    <sales-agent>
-      <phone />
-      <category>владелец</category>
-      <agency-id />
-      <url />
-    </sales-agent>
-    <price>
-      <value>16000000</value>
-      <currency>KZT</currency>
-    </price>
-    <image>https://alaps-photos-kr.kcdn.kz/webp/1f/1f76ac07-8d0f-4d74-b25b-f512b71b6dbc/1-full.jpg</image>
-    <description>1987 г.п., санузел раздельный, интернет проводной, В экологическом чистом районе! Посёлок Касым Кайсенова</description>
-    <area>
-      <value>68</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>3</rooms>
-    <bathroom-unit>раздельный</bathroom-unit>
-    <floor>5</floor>
-    <floors-total>5</floors-total>
-    <built-year>1987</built-year>
   </offer>
   <offer internal-id="1008210559">
     <type>продажа</type>

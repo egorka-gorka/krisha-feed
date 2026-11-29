@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-11-29T08:39:22+03:00</generation-date>
+  <generation-date>2026-11-29T08:45:30+03:00</generation-date>
   <offer internal-id="47489069">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -9789,6 +9789,58 @@ ____
     <built-year>1984</built-year>
     <floor-covering>линолеум</floor-covering>
   </offer>
+  <offer internal-id="1004064945">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1004064945</url>
+    <newobject-id />
+    <last-update-date>2026-11-29T08:41:25+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Пр. Есенберлина, 6</address>
+      <latitude>49.892726</latitude>
+      <longitude>82.596003</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>28000000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/a8/a8846f50-8059-4c1e-91d8-53a87009ff1b/1-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/a8/a8846f50-8059-4c1e-91d8-53a87009ff1b/2-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/a8/a8846f50-8059-4c1e-91d8-53a87009ff1b/3-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/a8/a8846f50-8059-4c1e-91d8-53a87009ff1b/4-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/a8/a8846f50-8059-4c1e-91d8-53a87009ff1b/5-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/a8/a8846f50-8059-4c1e-91d8-53a87009ff1b/6-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/a8/a8846f50-8059-4c1e-91d8-53a87009ff1b/7-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/a8/a8846f50-8059-4c1e-91d8-53a87009ff1b/8-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/a8/a8846f50-8059-4c1e-91d8-53a87009ff1b/9-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/a8/a8846f50-8059-4c1e-91d8-53a87009ff1b/10-full.jpg</image>
+    <description>Продаётся светлая и уютная 2-комнатная квартира общей площадью 66 м² в отличном районе. Квартира расположена на 4 этаже 9-этажного дома, с удобной планировкой: большая гостиная, спальня, просторная кухня и застеклённый балкон с красивым видом на проспект.
+Сделан косметический ремонт. Дом тёплый, с чистым подъездом и доброжелательными соседями. Развитая инфраструктура: рядом школа, детский сад, магазины, аптеки и остановки общественного транспорта.
+Документы в порядке, готовы к сделке!</description>
+    <area>
+      <value>63.6</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>4</floor>
+    <floors-total>9</floors-total>
+    <building-type>монолит</building-type>
+    <balcony>лоджия</balcony>
+    <ceiling-height>2.7</ceiling-height>
+    <built-year>2015</built-year>
+    <floor-covering>линолеум</floor-covering>
+  </offer>
   <offer internal-id="1004101597">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -14030,6 +14082,50 @@ ____
     <floors-total>9</floors-total>
     <built-year>1980</built-year>
     <floor-covering>линолеум</floor-covering>
+  </offer>
+  <offer internal-id="1009997656">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1009997656</url>
+    <newobject-id />
+    <last-update-date>2026-11-29T08:42:26+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>кабанбайбатыра, 156</address>
+      <latitude>49.953976</latitude>
+      <longitude>82.627875</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>18000000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/9d/9d8b82a2-80d0-420b-8ec0-7ab1091fb1b0/9-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/9d/9d8b82a2-80d0-420b-8ec0-7ab1091fb1b0/10-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/9d/9d8b82a2-80d0-420b-8ec0-7ab1091fb1b0/11-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/9d/9d8b82a2-80d0-420b-8ec0-7ab1091fb1b0/12-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/9d/9d8b82a2-80d0-420b-8ec0-7ab1091fb1b0/13-full.jpg</image>
+    <description>кирпичный дом, 1970 г.п., потолки 2.5м., санузел совмещенный, меблирована частично</description>
+    <area>
+      <value>33</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <bathroom-unit>совмещенный</bathroom-unit>
+    <floor>6</floor>
+    <floors-total>9</floors-total>
+    <building-type>кирпичный</building-type>
+    <balcony>лоджия</balcony>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>1970</built-year>
   </offer>
   <offer internal-id="1010010529">
     <type>продажа</type>
@@ -18471,6 +18567,59 @@ ____
     <balcony>балкон</balcony>
     <ceiling-height>2.5</ceiling-height>
     <built-year>2015</built-year>
+    <floor-covering>линолеум</floor-covering>
+  </offer>
+  <offer internal-id="1012585007">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1012585007</url>
+    <newobject-id />
+    <last-update-date>2026-11-29T08:43:27+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Мызы</address>
+      <latitude>49.957842</latitude>
+      <longitude>82.641925</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>22000000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/53/535bd6f9-6508-4838-9999-dac551dce288/1-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/53/535bd6f9-6508-4838-9999-dac551dce288/2-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/53/535bd6f9-6508-4838-9999-dac551dce288/3-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/53/535bd6f9-6508-4838-9999-dac551dce288/4-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/53/535bd6f9-6508-4838-9999-dac551dce288/5-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/53/535bd6f9-6508-4838-9999-dac551dce288/6-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/53/535bd6f9-6508-4838-9999-dac551dce288/7-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/53/535bd6f9-6508-4838-9999-dac551dce288/8-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/53/535bd6f9-6508-4838-9999-dac551dce288/9-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/53/535bd6f9-6508-4838-9999-dac551dce288/10-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/53/535bd6f9-6508-4838-9999-dac551dce288/11-full.jpg</image>
+    <description>Пластиковые окна, кладовка, счётчики.
+
+Продается 4х комнатная квартира по улицы мызы. Окна пластиковые, балкон застеклён, кладовка имеется встроенная в зале. Квартира светлая, ухоженная, остаётся кухонный гарнитур, пианино. во всей квартире на полах линолеум кроме 1 комнаты в спальне. все потолки вытянуты, стены ровные наклеены хорошие обои, квартира расположена на 5 этаже. Рядом есть магазины, ресторан, кафе, больницы по Бурова, детская стоматология, 4, 35 школы, зелёный рынок, оптовка мызы, зелёный рынок в 5ти минутах ходьбы, строительные магазины, ука вокзал, остановки автобусов и трамвайные. Все находиться в шаговой доступности. Рассмотрю варианты обмена на 2х комнатную квартиру с улучшенной планировкой без доплаты. РИЭЛТОРОВ ПРОСЬБА НЕ БЕСПОКОИТЬ.</description>
+    <area>
+      <value>60.2</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>4</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>5</floor>
+    <floors-total>5</floors-total>
+    <building-type>панельный</building-type>
+    <balcony>балкон</balcony>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>1970</built-year>
     <floor-covering>линолеум</floor-covering>
   </offer>
   <offer internal-id="1012592400">
@@ -28762,6 +28911,56 @@ ____
     <building-name>Riviera Residence</building-name>
     <floor-covering>ламинат</floor-covering>
   </offer>
+  <offer internal-id="1015889748">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1015889748</url>
+    <newobject-id />
+    <last-update-date>2026-11-29T08:44:28+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Аль-Фараби, 6</address>
+      <latitude>49.886093</latitude>
+      <longitude>82.617563</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>29500000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/06/0689b882-00f4-4218-ae69-bffb3d7247f8/1-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/06/0689b882-00f4-4218-ae69-bffb3d7247f8/2-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/06/0689b882-00f4-4218-ae69-bffb3d7247f8/3-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/06/0689b882-00f4-4218-ae69-bffb3d7247f8/4-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/06/0689b882-00f4-4218-ae69-bffb3d7247f8/5-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/06/0689b882-00f4-4218-ae69-bffb3d7247f8/6-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/06/0689b882-00f4-4218-ae69-bffb3d7247f8/7-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/06/0689b882-00f4-4218-ae69-bffb3d7247f8/8-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/06/0689b882-00f4-4218-ae69-bffb3d7247f8/9-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/06/0689b882-00f4-4218-ae69-bffb3d7247f8/10-full.jpg</image>
+    <description>Продам тёплую и просторную 2-комнатную квартиру. Не угловая, отличный этаж. Всё наполнение абсолютно новое (мебель, бытовая техника, ковры и шторы куплены 3 месяца назад) - всё остаётся! Отличный район: школы, сады, магазины и аптеки у дома. Продаём в связи с покупкой квартиры побольше</description>
+    <area>
+      <value>67</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>2</floor>
+    <floors-total>9</floors-total>
+    <building-type>монолит</building-type>
+    <balcony>лоджия</balcony>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>2022</built-year>
+    <floor-covering>линолеум</floor-covering>
+  </offer>
   <offer internal-id="1015912981">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -32359,6 +32558,82 @@ ____
     <balcony>балкон</balcony>
     <ceiling-height>2.7</ceiling-height>
     <built-year>2020</built-year>
+  </offer>
+  <offer internal-id="1016491857">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1016491857</url>
+    <newobject-id />
+    <last-update-date>2026-11-29T08:45:30+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Севастопольская, 20</address>
+      <latitude>49.96592</latitude>
+      <longitude>82.583831</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>34000000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/38/380d61d0-d4a6-4a7f-87af-6975e9091472/1-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/38/380d61d0-d4a6-4a7f-87af-6975e9091472/2-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/38/380d61d0-d4a6-4a7f-87af-6975e9091472/3-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/38/380d61d0-d4a6-4a7f-87af-6975e9091472/4-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/38/380d61d0-d4a6-4a7f-87af-6975e9091472/5-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/38/380d61d0-d4a6-4a7f-87af-6975e9091472/6-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/38/380d61d0-d4a6-4a7f-87af-6975e9091472/7-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/38/380d61d0-d4a6-4a7f-87af-6975e9091472/8-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/38/380d61d0-d4a6-4a7f-87af-6975e9091472/9-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/38/380d61d0-d4a6-4a7f-87af-6975e9091472/10-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/38/380d61d0-d4a6-4a7f-87af-6975e9091472/11-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/38/380d61d0-d4a6-4a7f-87af-6975e9091472/12-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/38/380d61d0-d4a6-4a7f-87af-6975e9091472/13-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/38/380d61d0-d4a6-4a7f-87af-6975e9091472/14-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/38/380d61d0-d4a6-4a7f-87af-6975e9091472/15-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/38/380d61d0-d4a6-4a7f-87af-6975e9091472/16-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/38/380d61d0-d4a6-4a7f-87af-6975e9091472/17-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/38/380d61d0-d4a6-4a7f-87af-6975e9091472/18-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/38/380d61d0-d4a6-4a7f-87af-6975e9091472/19-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/38/380d61d0-d4a6-4a7f-87af-6975e9091472/20-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/38/380d61d0-d4a6-4a7f-87af-6975e9091472/21-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/38/380d61d0-d4a6-4a7f-87af-6975e9091472/22-full.jpg</image>
+    <description>Пластиковые окна, не угловая, улучшенная, комнаты изолированы, встроенная кухня, новая сантехника, кладовка, счётчики, тихий двор.
+
+Продается 4-х комнатная квартира от собственников.
+Цена: 34 000 000 т (небольшой торг) квартира уютная теплая
+не угловая, полностью новая сантехника, пластиковые окна, свежий ремонт.
+Продается полностью оборудованной. Установлена качественная новая бытовая техника и мебель.
+Никаких дополнительных вложений, заходи и живи.
+Золотая середина — самый востребованный и удобный вариант.
+в шаговой доступности: школы IT лицей, 15 школа, несколько топовых садиков города, университеты, колледжи, рынок, автомагазины, заправки.
+самое важное чистый подъезд и тихие соседи. В подъезде 2 квартиры. Тишина и спокойствие обеспечена.
+
+Продажа в связи с переездом в другой город.
+Документы полностью готовы к сделке, залогов и обременений нет. Подходит под все ипотеки.
+
+Риелторов просьба НЕ беспокоить! Звонить только реальным покупателям.
+Сымбат</description>
+    <area>
+      <value>79.4</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>4</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>3</floor>
+    <floors-total>5</floors-total>
+    <building-type>панельный</building-type>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>1979</built-year>
+    <floor-covering>ламинат</floor-covering>
   </offer>
   <offer internal-id="1016495284">
     <type>продажа</type>

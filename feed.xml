@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-11-29T19:28:12+03:00</generation-date>
+  <generation-date>2026-11-29T19:29:37+03:00</generation-date>
   <offer internal-id="30768025">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -49031,6 +49031,74 @@ S квартиры =47м2.
     <floors-total>5</floors-total>
     <built-year>1979</built-year>
   </offer>
+  <offer internal-id="1017496745">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1017496745</url>
+    <newobject-id />
+    <last-update-date>2026-11-29T19:28:55+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Тимирязева, 179Б</address>
+      <latitude>49.964929</latitude>
+      <longitude>82.602776</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>21500000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/30/30ff69dc-df25-4054-9769-d94650c39820/1-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/30/30ff69dc-df25-4054-9769-d94650c39820/2-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/30/30ff69dc-df25-4054-9769-d94650c39820/3-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/30/30ff69dc-df25-4054-9769-d94650c39820/4-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/30/30ff69dc-df25-4054-9769-d94650c39820/5-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/30/30ff69dc-df25-4054-9769-d94650c39820/6-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/30/30ff69dc-df25-4054-9769-d94650c39820/7-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/30/30ff69dc-df25-4054-9769-d94650c39820/8-full.jpg</image>
+    <description>Продаётся светлая и уютная двухкомнатная квартира общей площадью 57, 6 м², расположенная на 5 этаже 5-этажного панельного дома 1971 года постройки.
+
+Квартира получилась в результате перепланировки из четырёхкомнатной, благодаря чему пространство стало более просторным и функциональным. Перепланировка узаконена.
+
+Преимущества квартиры и расположения:
+
+Тихий и спокойный двор.
+
+Большое количество парковочных мест.
+
+В шаговой доступности школы и детские сады.
+
+Рядом школа-лицей №11, школы №34 и №20.
+
+Удобное расположение для семей с детьми.
+
+Квартира подходит под ипотеку.
+
+Отличный вариант для тех, кто ищет комфортное жильё в спокойном районе с развитой инфраструктурой.
+
+Звоните, пишите, приходите на просмотр! Торг</description>
+    <area>
+      <value>57.6</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <bathroom-unit>совмещенный</bathroom-unit>
+    <floor>5</floor>
+    <floors-total>5</floors-total>
+    <building-type>панельный</building-type>
+    <balcony>балкон</balcony>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>1972</built-year>
+    <floor-covering>ламинат</floor-covering>
+  </offer>
   <offer internal-id="1017501856">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -52720,6 +52788,49 @@ S квартиры =47м2.
     <built-year>2011</built-year>
     <building-name>Эксклюзив</building-name>
     <floor-covering>ламинат</floor-covering>
+  </offer>
+  <offer internal-id="1017673720">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1017673720</url>
+    <newobject-id />
+    <last-update-date>2026-11-29T19:29:37+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Островского</address>
+      <latitude>49.892355</latitude>
+      <longitude>82.692779</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>11200000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/d4/d4fad1a0-24d6-4cfb-a94f-9f40b02ba110/1-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/d4/d4fad1a0-24d6-4cfb-a94f-9f40b02ba110/2-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/d4/d4fad1a0-24d6-4cfb-a94f-9f40b02ba110/3-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/d4/d4fad1a0-24d6-4cfb-a94f-9f40b02ba110/4-full.jpg</image>
+    <description>кирпичный дом, 2006 г.п., состояние: не новый, но аккуратный ремонт, потолки 2.6м., санузел раздельный, меблирована частично, Продам квартиру на Аблакетка. Рассматриваю обмены на машины</description>
+    <area>
+      <value>47</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>1</floor>
+    <floors-total>3</floors-total>
+    <building-type>кирпичный</building-type>
+    <ceiling-height>2.6</ceiling-height>
+    <built-year>2006</built-year>
+    <floor-covering>линолеум</floor-covering>
   </offer>
   <offer internal-id="1017675050">
     <type>продажа</type>

@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-11-30T07:53:46+03:00</generation-date>
+  <generation-date>2026-11-30T07:58:54+03:00</generation-date>
   <offer internal-id="20803557">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -63,7 +63,7 @@
     <category>квартира</category>
     <url>https://krisha.kz/a/show/28281586</url>
     <newobject-id />
-    <last-update-date>2026-11-30T03:57:47+03:00</last-update-date>
+    <last-update-date>2026-11-30T07:55:49+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -474,7 +474,7 @@
     <category>квартира</category>
     <url>https://krisha.kz/a/show/661511374</url>
     <newobject-id />
-    <last-update-date>2026-11-30T03:58:49+03:00</last-update-date>
+    <last-update-date>2026-11-30T07:55:49+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -942,7 +942,7 @@
     <category>квартира</category>
     <url>https://krisha.kz/a/show/670830956</url>
     <newobject-id />
-    <last-update-date>2026-11-30T03:59:51+03:00</last-update-date>
+    <last-update-date>2026-11-30T07:55:49+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -3039,7 +3039,7 @@
     <category>квартира</category>
     <url>https://krisha.kz/a/show/679831543</url>
     <newobject-id />
-    <last-update-date>2026-11-30T04:00:52+03:00</last-update-date>
+    <last-update-date>2026-11-30T07:56:51+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -3637,7 +3637,7 @@ Cчётчики горячей и холодной воды.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/685840403</url>
     <newobject-id />
-    <last-update-date>2026-11-30T03:54:43+03:00</last-update-date>
+    <last-update-date>2026-11-30T07:57:53+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -4097,6 +4097,52 @@ Cчётчики горячей и холодной воды.
     <balcony>лоджия</balcony>
     <built-year>2017</built-year>
     <floor-covering>ламинат</floor-covering>
+  </offer>
+  <offer internal-id="688158715">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/688158715</url>
+    <newobject-id />
+    <last-update-date>2026-11-30T07:58:54+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Шаяхметова, 21</address>
+      <latitude>50.024582</latitude>
+      <longitude>82.729636</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>12000000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://astps-photos-kr.kcdn.kz/webp/38/382fdadd-7ff1-4251-b520-e19346ee4a28/15-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/38/382fdadd-7ff1-4251-b520-e19346ee4a28/16-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/38/382fdadd-7ff1-4251-b520-e19346ee4a28/17-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/38/382fdadd-7ff1-4251-b520-e19346ee4a28/18-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/38/382fdadd-7ff1-4251-b520-e19346ee4a28/19-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/38/382fdadd-7ff1-4251-b520-e19346ee4a28/20-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/38/382fdadd-7ff1-4251-b520-e19346ee4a28/21-full.jpg</image>
+    <description>панельный дом, 1990 г.п., состояние: свежий ремонт, потолки 2.5м., санузел совмещенный, интернет оптика, Продам квартиру в Новой Согре, Шаяхметова 21 на 1 этаже. Квартира после ремонта, новая кухня, ванная, трубы все заменены в 2024 году, если с бытовой техникой и мебелью торга нет</description>
+    <area>
+      <value>33</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <bathroom-unit>совмещенный</bathroom-unit>
+    <floor>1</floor>
+    <floors-total>6</floors-total>
+    <building-type>панельный</building-type>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>1990</built-year>
+    <floor-covering>линолеум</floor-covering>
   </offer>
   <offer internal-id="688319785">
     <type>продажа</type>
@@ -5033,7 +5079,7 @@ Cчётчики горячей и холодной воды.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/691154644</url>
     <newobject-id />
-    <last-update-date>2026-11-30T03:54:43+03:00</last-update-date>
+    <last-update-date>2026-11-30T07:57:53+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -11927,7 +11973,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1001657408</url>
     <newobject-id />
-    <last-update-date>2026-11-30T04:03:04+03:00</last-update-date>
+    <last-update-date>2026-11-30T07:55:49+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -14369,7 +14415,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1004943046</url>
     <newobject-id />
-    <last-update-date>2026-11-30T03:53:42+03:00</last-update-date>
+    <last-update-date>2026-11-30T07:56:51+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -15350,7 +15396,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1006137989</url>
     <newobject-id />
-    <last-update-date>2026-11-30T03:54:43+03:00</last-update-date>
+    <last-update-date>2026-11-30T07:57:53+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -16193,7 +16239,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1007167701</url>
     <newobject-id />
-    <last-update-date>2026-11-30T04:04:05+03:00</last-update-date>
+    <last-update-date>2026-11-30T07:56:51+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -18173,7 +18219,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1008877440</url>
     <newobject-id />
-    <last-update-date>2026-11-30T04:05:07+03:00</last-update-date>
+    <last-update-date>2026-11-30T07:56:51+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -21155,7 +21201,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1010651692</url>
     <newobject-id />
-    <last-update-date>2026-11-30T04:06:08+03:00</last-update-date>
+    <last-update-date>2026-11-30T07:55:49+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -22146,7 +22192,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1011129621</url>
     <newobject-id />
-    <last-update-date>2026-11-30T03:53:42+03:00</last-update-date>
+    <last-update-date>2026-11-30T07:56:51+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -25204,7 +25250,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1012287523</url>
     <newobject-id />
-    <last-update-date>2026-11-30T04:07:10+03:00</last-update-date>
+    <last-update-date>2026-11-30T07:55:49+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -25370,7 +25416,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1012341788</url>
     <newobject-id />
-    <last-update-date>2026-11-30T03:53:42+03:00</last-update-date>
+    <last-update-date>2026-11-30T07:56:51+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -25678,7 +25724,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1012452293</url>
     <newobject-id />
-    <last-update-date>2026-11-30T04:08:11+03:00</last-update-date>
+    <last-update-date>2026-11-30T07:55:49+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -26632,7 +26678,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1012760730</url>
     <newobject-id />
-    <last-update-date>2026-11-30T03:53:42+03:00</last-update-date>
+    <last-update-date>2026-11-30T07:56:51+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -27088,7 +27134,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1012886040</url>
     <newobject-id />
-    <last-update-date>2026-11-30T03:54:43+03:00</last-update-date>
+    <last-update-date>2026-11-30T07:57:53+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -27819,7 +27865,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1013174761</url>
     <newobject-id />
-    <last-update-date>2026-11-30T03:54:43+03:00</last-update-date>
+    <last-update-date>2026-11-30T07:57:53+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -27894,7 +27940,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1013213967</url>
     <newobject-id />
-    <last-update-date>2026-11-30T03:53:42+03:00</last-update-date>
+    <last-update-date>2026-11-30T07:57:53+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -28055,7 +28101,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1013264266</url>
     <newobject-id />
-    <last-update-date>2026-11-30T03:54:43+03:00</last-update-date>
+    <last-update-date>2026-11-30T07:57:53+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -29476,7 +29522,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1013705194</url>
     <newobject-id />
-    <last-update-date>2026-11-30T04:09:13+03:00</last-update-date>
+    <last-update-date>2026-11-30T07:56:51+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -30497,7 +30543,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1013951259</url>
     <newobject-id />
-    <last-update-date>2026-11-30T03:54:43+03:00</last-update-date>
+    <last-update-date>2026-11-30T07:57:53+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -32062,7 +32108,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1014354528</url>
     <newobject-id />
-    <last-update-date>2026-11-30T03:53:42+03:00</last-update-date>
+    <last-update-date>2026-11-30T07:56:51+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -32364,7 +32410,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1014400166</url>
     <newobject-id />
-    <last-update-date>2026-11-30T04:12:29+03:00</last-update-date>
+    <last-update-date>2026-11-30T07:56:51+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -34288,7 +34334,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1014834291</url>
     <newobject-id />
-    <last-update-date>2026-11-30T03:53:42+03:00</last-update-date>
+    <last-update-date>2026-11-30T07:56:51+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -37360,7 +37406,7 @@ Hap, City Centr, ТЦ «Центр», «Ивушка», Arzan City, City Food, �
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1015363469</url>
     <newobject-id />
-    <last-update-date>2026-11-30T04:10:26+03:00</last-update-date>
+    <last-update-date>2026-11-30T07:55:49+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -38424,7 +38470,7 @@ Hap, City Centr, ТЦ «Центр», «Ивушка», Arzan City, City Food, �
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1015535705</url>
     <newobject-id />
-    <last-update-date>2026-11-30T03:53:42+03:00</last-update-date>
+    <last-update-date>2026-11-30T07:56:51+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -40360,7 +40406,7 @@ Hap, City Centr, ТЦ «Центр», «Ивушка», Arzan City, City Food, �
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1015844051</url>
     <newobject-id />
-    <last-update-date>2026-11-30T03:54:43+03:00</last-update-date>
+    <last-update-date>2026-11-30T07:57:53+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -40692,7 +40738,7 @@ Hap, City Centr, ТЦ «Центр», «Ивушка», Arzan City, City Food, �
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1015897379</url>
     <newobject-id />
-    <last-update-date>2026-11-30T03:53:42+03:00</last-update-date>
+    <last-update-date>2026-11-30T07:56:51+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -42247,7 +42293,7 @@ Hap, City Centr, ТЦ «Центр», «Ивушка», Arzan City, City Food, �
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1016085094</url>
     <newobject-id />
-    <last-update-date>2026-11-30T03:54:43+03:00</last-update-date>
+    <last-update-date>2026-11-30T07:57:53+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -42641,7 +42687,7 @@ Hap, City Centr, ТЦ «Центр», «Ивушка», Arzan City, City Food, �
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1016103401</url>
     <newobject-id />
-    <last-update-date>2026-11-30T03:54:43+03:00</last-update-date>
+    <last-update-date>2026-11-30T07:57:53+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -43283,7 +43329,7 @@ Hap, City Centr, ТЦ «Центр», «Ивушка», Arzan City, City Food, �
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1016185632</url>
     <newobject-id />
-    <last-update-date>2026-11-30T03:53:42+03:00</last-update-date>
+    <last-update-date>2026-11-30T07:56:51+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -48171,7 +48217,7 @@ Hap, City Centr, ТЦ «Центр», «Ивушка», Arzan City, City Food, �
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1016796121</url>
     <newobject-id />
-    <last-update-date>2026-11-30T03:53:42+03:00</last-update-date>
+    <last-update-date>2026-11-30T07:56:51+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -49215,7 +49261,7 @@ Hap, City Centr, ТЦ «Центр», «Ивушка», Arzan City, City Food, �
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1016903312</url>
     <newobject-id />
-    <last-update-date>2026-11-30T03:53:42+03:00</last-update-date>
+    <last-update-date>2026-11-30T07:57:53+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -49519,7 +49565,7 @@ Hap, City Centr, ТЦ «Центр», «Ивушка», Arzan City, City Food, �
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1016950012</url>
     <newobject-id />
-    <last-update-date>2026-11-30T03:54:43+03:00</last-update-date>
+    <last-update-date>2026-11-30T07:57:53+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -50765,7 +50811,7 @@ Hap, City Centr, ТЦ «Центр», «Ивушка», Arzan City, City Food, �
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1017056281</url>
     <newobject-id />
-    <last-update-date>2026-11-30T03:53:42+03:00</last-update-date>
+    <last-update-date>2026-11-30T07:56:51+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -52848,7 +52894,7 @@ Hap, City Centr, ТЦ «Центр», «Ивушка», Arzan City, City Food, �
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1017245559</url>
     <newobject-id />
-    <last-update-date>2026-11-30T04:13:30+03:00</last-update-date>
+    <last-update-date>2026-11-30T07:57:53+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -53068,7 +53114,7 @@ Hap, City Centr, ТЦ «Центр», «Ивушка», Arzan City, City Food, �
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1017258836</url>
     <newobject-id />
-    <last-update-date>2026-11-30T03:53:42+03:00</last-update-date>
+    <last-update-date>2026-11-30T07:56:51+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -53142,7 +53188,7 @@ Hap, City Centr, ТЦ «Центр», «Ивушка», Arzan City, City Food, �
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1017260046</url>
     <newobject-id />
-    <last-update-date>2026-11-30T03:53:42+03:00</last-update-date>
+    <last-update-date>2026-11-30T07:56:51+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -54984,7 +55030,7 @@ Hap, City Centr, ТЦ «Центр», «Ивушка», Arzan City, City Food, �
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1017444960</url>
     <newobject-id />
-    <last-update-date>2026-11-30T03:54:43+03:00</last-update-date>
+    <last-update-date>2026-11-30T07:57:53+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -55163,7 +55209,7 @@ Hap, City Centr, ТЦ «Центр», «Ивушка», Arzan City, City Food, �
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1017451983</url>
     <newobject-id />
-    <last-update-date>2026-11-30T03:54:43+03:00</last-update-date>
+    <last-update-date>2026-11-30T07:57:53+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>

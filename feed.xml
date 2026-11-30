@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-01T01:25:45+03:00</generation-date>
+  <generation-date>2026-12-01T01:30:52+03:00</generation-date>
   <offer internal-id="20803557">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -3382,6 +3382,46 @@
     <built-year>1991</built-year>
     <floor-covering>линолеум</floor-covering>
   </offer>
+  <offer internal-id="679997256">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/679997256</url>
+    <newobject-id />
+    <last-update-date>2026-12-01T01:26:47+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Потанина, 19</address>
+      <latitude>49.95852</latitude>
+      <longitude>82.602857</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>14000000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/d7/d7c6cb63-0c0c-48ab-9e56-8e51d10368e4/2-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/d7/d7c6cb63-0c0c-48ab-9e56-8e51d10368e4/3-full.jpg</image>
+    <description>кирпичный дом, 1962 г.п., состояние: свежий ремонт, санузел совмещенный, телефон: нет, Пластиковые окна. Выходная дверь новая</description>
+    <area>
+      <value>31.77</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <bathroom-unit>совмещенный</bathroom-unit>
+    <floor>2</floor>
+    <floors-total>5</floors-total>
+    <building-type>кирпичный</building-type>
+    <balcony>балкон</balcony>
+    <built-year>1962</built-year>
+  </offer>
   <offer internal-id="680117514">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -4239,6 +4279,60 @@ Cчётчики горячей и холодной воды.
     <building-type>кирпичный</building-type>
     <balcony>лоджия</balcony>
     <built-year>1990</built-year>
+  </offer>
+  <offer internal-id="685526361">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/685526361</url>
+    <newobject-id />
+    <last-update-date>2026-12-01T01:27:48+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Жибек Жолы</address>
+      <latitude>49.929702061135</latitude>
+      <longitude>82.615927154499</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>23000000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/0f/0fb030cb-6bdd-4aca-9167-711005f6c750/19-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/0f/0fb030cb-6bdd-4aca-9167-711005f6c750/3-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/0f/0fb030cb-6bdd-4aca-9167-711005f6c750/4-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/0f/0fb030cb-6bdd-4aca-9167-711005f6c750/8-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/0f/0fb030cb-6bdd-4aca-9167-711005f6c750/10-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/0f/0fb030cb-6bdd-4aca-9167-711005f6c750/7-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/0f/0fb030cb-6bdd-4aca-9167-711005f6c750/9-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/0f/0fb030cb-6bdd-4aca-9167-711005f6c750/11-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/0f/0fb030cb-6bdd-4aca-9167-711005f6c750/16-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/0f/0fb030cb-6bdd-4aca-9167-711005f6c750/12-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/0f/0fb030cb-6bdd-4aca-9167-711005f6c750/13-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/0f/0fb030cb-6bdd-4aca-9167-711005f6c750/14-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/0f/0fb030cb-6bdd-4aca-9167-711005f6c750/15-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/0f/0fb030cb-6bdd-4aca-9167-711005f6c750/17-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/0f/0fb030cb-6bdd-4aca-9167-711005f6c750/20-full.jpg</image>
+    <description>жил. комплекс Ertis City, монолитный дом, 2018 г.п., состояние: свежий ремонт, потолки 2.7м., санузел 2 с/у и более, телефон: отдельный, интернет оптика, меблирована полностью, Продам 1.5 комн. квартиру с застекленными лоджиями. Квартира без долгов и обременений, подходит в ипотеку во всех банках</description>
+    <area>
+      <value>46</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <floor>4</floor>
+    <floors-total>9</floors-total>
+    <building-type>монолит</building-type>
+    <ceiling-height>2.7</ceiling-height>
+    <built-year>2018</built-year>
+    <building-name>Ertis City</building-name>
+    <floor-covering>ламинат</floor-covering>
   </offer>
   <offer internal-id="685638983">
     <type>продажа</type>
@@ -8557,6 +8651,52 @@ Cчётчики горячей и холодной воды.
     <building-name>Рахат</building-name>
     <floor-covering>ламинат</floor-covering>
   </offer>
+  <offer internal-id="696117635">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/696117635</url>
+    <newobject-id />
+    <last-update-date>2026-12-01T01:28:49+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Жибек Жолы</address>
+      <latitude>49.930149634621</latitude>
+      <longitude>82.613979136075</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>26000000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/c0/c0373ea7-1641-4dab-836b-a816b47247bb/18-full.jpg</image>
+    <description>Пластиковые окна, не угловая, улучшенная, комнаты изолированы, встроенная кухня, новая сантехника, кладовка, счётчики, тихий двор, кондиционер.
+
+Продадим светлую, теплую, конфортабельную 1.5 комн. квартиру с двумя застекленными лоджиями. Квартира без обременений, можно в ипотеку.
+Продаем в связи с расширением жилплощади, все что есть в квартире полностью остаётся новым хозяевам, мебель и бытовая техника, заезжай и живи в этот же день.
+Квартира находится в самом удобном расположение города, 3 минуты и через мост уже в городе. Огромная парковка, выход сразу за домом в левобережный парк и мечеть. Отличная детская площадка, дружелюбные соседи, Магнум в двух шагах.
+Подойдет для молодых семей которые ценят комфорт и уют. Торг, риелторов не беспокоить. Рассмотрю варианты обмена на 2-х комн. в нашем районе или за драм. театром с нашей доплатой</description>
+    <area>
+      <value>42</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>4</floor>
+    <floors-total>9</floors-total>
+    <building-type>монолит</building-type>
+    <ceiling-height>2.7</ceiling-height>
+    <built-year>2018</built-year>
+    <building-name>Ertis City</building-name>
+    <floor-covering>ламинат</floor-covering>
+  </offer>
   <offer internal-id="696209265">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -8906,6 +9046,53 @@ ____
     <built-year>1982</built-year>
     <floor-covering>линолеум</floor-covering>
   </offer>
+  <offer internal-id="696782958">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/696782958</url>
+    <newobject-id />
+    <last-update-date>2026-12-01T01:29:50+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Жибек Жолы</address>
+      <latitude>49.930271</latitude>
+      <longitude>82.612918</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>26000000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/22/22310407-f76b-4b6c-8198-ae7a2bab3614/18-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/22/22310407-f76b-4b6c-8198-ae7a2bab3614/19-full.jpg</image>
+    <description>Пластиковые окна, не угловая, улучшенная, комнаты изолированы, встроенная кухня, новая сантехника, кладовка, счётчики, тихий двор, кондиционер.
+
+Продадим светлую, теплую, конфортабельную 1.5 комн. квартиру с двумя застекленными лоджиями. Квартира без обременений, можно в ипотеку.
+Продаем в связи с расширением жилплощади, все что есть в квартире полностью остаётся новым хозяевам, мебель и бытовая техника, заезжай и живи в этот же день.
+Квартира находится в самом удобном расположение города, 3 минуты и через мост уже в городе. Огромная парковка, выход сразу за домом в левобережный парк и мечеть. Отличная детская площадка, дружелюбные соседи, Магнум в двух шагах.
+Подойдет для молодых семей которые ценят комфорт и уют. Торг, риелторов не беспокоить. Рассмотрю варианты обмена на 2-х комн. в нашем районе или за драм. театром с нашей доплатой</description>
+    <area>
+      <value>42</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>4</floor>
+    <floors-total>9</floors-total>
+    <building-type>монолит</building-type>
+    <ceiling-height>2.7</ceiling-height>
+    <built-year>2018</built-year>
+    <building-name>Ertis City</building-name>
+    <floor-covering>ламинат</floor-covering>
+  </offer>
   <offer internal-id="696797700">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -9212,6 +9399,48 @@ ____
     <floors-total>5</floors-total>
     <built-year>1961</built-year>
     <floor-covering>линолеум</floor-covering>
+  </offer>
+  <offer internal-id="697543406">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/697543406</url>
+    <newobject-id />
+    <last-update-date>2026-12-01T01:30:52+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Жибек Жолы</address>
+      <latitude>49.92961</latitude>
+      <longitude>82.616</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>26000000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/b7/b7d7597d-22b1-437b-aa4b-2297bb6d2e83/22-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/b7/b7d7597d-22b1-437b-aa4b-2297bb6d2e83/21-full.jpg</image>
+    <description>жил. комплекс Ertis City, монолитный дом, 2018 г.п., состояние: свежий ремонт, потолки 2.7м., санузел раздельный, телефон: отдельный, интернет оптика, меблирована полностью, Продам квартиру 1.5 комн. на 4-ом этаже ЖК ЕртисСити. Без долгов и обременений. Подходит в ипотеку во всех банках!</description>
+    <area>
+      <value>42</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>4</floor>
+    <floors-total>9</floors-total>
+    <building-type>монолит</building-type>
+    <ceiling-height>2.7</ceiling-height>
+    <built-year>2018</built-year>
+    <building-name>Ertis City</building-name>
+    <floor-covering>ламинат</floor-covering>
   </offer>
   <offer internal-id="697696456">
     <type>продажа</type>

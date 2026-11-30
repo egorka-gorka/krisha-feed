@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-11-30T07:58:54+03:00</generation-date>
+  <generation-date>2026-11-30T08:04:02+03:00</generation-date>
   <offer internal-id="20803557">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -18380,6 +18380,55 @@ S квартиры =47м2.
     <built-year>1990</built-year>
     <floor-covering>ламинат</floor-covering>
   </offer>
+  <offer internal-id="1008931569">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1008931569</url>
+    <newobject-id />
+    <last-update-date>2026-11-30T08:00:57+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Шакарима, 4/1</address>
+      <latitude>49.965271</latitude>
+      <longitude>82.626393</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>4500000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://astps-photos-kr.kcdn.kz/webp/f6/f6f6127f-fb6e-4573-912c-e4531c681217/6-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/f6/f6f6127f-fb6e-4573-912c-e4531c681217/7-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/f6/f6f6127f-fb6e-4573-912c-e4531c681217/8-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/f6/f6f6127f-fb6e-4573-912c-e4531c681217/9-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/f6/f6f6127f-fb6e-4573-912c-e4531c681217/10-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/f6/f6f6127f-fb6e-4573-912c-e4531c681217/11-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/f6/f6f6127f-fb6e-4573-912c-e4531c681217/12-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/f6/f6f6127f-fb6e-4573-912c-e4531c681217/13-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/f6/f6f6127f-fb6e-4573-912c-e4531c681217/14-full.jpg</image>
+    <description>панельный дом, 1990 г.п., состояние: не новый, но аккуратный ремонт, потолки 2.5м., санузел раздельный, интернет проводной, меблирована частично, Продам комнату в раионе двд рядом 2магазина 2кафе соседи хорошый тихии по адресу Шакарима 4/1 этаж 5</description>
+    <area>
+      <value>18</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>5</floor>
+    <floors-total>5</floors-total>
+    <building-type>панельный</building-type>
+    <balcony>балкон</balcony>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>1990</built-year>
+    <floor-covering>линолеум</floor-covering>
+  </offer>
   <offer internal-id="1008933442">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -25410,6 +25459,61 @@ S квартиры =47м2.
     <built-year>1989</built-year>
     <floor-covering>линолеум</floor-covering>
   </offer>
+  <offer internal-id="1012338093">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1012338093</url>
+    <newobject-id />
+    <last-update-date>2026-11-30T08:01:59+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Просп. Казыбек би, 19</address>
+      <latitude>49.896537793205</latitude>
+      <longitude>82.616189964253</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>84000000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://astps-photos-kr.kcdn.kz/webp/cf/cf61e12d-309c-4965-b24c-34eb19d13f97/1-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/cf/cf61e12d-309c-4965-b24c-34eb19d13f97/2-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/cf/cf61e12d-309c-4965-b24c-34eb19d13f97/3-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/cf/cf61e12d-309c-4965-b24c-34eb19d13f97/4-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/cf/cf61e12d-309c-4965-b24c-34eb19d13f97/5-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/cf/cf61e12d-309c-4965-b24c-34eb19d13f97/6-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/cf/cf61e12d-309c-4965-b24c-34eb19d13f97/7-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/cf/cf61e12d-309c-4965-b24c-34eb19d13f97/8-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/cf/cf61e12d-309c-4965-b24c-34eb19d13f97/9-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/cf/cf61e12d-309c-4965-b24c-34eb19d13f97/10-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/cf/cf61e12d-309c-4965-b24c-34eb19d13f97/11-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/cf/cf61e12d-309c-4965-b24c-34eb19d13f97/12-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/cf/cf61e12d-309c-4965-b24c-34eb19d13f97/13-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/cf/cf61e12d-309c-4965-b24c-34eb19d13f97/14-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/cf/cf61e12d-309c-4965-b24c-34eb19d13f97/15-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/cf/cf61e12d-309c-4965-b24c-34eb19d13f97/16-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/cf/cf61e12d-309c-4965-b24c-34eb19d13f97/17-full.jpg</image>
+    <description>жил. комплекс DOSTAR-CITY, монолитный дом, 2022 г.п., потолки 3.15м., санузел 2 с/у и более, Продам 4-х комнатную квартиру 180 кв. м. в черновой отделке, свободная планировка, 2 мокрых точки, высокие потолки. Звоните, пишите, отвечу на интересующие Вас вопросы</description>
+    <area>
+      <value>180</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>4</rooms>
+    <floor>2</floor>
+    <floors-total>9</floors-total>
+    <building-type>монолит</building-type>
+    <ceiling-height>3.15</ceiling-height>
+    <built-year>2022</built-year>
+    <building-name>DOSTAR-CITY</building-name>
+  </offer>
   <offer internal-id="1012341788">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -28450,6 +28554,50 @@ S квартиры =47м2.
     <ceiling-height>2.7</ceiling-height>
     <built-year>2015</built-year>
     <floor-covering>ламинат</floor-covering>
+  </offer>
+  <offer internal-id="1013325432">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1013325432</url>
+    <newobject-id />
+    <last-update-date>2026-11-30T08:03:00+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Касыма Кайсенова, 12</address>
+      <latitude>49.944962</latitude>
+      <longitude>82.628612</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>120000000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://astps-photos-kr.kcdn.kz/webp/3d/3dfc5337-3152-4d18-9882-012dfd026193/1-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/3d/3dfc5337-3152-4d18-9882-012dfd026193/2-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/3d/3dfc5337-3152-4d18-9882-012dfd026193/3-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/3d/3dfc5337-3152-4d18-9882-012dfd026193/4-full.jpg</image>
+    <renovation>требует ремонта</renovation>
+    <description>кирпичный дом, 1987 г.п., состояние: требует ремонта, потолки 2.8м., санузел совмещенный, телефон: есть возможность подключения, интернет оптика, Продам трёхкомнатную квартиру 100 кв. м + двухкомнатную квартиру 70 кв. м на одном этаже</description>
+    <area>
+      <value>170</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>5</rooms>
+    <bathroom-unit>совмещенный</bathroom-unit>
+    <floor>9</floor>
+    <floors-total>9</floors-total>
+    <building-type>кирпичный</building-type>
+    <ceiling-height>2.8</ceiling-height>
+    <built-year>1987</built-year>
+    <floor-covering>паркет</floor-covering>
   </offer>
   <offer internal-id="1013327686">
     <type>продажа</type>
@@ -38411,6 +38559,60 @@ Hap, City Centr, ТЦ «Центр», «Ивушка», Arzan City, City Food, �
     <built-year>1988</built-year>
     <floor-covering>линолеум</floor-covering>
   </offer>
+  <offer internal-id="1015523682">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1015523682</url>
+    <newobject-id />
+    <last-update-date>2026-11-30T07:59:56+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Тимирязева, 182</address>
+      <latitude>49.96559</latitude>
+      <longitude>82.600198</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>17500000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://astps-photos-kr.kcdn.kz/webp/4a/4ac188ea-d970-4d3f-a2de-dfdc9bc01bd4/1-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/4a/4ac188ea-d970-4d3f-a2de-dfdc9bc01bd4/2-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/4a/4ac188ea-d970-4d3f-a2de-dfdc9bc01bd4/3-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/4a/4ac188ea-d970-4d3f-a2de-dfdc9bc01bd4/4-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/4a/4ac188ea-d970-4d3f-a2de-dfdc9bc01bd4/5-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/4a/4ac188ea-d970-4d3f-a2de-dfdc9bc01bd4/6-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/4a/4ac188ea-d970-4d3f-a2de-dfdc9bc01bd4/7-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/4a/4ac188ea-d970-4d3f-a2de-dfdc9bc01bd4/8-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/4a/4ac188ea-d970-4d3f-a2de-dfdc9bc01bd4/9-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/4a/4ac188ea-d970-4d3f-a2de-dfdc9bc01bd4/10-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/4a/4ac188ea-d970-4d3f-a2de-dfdc9bc01bd4/11-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/4a/4ac188ea-d970-4d3f-a2de-dfdc9bc01bd4/12-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/4a/4ac188ea-d970-4d3f-a2de-dfdc9bc01bd4/13-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/4a/4ac188ea-d970-4d3f-a2de-dfdc9bc01bd4/14-full.jpg</image>
+    <description>панельный дом, 1964 г.п., состояние: не новый, но аккуратный ремонт, потолки 2.5м., санузел совмещенный, меблирована частично, Квартира теплая, уютная, светлая, не угловая. рядом 2 школы, несколько садиков, магазины аптеки все в шаговой доступности, остановка рядом</description>
+    <area>
+      <value>45</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <bathroom-unit>совмещенный</bathroom-unit>
+    <floor>3</floor>
+    <floors-total>5</floors-total>
+    <building-type>панельный</building-type>
+    <balcony>балкон</balcony>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>1964</built-year>
+    <floor-covering>ламинат</floor-covering>
+  </offer>
   <offer internal-id="1015525620">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -40445,6 +40647,63 @@ Hap, City Centr, ТЦ «Центр», «Ивушка», Arzan City, City Food, �
     <building-type>монолит</building-type>
     <balcony>балкон</balcony>
     <built-year>2019</built-year>
+    <floor-covering>линолеум</floor-covering>
+  </offer>
+  <offer internal-id="1015867975">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1015867975</url>
+    <newobject-id />
+    <last-update-date>2026-11-30T08:04:02+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Жастар, 39</address>
+      <latitude>49.907569</latitude>
+      <longitude>82.612963</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>25000000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://astps-photos-kr.kcdn.kz/webp/12/121e9da2-e4a4-4797-b94e-11d695ca69c6/1-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/12/121e9da2-e4a4-4797-b94e-11d695ca69c6/2-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/12/121e9da2-e4a4-4797-b94e-11d695ca69c6/3-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/12/121e9da2-e4a4-4797-b94e-11d695ca69c6/4-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/12/121e9da2-e4a4-4797-b94e-11d695ca69c6/5-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/12/121e9da2-e4a4-4797-b94e-11d695ca69c6/6-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/12/121e9da2-e4a4-4797-b94e-11d695ca69c6/7-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/12/121e9da2-e4a4-4797-b94e-11d695ca69c6/8-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/12/121e9da2-e4a4-4797-b94e-11d695ca69c6/9-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/12/121e9da2-e4a4-4797-b94e-11d695ca69c6/10-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/12/121e9da2-e4a4-4797-b94e-11d695ca69c6/11-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/12/121e9da2-e4a4-4797-b94e-11d695ca69c6/12-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/12/121e9da2-e4a4-4797-b94e-11d695ca69c6/13-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/12/121e9da2-e4a4-4797-b94e-11d695ca69c6/14-full.jpg</image>
+    <image>https://astps-photos-kr.kcdn.kz/webp/12/121e9da2-e4a4-4797-b94e-11d695ca69c6/15-full.jpg</image>
+    <description>Пластиковые окна, не угловая, улучшенная, комнаты изолированы, встроенная кухня, новая сантехника, счётчики, тихий двор.
+
+Продам просторную 2-х комнатную квартиру, 52 квадратных метров, имеется застекленная пластиком лоджия 6 метров, рядом 47 школа, детские сады, рынок, цмир, поликлиника, аптеки, магазины, супермаркеты, красивый вид, остановка рядом, чистый подъезд, порядочные соседи!</description>
+    <area>
+      <value>52</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>6</floor>
+    <floors-total>12</floors-total>
+    <building-type>монолит</building-type>
+    <balcony>лоджия</balcony>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>2000</built-year>
     <floor-covering>линолеум</floor-covering>
   </offer>
   <offer internal-id="1015873331">

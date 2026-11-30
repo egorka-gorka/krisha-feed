@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-11-30T23:36:51+03:00</generation-date>
+  <generation-date>2026-11-30T23:41:40+03:00</generation-date>
   <offer internal-id="20803557">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -31033,52 +31033,6 @@ S квартиры =47м2.
     <balcony>лоджия</balcony>
     <ceiling-height>2.5</ceiling-height>
     <built-year>1990</built-year>
-  </offer>
-  <offer internal-id="1012843446">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <url>https://krisha.kz/a/show/1012843446</url>
-    <newobject-id />
-    <last-update-date>2026-11-29T16:32:43+03:00</last-update-date>
-    <location>
-      <country>Казахстан</country>
-      <region>Восточно-Казахстанская область</region>
-      <locality-name>Усть-Каменогорск</locality-name>
-      <address>Мызы, 35</address>
-      <latitude>49.95918</latitude>
-      <longitude>82.638134</longitude>
-    </location>
-    <sales-agent>
-      <phone />
-      <category>владелец</category>
-      <agency-id />
-      <url />
-    </sales-agent>
-    <price>
-      <value>14900000</value>
-      <currency>KZT</currency>
-    </price>
-    <image>https://alaps-photos-kr.kcdn.kz/webp/ea/eae28c8a-98d6-4270-a9e1-7b27ae0a4ecf/1-full.jpg</image>
-    <image>https://alaps-photos-kr.kcdn.kz/webp/ea/eae28c8a-98d6-4270-a9e1-7b27ae0a4ecf/2-full.jpg</image>
-    <image>https://alaps-photos-kr.kcdn.kz/webp/ea/eae28c8a-98d6-4270-a9e1-7b27ae0a4ecf/3-full.jpg</image>
-    <image>https://alaps-photos-kr.kcdn.kz/webp/ea/eae28c8a-98d6-4270-a9e1-7b27ae0a4ecf/4-full.jpg</image>
-    <image>https://alaps-photos-kr.kcdn.kz/webp/ea/eae28c8a-98d6-4270-a9e1-7b27ae0a4ecf/5-full.jpg</image>
-    <image>https://alaps-photos-kr.kcdn.kz/webp/ea/eae28c8a-98d6-4270-a9e1-7b27ae0a4ecf/6-full.jpg</image>
-    <image>https://alaps-photos-kr.kcdn.kz/webp/ea/eae28c8a-98d6-4270-a9e1-7b27ae0a4ecf/7-full.jpg</image>
-    <image>https://alaps-photos-kr.kcdn.kz/webp/ea/eae28c8a-98d6-4270-a9e1-7b27ae0a4ecf/8-full.jpg</image>
-    <description>Продам 2х комнатную квартиру расположенный по адресу Мызы 35. Квартира светлая, уютная, чистая. Развита вся инфраструктура (оптовка, мегастрой, садики, поликлиника, школа итд) автобусная, трамвайная остановка рядом, 4 этаж из 5</description>
-    <area>
-      <value>45</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>2</rooms>
-    <bathroom-unit>совмещенный</bathroom-unit>
-    <floor>4</floor>
-    <floors-total>5</floors-total>
-    <building-type>панельный</building-type>
-    <ceiling-height>2.5</ceiling-height>
-    <built-year>1960</built-year>
   </offer>
   <offer internal-id="1012883745">
     <type>продажа</type>

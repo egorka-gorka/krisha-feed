@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-01T17:47:09+03:00</generation-date>
+  <generation-date>2026-12-01T23:41:53+03:00</generation-date>
   <offer internal-id="20803557">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -13685,6 +13685,58 @@ S квартиры =47м2.
     <ceiling-height>3</ceiling-height>
     <built-year>1967</built-year>
     <floor-covering>линолеум</floor-covering>
+  </offer>
+  <offer internal-id="761433966">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/761433966</url>
+    <newobject-id />
+    <last-update-date>2026-12-01T23:41:53+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Увалиева, 9</address>
+      <latitude>49.887747</latitude>
+      <longitude>82.615739</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>75000000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/fe/fe0fccb2-66f3-4a23-bc0a-343a717bd257/1-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/fe/fe0fccb2-66f3-4a23-bc0a-343a717bd257/2-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/fe/fe0fccb2-66f3-4a23-bc0a-343a717bd257/3-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/fe/fe0fccb2-66f3-4a23-bc0a-343a717bd257/4-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/fe/fe0fccb2-66f3-4a23-bc0a-343a717bd257/5-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/fe/fe0fccb2-66f3-4a23-bc0a-343a717bd257/6-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/fe/fe0fccb2-66f3-4a23-bc0a-343a717bd257/7-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/fe/fe0fccb2-66f3-4a23-bc0a-343a717bd257/8-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/fe/fe0fccb2-66f3-4a23-bc0a-343a717bd257/9-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/fe/fe0fccb2-66f3-4a23-bc0a-343a717bd257/10-full.jpg</image>
+    <description>Продам 3-х комнатную квартиру
+103кв. м ЖК “Al-FARABI” бизнес класс, потолки 3м. Бесшумный лифт. Закрытая территория. Лоджия с панорамными окнами. Ремонт свежий, мебелированная. Рядом школа, детский сад, магазин.</description>
+    <area>
+      <value>103</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>3</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>3</floor>
+    <floors-total>5</floors-total>
+    <building-type>кирпичный</building-type>
+    <balcony>лоджия</balcony>
+    <ceiling-height>3</ceiling-height>
+    <built-year>2023</built-year>
+    <building-name>AL-FARABI</building-name>
+    <floor-covering>ламинат</floor-covering>
   </offer>
   <offer internal-id="761451957">
     <type>продажа</type>

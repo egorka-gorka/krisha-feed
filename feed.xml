@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-02T03:37:34+03:00</generation-date>
+  <generation-date>2026-12-02T03:42:41+03:00</generation-date>
   <offer internal-id="20803557">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -56544,6 +56544,69 @@ Hap, City Centr, ТЦ «Центр», «Ивушка», Arzan City, City Food, �
     <ceiling-height>2.5</ceiling-height>
     <built-year>1991</built-year>
   </offer>
+  <offer internal-id="1015512816">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1015512816</url>
+    <newobject-id />
+    <last-update-date>2026-12-02T03:38:35+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Базовая, 4/1</address>
+      <latitude>49.924681127288</latitude>
+      <longitude>82.63057299235</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>39000000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/1d/1d87aa4d-261a-4185-bf25-fc22e2ff78f6/1-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/1d/1d87aa4d-261a-4185-bf25-fc22e2ff78f6/2-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/1d/1d87aa4d-261a-4185-bf25-fc22e2ff78f6/3-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/1d/1d87aa4d-261a-4185-bf25-fc22e2ff78f6/4-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/1d/1d87aa4d-261a-4185-bf25-fc22e2ff78f6/5-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/1d/1d87aa4d-261a-4185-bf25-fc22e2ff78f6/6-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/1d/1d87aa4d-261a-4185-bf25-fc22e2ff78f6/7-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/1d/1d87aa4d-261a-4185-bf25-fc22e2ff78f6/8-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/1d/1d87aa4d-261a-4185-bf25-fc22e2ff78f6/9-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/1d/1d87aa4d-261a-4185-bf25-fc22e2ff78f6/10-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/1d/1d87aa4d-261a-4185-bf25-fc22e2ff78f6/11-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/1d/1d87aa4d-261a-4185-bf25-fc22e2ff78f6/12-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/1d/1d87aa4d-261a-4185-bf25-fc22e2ff78f6/13-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/1d/1d87aa4d-261a-4185-bf25-fc22e2ff78f6/14-full.jpg</image>
+    <description>Пластиковые окна, улучшенная, комнаты изолированы, встроенная кухня, новая сантехника, счётчики, тихий двор, удобно под коммерцию.
+
+Продаётся уютная улучшенная квартира со свежим современным евроремонтом!
+
+Квартира полностью меблирована и готова к комфортному проживанию — не требует дополнительных вложений. Всё продумано для удобства и создания уютной атмосферы.
+
+Квартира расположена в отличном жилом комплексе с развитой инфраструктурой. В шаговой доступности находятся всё необходимое для комфортной жизни: торговый дом «Максимол», школа №50, детский сад, спортивный комплекс и Теннисный центр.
+Отличный вариант для семьи, которая ценит комфорт, уют и удобное расположение. Заезжай и живи!
+Торг уместен!</description>
+    <area>
+      <value>70</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <bathroom-unit>совмещенный</bathroom-unit>
+    <floor>1</floor>
+    <floors-total>10</floors-total>
+    <building-type>монолит</building-type>
+    <balcony>лоджия</balcony>
+    <ceiling-height>2.8</ceiling-height>
+    <built-year>2023</built-year>
+    <building-name>Novy Bereg</building-name>
+    <floor-covering>ламинат</floor-covering>
+  </offer>
   <offer internal-id="1015520110">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -81204,6 +81267,50 @@ Hap, City Centr, ТЦ «Центр», «Ивушка», Arzan City, City Food, �
     <balcony>лоджия</balcony>
     <built-year>1988</built-year>
     <floor-covering>ламинат</floor-covering>
+  </offer>
+  <offer internal-id="1017520191">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1017520191</url>
+    <newobject-id />
+    <last-update-date>2026-12-02T03:39:36+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Аль-Фараби, 26/1</address>
+      <latitude>49.890353</latitude>
+      <longitude>82.601447</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>42000000</value>
+      <currency>KZT</currency>
+    </price>
+    <description>Пластиковые окна, не угловая, кладовка, счётчики, тихий двор.
+
+Продам 3-комнатную квартиру на КШТ, пр. Аль-Фараби, 26/1 (3/9 этаж).
+Квартира чистая, светлая и уютная, полностью меблирована — формат «заезжай и живи». Рядом есть всё необходимое для комфортной жизни: школа, детский сад и магазины.
+По всем вопросам звоните</description>
+    <area>
+      <value>89</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>3</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>3</floor>
+    <floors-total>9</floors-total>
+    <building-type>монолит</building-type>
+    <balcony>балкон</balcony>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>2021</built-year>
+    <floor-covering>линолеум</floor-covering>
   </offer>
   <offer internal-id="1017524375">
     <type>продажа</type>

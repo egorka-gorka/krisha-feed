@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-04T08:10:27+03:00</generation-date>
+  <generation-date>2026-12-04T08:15:35+03:00</generation-date>
   <offer internal-id="20803557">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -23298,6 +23298,65 @@ S квартиры =47м2.
     <ceiling-height>3.5</ceiling-height>
     <built-year>2023</built-year>
     <floor-covering>ламинат</floor-covering>
+  </offer>
+  <offer internal-id="1004056978">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1004056978</url>
+    <newobject-id />
+    <last-update-date>2026-12-04T08:11:28+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Бульвар Гагарина, 17</address>
+      <latitude>49.969000364625</latitude>
+      <longitude>82.584208652928</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>33499000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/b9/b9b3260c-10c9-4207-9f3c-0960437897b3/11-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/b9/b9b3260c-10c9-4207-9f3c-0960437897b3/10-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/b9/b9b3260c-10c9-4207-9f3c-0960437897b3/12-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/b9/b9b3260c-10c9-4207-9f3c-0960437897b3/1-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/b9/b9b3260c-10c9-4207-9f3c-0960437897b3/2-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/b9/b9b3260c-10c9-4207-9f3c-0960437897b3/3-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/b9/b9b3260c-10c9-4207-9f3c-0960437897b3/4-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/b9/b9b3260c-10c9-4207-9f3c-0960437897b3/5-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/b9/b9b3260c-10c9-4207-9f3c-0960437897b3/6-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/b9/b9b3260c-10c9-4207-9f3c-0960437897b3/7-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/b9/b9b3260c-10c9-4207-9f3c-0960437897b3/13-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/b9/b9b3260c-10c9-4207-9f3c-0960437897b3/14-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/b9/b9b3260c-10c9-4207-9f3c-0960437897b3/15-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/b9/b9b3260c-10c9-4207-9f3c-0960437897b3/16-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/b9/b9b3260c-10c9-4207-9f3c-0960437897b3/17-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/b9/b9b3260c-10c9-4207-9f3c-0960437897b3/18-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/b9/b9b3260c-10c9-4207-9f3c-0960437897b3/19-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/b9/b9b3260c-10c9-4207-9f3c-0960437897b3/8-full.jpg</image>
+    <description>Пластиковые окна, не угловая, улучшенная, комнаты изолированы, встроенная кухня, кладовка, счётчики, тихий двор.
+
+Продаётся 3-х комнатная квартира, улучшенной планировки, все комнаты раздельные. Бульвар Гагарина, дом 17, 2-й подъезд, 3-й этаж. Общая площадь 69.8 кв. м., жилая 43, 5 кв. м. Дом панельный. Год постройки – 1998-й. Лоджия остекленная большая, на две комнаты, со стороны двора. Один собственник. Без обременений и долгов. Полностью меблированная. Остаётся в кухне - кухонный гарнитур, плита, микроволновка, холодильник, стиральная машина, кухонный уголок; в спальных комнатах - шкафы и кровать, в зале - стенка, тумба под ТВ, диван и два кресла. Заходи и живи. Пластиковые окна. Счетчики на воду. Домофон. Кабельное ТВ Билайн. Интернет Билайн. Теплая, уютная, зимой открываем двери на лоджию. На входе большой тамбур на две квартиры, общая входная металлическая дверь. На входе в квартиру двойная дверь. Окна в кухне и спальных комнатах выходят во двор, окно в зале выходит на Б. Гагарина. Есть две изолированный кладовки на 2 и 1, 5 кв. м. Торг уместен, но есть свой минимум. Обмена нет, только продажа. По всем вопросам звоните по номеру в контактах. На сообщения отвечаю с большой задержкой</description>
+    <area>
+      <value>69.8</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>3</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>3</floor>
+    <floors-total>9</floors-total>
+    <building-type>панельный</building-type>
+    <balcony>лоджия</balcony>
+    <built-year>1998</built-year>
+    <floor-covering>линолеум</floor-covering>
   </offer>
   <offer internal-id="1004064945">
     <type>продажа</type>

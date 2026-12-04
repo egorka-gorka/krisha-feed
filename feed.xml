@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-04T21:58:25+03:00</generation-date>
+  <generation-date>2026-12-04T21:59:44+03:00</generation-date>
   <offer internal-id="20803557">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -64315,6 +64315,61 @@ Hap, City Centr, ТЦ «Центр», «Ивушка», Arzan City, City Food, �
     <ceiling-height>2.5</ceiling-height>
     <built-year>1971</built-year>
   </offer>
+  <offer internal-id="1015085058">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1015085058</url>
+    <newobject-id />
+    <last-update-date>2026-12-04T21:59:01+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Сатпаева</address>
+      <latitude>49.899670320815</latitude>
+      <longitude>82.624289522059</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>60000000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/7a/7a28f66b-2302-473d-943b-74886f4e384f/1-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/7a/7a28f66b-2302-473d-943b-74886f4e384f/2-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/7a/7a28f66b-2302-473d-943b-74886f4e384f/3-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/7a/7a28f66b-2302-473d-943b-74886f4e384f/4-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/7a/7a28f66b-2302-473d-943b-74886f4e384f/5-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/7a/7a28f66b-2302-473d-943b-74886f4e384f/6-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/7a/7a28f66b-2302-473d-943b-74886f4e384f/7-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/7a/7a28f66b-2302-473d-943b-74886f4e384f/8-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/7a/7a28f66b-2302-473d-943b-74886f4e384f/9-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/7a/7a28f66b-2302-473d-943b-74886f4e384f/10-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/7a/7a28f66b-2302-473d-943b-74886f4e384f/11-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/7a/7a28f66b-2302-473d-943b-74886f4e384f/12-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/7a/7a28f66b-2302-473d-943b-74886f4e384f/13-full.jpg</image>
+    <description>Продается просторная, светлая и очень уютная 3-комнатная квартира в монолитном доме премиального качества (2023 год постройки), расположенном по адресу: ул. Сатпаева, 13Б.
+98 м² продуманного пространства с потолками 3 метра, создающими чувство свободы и объема.
+Свежий авторский ремонт «для себя» — идеальное состояние, качественный ламинат, ровные стены и премиальные обои.
+2 санузла, что невероятно комфортно для большой семьи.
+Закрытая и благоустроенная территория, видеодомофон на входе в территорию и в подъезде, современные детские площадки, паркинг и стильная отделка подъезда.</description>
+    <area>
+      <value>98</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>3</rooms>
+    <floor>8</floor>
+    <floors-total>8</floors-total>
+    <building-type>монолит</building-type>
+    <ceiling-height>3</ceiling-height>
+    <built-year>2023</built-year>
+    <building-name>Altyn Uia</building-name>
+  </offer>
   <offer internal-id="1015087453">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -79278,6 +79333,72 @@ Hap, City Centr, ТЦ «Центр», «Ивушка», Arzan City, City Food, �
     <balcony>балкон</balcony>
     <ceiling-height>2.5</ceiling-height>
     <built-year>1967</built-year>
+    <floor-covering>линолеум</floor-covering>
+  </offer>
+  <offer internal-id="1016475459">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1016475459</url>
+    <newobject-id />
+    <last-update-date>2026-12-04T21:59:44+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Жастар, 23</address>
+      <latitude>49.905289</latitude>
+      <longitude>82.614427</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>24000000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/76/765b4bed-c365-4cdd-8f12-e78c995e4897/1-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/76/765b4bed-c365-4cdd-8f12-e78c995e4897/2-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/76/765b4bed-c365-4cdd-8f12-e78c995e4897/3-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/76/765b4bed-c365-4cdd-8f12-e78c995e4897/4-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/76/765b4bed-c365-4cdd-8f12-e78c995e4897/5-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/76/765b4bed-c365-4cdd-8f12-e78c995e4897/6-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/76/765b4bed-c365-4cdd-8f12-e78c995e4897/7-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/76/765b4bed-c365-4cdd-8f12-e78c995e4897/8-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/76/765b4bed-c365-4cdd-8f12-e78c995e4897/9-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/76/765b4bed-c365-4cdd-8f12-e78c995e4897/10-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/76/765b4bed-c365-4cdd-8f12-e78c995e4897/11-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/76/765b4bed-c365-4cdd-8f12-e78c995e4897/12-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/76/765b4bed-c365-4cdd-8f12-e78c995e4897/13-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/76/765b4bed-c365-4cdd-8f12-e78c995e4897/14-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/76/765b4bed-c365-4cdd-8f12-e78c995e4897/15-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/76/765b4bed-c365-4cdd-8f12-e78c995e4897/16-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/76/765b4bed-c365-4cdd-8f12-e78c995e4897/17-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/76/765b4bed-c365-4cdd-8f12-e78c995e4897/18-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/76/765b4bed-c365-4cdd-8f12-e78c995e4897/19-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/76/765b4bed-c365-4cdd-8f12-e78c995e4897/20-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/76/765b4bed-c365-4cdd-8f12-e78c995e4897/21-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/76/765b4bed-c365-4cdd-8f12-e78c995e4897/22-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/76/765b4bed-c365-4cdd-8f12-e78c995e4897/23-full.jpg</image>
+    <description>Пластиковые окна, не угловая, улучшенная, комнаты изолированы, новая сантехника, счётчики, тихий двор.
+
+Пәтер өте жылы, бөлмелері кең, жарық, таза. Ортаңғы подьезд. подьезд ремонтталған, пластик терезе қойылған.
+Бытовой техникадан басқа
+мебель бәрі қалады. Аулада футбол (хоккей) алаңы, және ойын алаңы бар. Келіп көру барысында келіссіммен жеңілдік жасалады</description>
+    <area>
+      <value>51.6</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>1</floor>
+    <floors-total>5</floors-total>
+    <building-type>панельный</building-type>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>1991</built-year>
     <floor-covering>линолеум</floor-covering>
   </offer>
   <offer internal-id="1016480180">

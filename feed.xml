@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-05T09:02:14+03:00</generation-date>
+  <generation-date>2026-12-05T09:07:58+03:00</generation-date>
   <offer internal-id="20803557">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -98558,48 +98558,6 @@ Hap, City Centr, ТЦ «Центр», «Ивушка», Arzan City, City Food, �
     <building-type>панельный</building-type>
     <ceiling-height>2.5</ceiling-height>
     <built-year>1986</built-year>
-  </offer>
-  <offer internal-id="1017489276">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <url>https://krisha.kz/a/show/1017489276</url>
-    <newobject-id />
-    <last-update-date>2026-12-03T08:58:48+03:00</last-update-date>
-    <location>
-      <country>Казахстан</country>
-      <region>Восточно-Казахстанская область</region>
-      <locality-name>Усть-Каменогорск</locality-name>
-      <address>Назарбаева, 145</address>
-      <latitude>49.997602306271</latitude>
-      <longitude>82.560103740623</longitude>
-    </location>
-    <sales-agent>
-      <phone />
-      <category>владелец</category>
-      <agency-id />
-      <url />
-    </sales-agent>
-    <price>
-      <value>25000000</value>
-      <currency>KZT</currency>
-    </price>
-    <image>https://alaps-photos-kr.kcdn.kz/webp/e1/e1ad15db-0384-44a5-9f9a-e3ffdfea9b91/1-full.jpg</image>
-    <image>https://alaps-photos-kr.kcdn.kz/webp/e1/e1ad15db-0384-44a5-9f9a-e3ffdfea9b91/2-full.jpg</image>
-    <image>https://alaps-photos-kr.kcdn.kz/webp/e1/e1ad15db-0384-44a5-9f9a-e3ffdfea9b91/3-full.jpg</image>
-    <image>https://alaps-photos-kr.kcdn.kz/webp/e1/e1ad15db-0384-44a5-9f9a-e3ffdfea9b91/4-full.jpg</image>
-    <description>кирпичный дом, 1997 г.п., санузел раздельный</description>
-    <area>
-      <value>80</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>4</rooms>
-    <bathroom-unit>раздельный</bathroom-unit>
-    <floor>3</floor>
-    <floors-total>6</floors-total>
-    <building-type>кирпичный</building-type>
-    <balcony>лоджия</balcony>
-    <built-year>1997</built-year>
   </offer>
   <offer internal-id="1017501074">
     <type>продажа</type>

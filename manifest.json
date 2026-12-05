@@ -4,12 +4,12 @@
     "removed.json": 123,
     "removed.xml": 123
   },
-  "revision": "134c6c43b931ed8b258931509b50577e065bc5d221f2f7d5902965a463abf400",
+  "revision": "00984a1c93e8c2d78d52f231710a6ad2c79c417f6834e4500989261fa239572c",
   "schema": 2,
-  "sequence": 1227,
+  "sequence": 1228,
   "sha256": {
-    "feed.xml": "11112689c79b64439d2a0610963f662c456fef9af08a64b9c4ad8123a0d420ee",
+    "feed.xml": "8a93a5dec9a8a6f86171474a21f17101fb7d98ac95d556577deead4434564286",
     "removed.json": "14bbd967d046a5f1a0a694e7bb28c7bb8fc63cae79e003f8e8c41ef2bb251b18",
-    "removed.xml": "453befb13373b023e2afe5fa338e223fe96d8d1b09204ce929c28bfc98e6f145"
+    "removed.xml": "fe9387d99f1037e053bfe232fbb23524e205d828887251734dd484a407a99130"
   }
 }

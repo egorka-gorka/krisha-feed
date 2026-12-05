@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-05T11:56:13+03:00</generation-date>
+  <generation-date>2026-12-05T12:01:46+03:00</generation-date>
   <offer internal-id="20803557">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -1418,51 +1418,6 @@
     <balcony>балкон</balcony>
     <ceiling-height>2.5</ceiling-height>
     <built-year>1976</built-year>
-  </offer>
-  <offer internal-id="667382744">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <url>https://krisha.kz/a/show/667382744</url>
-    <newobject-id />
-    <last-update-date>2026-12-03T15:39:18+03:00</last-update-date>
-    <location>
-      <country>Казахстан</country>
-      <region>Восточно-Казахстанская область</region>
-      <locality-name>Усть-Каменогорск</locality-name>
-      <address>КШТ.ул.Кокжал Барака, 2</address>
-      <latitude>49.894415</latitude>
-      <longitude>82.601168</longitude>
-    </location>
-    <sales-agent>
-      <phone />
-      <category>владелец</category>
-      <agency-id />
-      <url />
-    </sales-agent>
-    <price>
-      <value>15700000</value>
-      <currency>KZT</currency>
-    </price>
-    <image>https://alaps-photos-kr.kcdn.kz/webp/ca/caf176b9-4b42-4f7c-b6b4-bc9068809687/9-full.jpg</image>
-    <image>https://alaps-photos-kr.kcdn.kz/webp/ca/caf176b9-4b42-4f7c-b6b4-bc9068809687/10-full.jpg</image>
-    <image>https://alaps-photos-kr.kcdn.kz/webp/ca/caf176b9-4b42-4f7c-b6b4-bc9068809687/11-full.jpg</image>
-    <image>https://alaps-photos-kr.kcdn.kz/webp/ca/caf176b9-4b42-4f7c-b6b4-bc9068809687/12-full.jpg</image>
-    <image>https://alaps-photos-kr.kcdn.kz/webp/ca/caf176b9-4b42-4f7c-b6b4-bc9068809687/13-full.jpg</image>
-    <renovation>требует ремонта</renovation>
-    <description>кирпичный дом, 2014 г.п., состояние: требует ремонта, потолки 2.5м., санузел раздельный, без мебели, Продам однокомнатную квартиру на Кшт, 4/5 этаж, 38кв/м, дом кирпичный, лоджия не застекленена</description>
-    <area>
-      <value>38</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>1</rooms>
-    <bathroom-unit>раздельный</bathroom-unit>
-    <floor>4</floor>
-    <floors-total>5</floors-total>
-    <building-type>кирпичный</building-type>
-    <balcony>лоджия</balcony>
-    <ceiling-height>2.5</ceiling-height>
-    <built-year>2014</built-year>
   </offer>
   <offer internal-id="668235158">
     <type>продажа</type>
@@ -6109,12 +6064,12 @@ Cчётчики горячей и холодной воды.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/685336397</url>
     <newobject-id />
-    <last-update-date>2026-12-04T07:57:06+03:00</last-update-date>
+    <last-update-date>2026-12-05T12:01:46+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
       <locality-name>Усть-Каменогорск</locality-name>
-      <address>Виноградова, 6</address>
+      <address>Виноградова</address>
       <latitude>49.961707</latitude>
       <longitude>82.584729</longitude>
     </location>
@@ -6134,7 +6089,7 @@ Cчётчики горячей и холодной воды.
     <image>https://alaps-photos-kr.kcdn.kz/webp/ac/ac6e5571-3358-4ab4-8cd0-fa19d154cbb9/7-full.jpg</image>
     <description>Пластиковые окна, счётчики, тихий двор, удобно под коммерцию.
 
-Продам 1, 5комн. квартиру Виноградова 6. Отличная локация, в 2-3 минутах находится медколледж, университет ВКГУ, ВКГТУ, рынок Дос-Нар, Ивушка, удобная транспортная развязка. Есть отдельный тамбур с железной дверью, закрывается на ключ. Камеры в подъезде.</description>
+Продам 1, 5комн. квартиру. Отличная локация, в 2-3 минутах находится медколледж, университет ВКГУ, ВКГТУ, рынок Дос-Нар, Ивушка, удобная транспортная развязка. Есть отдельный тамбур с железной дверью, закрывается на ключ. Камеры в подъезде.</description>
     <area>
       <value>21</value>
       <unit>кв.м</unit>

@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-05T22:04:52+03:00</generation-date>
+  <generation-date>2026-12-05T22:10:36+03:00</generation-date>
   <offer internal-id="20803557">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -36297,6 +36297,57 @@ S квартиры =47м2.
     <built-year>2020</built-year>
     <floor-covering>ламинат</floor-covering>
   </offer>
+  <offer internal-id="1009028339">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1009028339</url>
+    <newobject-id />
+    <last-update-date>2026-12-05T22:05:35+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Есенберлина, 43</address>
+      <latitude>49.9178300323</latitude>
+      <longitude>82.611443995338</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>75000000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/3c/3c248466-6910-4a41-b2d8-725e7a83a3b2/4-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/3c/3c248466-6910-4a41-b2d8-725e7a83a3b2/5-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/3c/3c248466-6910-4a41-b2d8-725e7a83a3b2/6-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/3c/3c248466-6910-4a41-b2d8-725e7a83a3b2/7-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/3c/3c248466-6910-4a41-b2d8-725e7a83a3b2/8-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/3c/3c248466-6910-4a41-b2d8-725e7a83a3b2/9-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/3c/3c248466-6910-4a41-b2d8-725e7a83a3b2/10-full.jpg</image>
+    <description>Дом кирпичный, тёплый и надёжный — современная постройка с отличной шумо- и теплоизоляцией.
+Тихий, ухоженный и просторный двор создаёт атмосферу уюта и спокойствия, идеально подходит для комфортной жизни и отдыха.
+
+На этаже всего три квартиры, что гарантирует минимум соседей и максимум тишины.
+Для вашей безопасности и спокойствия ведётся круглосуточное видеонаблюдение.
+
+Отличный вариант для тех, кто ценит комфорт, качество и спокойную обстановку</description>
+    <area>
+      <value>112</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>3</rooms>
+    <floor>3</floor>
+    <floors-total>5</floors-total>
+    <building-type>кирпичный</building-type>
+    <ceiling-height>3</ceiling-height>
+    <built-year>2023</built-year>
+    <building-name>Gran Via</building-name>
+  </offer>
   <offer internal-id="1009031299">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -48578,6 +48629,61 @@ S квартиры =47м2.
     <ceiling-height>3</ceiling-height>
     <built-year>2016</built-year>
     <building-name>Riverside</building-name>
+    <floor-covering>линолеум</floor-covering>
+  </offer>
+  <offer internal-id="1012194436">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1012194436</url>
+    <newobject-id />
+    <last-update-date>2026-12-05T22:06:18+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>ул. Егорова, 2</address>
+      <latitude>50.02650709176</latitude>
+      <longitude>82.74125946032</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>15500000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/e4/e492f60d-ed76-4583-82b9-e81d39bc8135/1-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/e4/e492f60d-ed76-4583-82b9-e81d39bc8135/2-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/e4/e492f60d-ed76-4583-82b9-e81d39bc8135/3-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/e4/e492f60d-ed76-4583-82b9-e81d39bc8135/4-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/e4/e492f60d-ed76-4583-82b9-e81d39bc8135/5-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/e4/e492f60d-ed76-4583-82b9-e81d39bc8135/6-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/e4/e492f60d-ed76-4583-82b9-e81d39bc8135/7-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/e4/e492f60d-ed76-4583-82b9-e81d39bc8135/8-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/e4/e492f60d-ed76-4583-82b9-e81d39bc8135/9-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/e4/e492f60d-ed76-4583-82b9-e81d39bc8135/10-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/e4/e492f60d-ed76-4583-82b9-e81d39bc8135/11-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/e4/e492f60d-ed76-4583-82b9-e81d39bc8135/12-full.jpg</image>
+    <renovation>требует ремонта</renovation>
+    <description>Кладовка, счётчики, тихий двор.
+
+Продаётся 2 комнатная квартира, 2этаж, балкон во двор, лоджия на другую сторону дома. Уютный тихий двор, с обновленными детскими и спортивными площадками, парковка во дворе!</description>
+    <area>
+      <value>48</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>2</floor>
+    <floors-total>5</floors-total>
+    <building-type>панельный</building-type>
+    <balcony>лоджия</balcony>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>1980</built-year>
     <floor-covering>линолеум</floor-covering>
   </offer>
   <offer internal-id="1012204033">
@@ -61254,6 +61360,50 @@ S квартиры =47м2.
     <ceiling-height>2.5</ceiling-height>
     <built-year>2006</built-year>
   </offer>
+  <offer internal-id="1014375205">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1014375205</url>
+    <newobject-id />
+    <last-update-date>2026-12-05T22:07:01+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>30 гвардейской дивизии, 26</address>
+      <latitude>49.962101</latitude>
+      <longitude>82.593371</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>7000000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/7b/7bf344c9-c669-4e59-a427-63847acc4c16/1-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/7b/7bf344c9-c669-4e59-a427-63847acc4c16/2-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/7b/7bf344c9-c669-4e59-a427-63847acc4c16/3-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/7b/7bf344c9-c669-4e59-a427-63847acc4c16/4-full.jpg</image>
+    <description>Пластиковые окна.
+
+КОМНАТА секционного типа, туалет на 2 хозяина, с новым ремонтом, пласт/окна, теплая, светлая, с хорошей аурой, полностью меблирована-все новое:холодильник, микроволновка, телевизор, шифоньер, диван, шторы, ковер, стеллаж, стол стеклянный раздвижной, стиральная машина п/автомат, интернет, кух/гарнитур, все оставлю, удобная локация, в шаговой доступности рынки, магазин 24/7, СДИ, педколледж, ВКГУ, дет/сады, Т/Дома, просто заходи и живи</description>
+    <area>
+      <value>24</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <floor>5</floor>
+    <floors-total>5</floors-total>
+    <building-type>панельный</building-type>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>1980</built-year>
+    <floor-covering>линолеум</floor-covering>
+  </offer>
   <offer internal-id="1014377510">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -63679,6 +63829,70 @@ S квартиры =47м2.
     <balcony>балкон</balcony>
     <ceiling-height>2.5</ceiling-height>
     <built-year>1971</built-year>
+    <floor-covering>линолеум</floor-covering>
+  </offer>
+  <offer internal-id="1014704981">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1014704981</url>
+    <newobject-id />
+    <last-update-date>2026-12-05T22:07:44+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Пр.Шакарима, 93</address>
+      <latitude>49.96822</latitude>
+      <longitude>82.609056</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>28000000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/12/12556537-a4d3-4985-8703-5b35db7e8bf3/1-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/12/12556537-a4d3-4985-8703-5b35db7e8bf3/2-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/12/12556537-a4d3-4985-8703-5b35db7e8bf3/3-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/12/12556537-a4d3-4985-8703-5b35db7e8bf3/4-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/12/12556537-a4d3-4985-8703-5b35db7e8bf3/5-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/12/12556537-a4d3-4985-8703-5b35db7e8bf3/6-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/12/12556537-a4d3-4985-8703-5b35db7e8bf3/7-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/12/12556537-a4d3-4985-8703-5b35db7e8bf3/8-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/12/12556537-a4d3-4985-8703-5b35db7e8bf3/9-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/12/12556537-a4d3-4985-8703-5b35db7e8bf3/10-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/12/12556537-a4d3-4985-8703-5b35db7e8bf3/11-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/12/12556537-a4d3-4985-8703-5b35db7e8bf3/12-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/12/12556537-a4d3-4985-8703-5b35db7e8bf3/13-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/12/12556537-a4d3-4985-8703-5b35db7e8bf3/14-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/12/12556537-a4d3-4985-8703-5b35db7e8bf3/15-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/12/12556537-a4d3-4985-8703-5b35db7e8bf3/16-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/12/12556537-a4d3-4985-8703-5b35db7e8bf3/17-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/12/12556537-a4d3-4985-8703-5b35db7e8bf3/18-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/12/12556537-a4d3-4985-8703-5b35db7e8bf3/19-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/12/12556537-a4d3-4985-8703-5b35db7e8bf3/21-full.jpg</image>
+    <description>Пластиковые окна, не угловая, улучшенная, комнаты изолированы, встроенная кухня, новая сантехника, счётчики, тихий двор, кондиционер.
+
+Квартира со свежим ремонтом. Во всех комнатах натяжные потолки. Есть лоджия с удобным погребом для хранения овощей, заготовок и других вещей.
+
+Рядом школа №16, во дворе магазины, в шаговой доступности трамвайная и автобусная остановки, автомойки и детский сад. Всё необходимое для комфортной жизни находится рядом.</description>
+    <area>
+      <value>68.6</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>3</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>1</floor>
+    <floors-total>5</floors-total>
+    <building-type>панельный</building-type>
+    <balcony>лоджия</balcony>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>1977</built-year>
     <floor-covering>линолеум</floor-covering>
   </offer>
   <offer internal-id="1014708567">
@@ -68099,6 +68313,79 @@ Hap, City Centr, ТЦ «Центр», «Ивушка», Arzan City, City Food, �
     <building-type>кирпичный</building-type>
     <ceiling-height>2.5</ceiling-height>
     <built-year>2000</built-year>
+  </offer>
+  <offer internal-id="1015080119">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1015080119</url>
+    <newobject-id />
+    <last-update-date>2026-12-05T22:08:27+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Свободы</address>
+      <latitude>50.013017</latitude>
+      <longitude>82.68225</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>20900000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/5f/5fe1e730-6e6a-419b-a7b5-fd4fc7b068c7/1-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/5f/5fe1e730-6e6a-419b-a7b5-fd4fc7b068c7/2-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/5f/5fe1e730-6e6a-419b-a7b5-fd4fc7b068c7/3-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/5f/5fe1e730-6e6a-419b-a7b5-fd4fc7b068c7/4-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/5f/5fe1e730-6e6a-419b-a7b5-fd4fc7b068c7/5-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/5f/5fe1e730-6e6a-419b-a7b5-fd4fc7b068c7/6-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/5f/5fe1e730-6e6a-419b-a7b5-fd4fc7b068c7/7-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/5f/5fe1e730-6e6a-419b-a7b5-fd4fc7b068c7/8-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/5f/5fe1e730-6e6a-419b-a7b5-fd4fc7b068c7/9-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/5f/5fe1e730-6e6a-419b-a7b5-fd4fc7b068c7/10-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/5f/5fe1e730-6e6a-419b-a7b5-fd4fc7b068c7/11-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/5f/5fe1e730-6e6a-419b-a7b5-fd4fc7b068c7/12-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/5f/5fe1e730-6e6a-419b-a7b5-fd4fc7b068c7/13-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/5f/5fe1e730-6e6a-419b-a7b5-fd4fc7b068c7/14-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/5f/5fe1e730-6e6a-419b-a7b5-fd4fc7b068c7/15-full.jpg</image>
+    <description>Пластиковые окна, не угловая, улучшенная, кладовка, тихий двор.
+
+ПРОДАМ 3-КОМНАТНУЮ КВАРТИРУ
+Район Арматурного завода
+Дом 1991 года постройки
+1 этаж Продаётся очень чистая, уютная и тёплая 3-комнатная квартира. Продаём в связи с переездом.
+В квартире:
+• 3 отдельные комнаты
+• раздельный санузел
+• балкон
+• на балконе есть погреб, отлично подходит для хранения банок, заготовок и овощей
+• мебель и бытовую технику оставляем новым хозяевам
+• есть как солнечная, так и теневая сторона
+• зимой в квартире тепло, летом не душно и не так жарко
+• сырости нет
+• спокойные и хорошие соседи
+Большой плюс района — свежий и чистый воздух, в отличие от городской загазованности. Тихий, спокойный район, квартира очень приятная и домашняя.
+Квартира подойдёт для семьи — заезжай и живи, всё необходимое уже есть.
+
+По всем вопросам и для просмотра — пишите/звоните (не риелтор, я хозяин)</description>
+    <area>
+      <value>65</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>3</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>1</floor>
+    <floors-total>5</floors-total>
+    <building-type>панельный</building-type>
+    <balcony>балкон</balcony>
+    <built-year>1991</built-year>
+    <floor-covering>линолеум</floor-covering>
   </offer>
   <offer internal-id="1015083015">
     <type>продажа</type>
@@ -77555,6 +77842,61 @@ Hap, City Centr, ТЦ «Центр», «Ивушка», Arzan City, City Food, �
     <floors-total>9</floors-total>
     <building-type>панельный</building-type>
     <built-year>1982</built-year>
+  </offer>
+  <offer internal-id="1015959822">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1015959822</url>
+    <newobject-id />
+    <last-update-date>2026-12-05T22:09:10+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Сатпаева, 7</address>
+      <latitude>49.897409</latitude>
+      <longitude>82.623491</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>27500000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/0e/0e177c0a-bc10-49f0-9d8b-3da92ac28e93/5-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/0e/0e177c0a-bc10-49f0-9d8b-3da92ac28e93/3-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/0e/0e177c0a-bc10-49f0-9d8b-3da92ac28e93/4-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/0e/0e177c0a-bc10-49f0-9d8b-3da92ac28e93/1-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/0e/0e177c0a-bc10-49f0-9d8b-3da92ac28e93/2-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/0e/0e177c0a-bc10-49f0-9d8b-3da92ac28e93/7-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/0e/0e177c0a-bc10-49f0-9d8b-3da92ac28e93/8-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/0e/0e177c0a-bc10-49f0-9d8b-3da92ac28e93/9-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/0e/0e177c0a-bc10-49f0-9d8b-3da92ac28e93/10-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/0e/0e177c0a-bc10-49f0-9d8b-3da92ac28e93/11-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/0e/0e177c0a-bc10-49f0-9d8b-3da92ac28e93/12-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/0e/0e177c0a-bc10-49f0-9d8b-3da92ac28e93/13-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/0e/0e177c0a-bc10-49f0-9d8b-3da92ac28e93/14-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/0e/0e177c0a-bc10-49f0-9d8b-3da92ac28e93/15-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/0e/0e177c0a-bc10-49f0-9d8b-3da92ac28e93/16-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/0e/0e177c0a-bc10-49f0-9d8b-3da92ac28e93/17-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/0e/0e177c0a-bc10-49f0-9d8b-3da92ac28e93/18-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/0e/0e177c0a-bc10-49f0-9d8b-3da92ac28e93/19-full.jpg</image>
+    <description>В залоге , панельный дом, 1980 г.п., санузел раздельный, меблирована полностью, Продам 3х ком квартиру. 72 кв.м. на 3 этаже 5 этажного дома. без балкона, но есть кладовка отдельная в подъезде. косметический ремонт. Полностью мебелировано. Цена: 27 500 000тг звонить на номер</description>
+    <area>
+      <value>72</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>3</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>3</floor>
+    <floors-total>5</floors-total>
+    <building-type>панельный</building-type>
+    <built-year>1980</built-year>
   </offer>
   <offer internal-id="1015974840">
     <type>продажа</type>
@@ -90868,6 +91210,90 @@ Hap, City Centr, ТЦ «Центр», «Ивушка», Arzan City, City Food, �
     <balcony>балкон</balcony>
     <ceiling-height>2.5</ceiling-height>
     <built-year>1972</built-year>
+    <floor-covering>линолеум</floor-covering>
+  </offer>
+  <offer internal-id="1016990189">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1016990189</url>
+    <newobject-id />
+    <last-update-date>2026-12-05T22:09:53+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Набережная имени Славского, 54</address>
+      <latitude>49.947264</latitude>
+      <longitude>82.594269</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>26500000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/6b/6bd503a6-c8fb-40f5-b7c6-8b2b2f7e6c14/1-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/6b/6bd503a6-c8fb-40f5-b7c6-8b2b2f7e6c14/2-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/6b/6bd503a6-c8fb-40f5-b7c6-8b2b2f7e6c14/3-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/6b/6bd503a6-c8fb-40f5-b7c6-8b2b2f7e6c14/4-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/6b/6bd503a6-c8fb-40f5-b7c6-8b2b2f7e6c14/5-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/6b/6bd503a6-c8fb-40f5-b7c6-8b2b2f7e6c14/6-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/6b/6bd503a6-c8fb-40f5-b7c6-8b2b2f7e6c14/7-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/6b/6bd503a6-c8fb-40f5-b7c6-8b2b2f7e6c14/8-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/6b/6bd503a6-c8fb-40f5-b7c6-8b2b2f7e6c14/9-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/6b/6bd503a6-c8fb-40f5-b7c6-8b2b2f7e6c14/10-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/6b/6bd503a6-c8fb-40f5-b7c6-8b2b2f7e6c14/11-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/6b/6bd503a6-c8fb-40f5-b7c6-8b2b2f7e6c14/12-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/6b/6bd503a6-c8fb-40f5-b7c6-8b2b2f7e6c14/13-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/6b/6bd503a6-c8fb-40f5-b7c6-8b2b2f7e6c14/14-full.jpg</image>
+    <description>Не угловая, улучшенная, комнаты изолированы, кладовка, счётчики, тихий двор.
+
+Просторная 1-комнатная квартира с видом на Иртыш!
+
+Продаётся квартира 56 м² в кирпичном доме 1984 г.постройки.
+
+Удобная планировка:
+
+* Зал — 17, 6 м²
+* Кухня — 16, 3 м²
+* Коридор — 11, 8 м²
+* Кладовая — 2, 9 м²
+* Балкон — 2, 8 м²
+
+Дом обновлён: летом заменены все коммуникации в подвале, установлен новый современный лифт, отремонтирована крыша.
+
+Один хозяин с момента сдачи дома в эксплуатацию!
+
+Тихий уютный двор, современная детская площадка, большая парковка.
+
+Рядом школы №17 и БРИГ, детский сад «Айгөлек», магазины, аптеки, рестораны «Две реки» и «Старый Тбилиси», остановки автобусов №2, 6Б, 37, 228, 230.
+
+Возможность создать интерьер полностью под себя!
+
+Не в залоге, без долгов. Подходит под ипотеку во всех банках.
+
+Просторная квартира в живописном районе с видом на набережную Иртыша!
+
+Звоните, договоримся о просмотре.
+
+Риелторов просьба не беспокоить. Продажа от собственника.</description>
+    <area>
+      <value>55</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>8</floor>
+    <floors-total>9</floors-total>
+    <building-type>кирпичный</building-type>
+    <balcony>лоджия</balcony>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>1984</built-year>
     <floor-covering>линолеум</floor-covering>
   </offer>
   <offer internal-id="1016991498">
@@ -108562,6 +108988,56 @@ Hap, City Centr, ТЦ «Центр», «Ивушка», Arzan City, City Food, �
     <balcony>лоджия</balcony>
     <ceiling-height>2.7</ceiling-height>
     <built-year>2023</built-year>
+    <floor-covering>ламинат</floor-covering>
+  </offer>
+  <offer internal-id="1017814703">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1017814703</url>
+    <newobject-id />
+    <last-update-date>2026-12-05T22:10:36+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>увалиева, 8/1</address>
+      <latitude>49.887242</latitude>
+      <longitude>82.612307</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>25000000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/51/51e27e89-eca1-495e-9aa8-f76a38787d1c/1-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/51/51e27e89-eca1-495e-9aa8-f76a38787d1c/2-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/51/51e27e89-eca1-495e-9aa8-f76a38787d1c/3-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/51/51e27e89-eca1-495e-9aa8-f76a38787d1c/4-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/51/51e27e89-eca1-495e-9aa8-f76a38787d1c/5-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/51/51e27e89-eca1-495e-9aa8-f76a38787d1c/6-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/51/51e27e89-eca1-495e-9aa8-f76a38787d1c/7-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/51/51e27e89-eca1-495e-9aa8-f76a38787d1c/8-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/51/51e27e89-eca1-495e-9aa8-f76a38787d1c/9-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/51/51e27e89-eca1-495e-9aa8-f76a38787d1c/10-full.jpg</image>
+    <description>В залоге , монолитный дом, 2016 г.п., состояние: свободная планировка, потолки 2.5м., санузел раздельный, телефон: есть возможность подключения, интернет проводной, меблирована полностью, Рядом 48 школа аптека магазин мечеть фитнес центр</description>
+    <area>
+      <value>66.7</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>1</floor>
+    <floors-total>9</floors-total>
+    <building-type>монолит</building-type>
+    <balcony>балкон</balcony>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>2016</built-year>
     <floor-covering>ламинат</floor-covering>
   </offer>
   <offer internal-id="1017815261">

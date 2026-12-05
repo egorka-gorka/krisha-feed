@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-05T08:52:12+03:00</generation-date>
+  <generation-date>2026-12-05T08:57:13+03:00</generation-date>
   <offer internal-id="20803557">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -110864,7 +110864,7 @@ Hap, City Centr, ТЦ «Центр», «Ивушка», Arzan City, City Food, �
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1017941299</url>
     <newobject-id />
-    <last-update-date>2026-12-04T07:50:52+03:00</last-update-date>
+    <last-update-date>2026-12-05T08:52:55+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -110896,50 +110896,6 @@ Hap, City Centr, ТЦ «Центр», «Ивушка», Arzan City, City Food, �
     <ceiling-height>2.5</ceiling-height>
     <built-year>1988</built-year>
     <floor-covering>линолеум</floor-covering>
-  </offer>
-  <offer internal-id="1017941378">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <url>https://krisha.kz/a/show/1017941378</url>
-    <newobject-id />
-    <last-update-date>2026-12-03T14:30:09+03:00</last-update-date>
-    <location>
-      <country>Казахстан</country>
-      <region>Восточно-Казахстанская область</region>
-      <locality-name>Усть-Каменогорск</locality-name>
-      <address>Аль-Фараби, 46</address>
-      <latitude>49.896179574455</latitude>
-      <longitude>82.583472</longitude>
-    </location>
-    <sales-agent>
-      <phone />
-      <category>владелец</category>
-      <agency-id />
-      <url />
-    </sales-agent>
-    <price>
-      <value>25000000</value>
-      <currency>KZT</currency>
-    </price>
-    <image>https://alaps-photos-kr.kcdn.kz/webp/77/77d812bb-2c26-4d2a-b896-9fd28e3fab1d/1-full.jpg</image>
-    <image>https://alaps-photos-kr.kcdn.kz/webp/77/77d812bb-2c26-4d2a-b896-9fd28e3fab1d/2-full.jpg</image>
-    <image>https://alaps-photos-kr.kcdn.kz/webp/77/77d812bb-2c26-4d2a-b896-9fd28e3fab1d/3-full.jpg</image>
-    <image>https://alaps-photos-kr.kcdn.kz/webp/77/77d812bb-2c26-4d2a-b896-9fd28e3fab1d/4-full.jpg</image>
-    <image>https://alaps-photos-kr.kcdn.kz/webp/77/77d812bb-2c26-4d2a-b896-9fd28e3fab1d/5-full.jpg</image>
-    <image>https://alaps-photos-kr.kcdn.kz/webp/77/77d812bb-2c26-4d2a-b896-9fd28e3fab1d/6-full.jpg</image>
-    <description>2020 г.п., состояние: свежий ремонт, потолки 2.8м., санузел раздельный, телефон: есть возможность подключения, интернет проводной, меблирована полностью, Возможен Торг Остовляю полностью с мебелью</description>
-    <area>
-      <value>72</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>2</rooms>
-    <bathroom-unit>раздельный</bathroom-unit>
-    <floor>1</floor>
-    <floors-total>9</floors-total>
-    <balcony>балкон</balcony>
-    <ceiling-height>2.8</ceiling-height>
-    <built-year>2020</built-year>
   </offer>
   <offer internal-id="1017943511">
     <type>продажа</type>

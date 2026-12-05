@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-05T23:13:33+03:00</generation-date>
+  <generation-date>2026-12-05T23:18:56+03:00</generation-date>
   <offer internal-id="20803557">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -18303,7 +18303,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/761050196</url>
     <newobject-id />
-    <last-update-date>2026-12-01T03:44:29+03:00</last-update-date>
+    <last-update-date>2026-12-05T23:14:48+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -18322,14 +18322,14 @@ S квартиры =47м2.
       <value>24000000</value>
       <currency>KZT</currency>
     </price>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/73/7331046d-fd4d-4bfb-9b4d-6be80f098757/1-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/73/7331046d-fd4d-4bfb-9b4d-6be80f098757/2-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/73/7331046d-fd4d-4bfb-9b4d-6be80f098757/3-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/73/7331046d-fd4d-4bfb-9b4d-6be80f098757/4-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/73/7331046d-fd4d-4bfb-9b4d-6be80f098757/5-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/73/7331046d-fd4d-4bfb-9b4d-6be80f098757/6-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/73/7331046d-fd4d-4bfb-9b4d-6be80f098757/7-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/73/7331046d-fd4d-4bfb-9b4d-6be80f098757/8-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/73/7331046d-fd4d-4bfb-9b4d-6be80f098757/1-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/73/7331046d-fd4d-4bfb-9b4d-6be80f098757/2-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/73/7331046d-fd4d-4bfb-9b4d-6be80f098757/3-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/73/7331046d-fd4d-4bfb-9b4d-6be80f098757/4-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/73/7331046d-fd4d-4bfb-9b4d-6be80f098757/5-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/73/7331046d-fd4d-4bfb-9b4d-6be80f098757/6-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/73/7331046d-fd4d-4bfb-9b4d-6be80f098757/7-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/73/7331046d-fd4d-4bfb-9b4d-6be80f098757/8-full.jpg</image>
     <description>кирпичный дом, 1959 г.п., потолки 3м., санузел раздельный, Продается 3х комнатная квартира сталинка. Квартира очень светлая, две спальни угловые. Все окна выходят во двор. Детская площадка, чистый подъезд</description>
     <area>
       <value>80</value>
@@ -97537,6 +97537,65 @@ Hap, City Centr, ТЦ «Центр», «Ивушка», Arzan City, City Food, �
     <floors-total>5</floors-total>
     <ceiling-height>2.5</ceiling-height>
     <built-year>1987</built-year>
+    <floor-covering>линолеум</floor-covering>
+  </offer>
+  <offer internal-id="1017158608">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1017158608</url>
+    <newobject-id />
+    <last-update-date>2026-12-05T23:14:06+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Перспективная, 7</address>
+      <latitude>50.236148144677</latitude>
+      <longitude>82.250134950388</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>3500000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/b5/b529892e-2a6d-4558-ab01-7a0275168530/1-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/b5/b529892e-2a6d-4558-ab01-7a0275168530/2-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/b5/b529892e-2a6d-4558-ab01-7a0275168530/3-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/b5/b529892e-2a6d-4558-ab01-7a0275168530/4-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/b5/b529892e-2a6d-4558-ab01-7a0275168530/5-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/b5/b529892e-2a6d-4558-ab01-7a0275168530/6-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/b5/b529892e-2a6d-4558-ab01-7a0275168530/7-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/b5/b529892e-2a6d-4558-ab01-7a0275168530/8-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/b5/b529892e-2a6d-4558-ab01-7a0275168530/9-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/b5/b529892e-2a6d-4558-ab01-7a0275168530/10-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/b5/b529892e-2a6d-4558-ab01-7a0275168530/11-full.jpg</image>
+    <description>Квартира в хорошем жилом состоянии, с аккуратным ремонтом. Уютная атмосфера, чистота и частично имеющаяся мебель позволяют новым владельцам заселиться без необходимости сразу заниматься обустройством.
+Преимущества квартиры:
+2 полноценные комнаты;
+общая площадь — 50 м²;
+аккуратный ремонт;
+частично меблирована;
+Печное отопление;
+подходит для комфортного проживания.
+Квартира станет хорошим вариантом как для молодой семьи, так и для тех, кто ищет собственное жильё.
+Звоните, чтобы узнать подробности и договориться о просмотре!</description>
+    <area>
+      <value>50</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>1</floor>
+    <floors-total>3</floors-total>
+    <building-type>кирпичный</building-type>
+    <balcony>балкон</balcony>
+    <built-year>1985</built-year>
     <floor-covering>линолеум</floor-covering>
   </offer>
   <offer internal-id="1017163759">

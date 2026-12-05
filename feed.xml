@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-05T10:47:48+03:00</generation-date>
+  <generation-date>2026-12-05T10:52:49+03:00</generation-date>
   <offer internal-id="20803557">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -21390,50 +21390,6 @@ S квартиры =47м2.
     <building-type>панельный</building-type>
     <ceiling-height>2.5</ceiling-height>
     <built-year>1963</built-year>
-  </offer>
-  <offer internal-id="1001118099">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <url>https://krisha.kz/a/show/1001118099</url>
-    <newobject-id />
-    <last-update-date>2026-12-01T16:46:44+03:00</last-update-date>
-    <location>
-      <country>Казахстан</country>
-      <region>Восточно-Казахстанская область</region>
-      <locality-name>Усть-Каменогорск</locality-name>
-      <address>Егорова, 4</address>
-      <latitude>50.026225</latitude>
-      <longitude>82.740497</longitude>
-    </location>
-    <sales-agent>
-      <phone />
-      <category>владелец</category>
-      <agency-id />
-      <url />
-    </sales-agent>
-    <price>
-      <value>10200000</value>
-      <currency>KZT</currency>
-    </price>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/f4/f40d360c-2cdc-4641-93fd-03a5e9e8dda1/2-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/f4/f40d360c-2cdc-4641-93fd-03a5e9e8dda1/1-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/f4/f40d360c-2cdc-4641-93fd-03a5e9e8dda1/4-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/f4/f40d360c-2cdc-4641-93fd-03a5e9e8dda1/7-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/f4/f40d360c-2cdc-4641-93fd-03a5e9e8dda1/8-full.jpg</image>
-    <description>Пластиковые окна, не угловая, улучшенная, комнаты изолированы, счётчики, тихий двор.
-
-продам квартиру полутору дверь металлическая окна пластиковые на окнах решетки</description>
-    <area>
-      <value>30.3</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>1</rooms>
-    <floor>1</floor>
-    <floors-total>5</floors-total>
-    <building-type>панельный</building-type>
-    <ceiling-height>2.5</ceiling-height>
-    <built-year>1981</built-year>
   </offer>
   <offer internal-id="1001151685">
     <type>продажа</type>

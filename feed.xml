@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-06T12:27:47+03:00</generation-date>
+  <generation-date>2026-12-06T12:33:12+03:00</generation-date>
   <offer internal-id="20803557">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -5834,6 +5834,67 @@ Cчётчики горячей и холодной воды.
     <built-year>1991</built-year>
     <floor-covering>линолеум</floor-covering>
   </offer>
+  <offer internal-id="682861462">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/682861462</url>
+    <newobject-id />
+    <last-update-date>2026-12-06T12:30:38+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Новаторов, 13/1</address>
+      <latitude>49.952266</latitude>
+      <longitude>82.647369</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>33000000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/34/348f4563-c48f-421c-8e3b-3a65102cb051/18-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/34/348f4563-c48f-421c-8e3b-3a65102cb051/19-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/34/348f4563-c48f-421c-8e3b-3a65102cb051/20-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/34/348f4563-c48f-421c-8e3b-3a65102cb051/21-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/34/348f4563-c48f-421c-8e3b-3a65102cb051/22-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/34/348f4563-c48f-421c-8e3b-3a65102cb051/23-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/34/348f4563-c48f-421c-8e3b-3a65102cb051/24-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/34/348f4563-c48f-421c-8e3b-3a65102cb051/25-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/34/348f4563-c48f-421c-8e3b-3a65102cb051/26-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/34/348f4563-c48f-421c-8e3b-3a65102cb051/27-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/34/348f4563-c48f-421c-8e3b-3a65102cb051/28-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/34/348f4563-c48f-421c-8e3b-3a65102cb051/29-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/34/348f4563-c48f-421c-8e3b-3a65102cb051/30-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/34/348f4563-c48f-421c-8e3b-3a65102cb051/31-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/34/348f4563-c48f-421c-8e3b-3a65102cb051/32-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/34/348f4563-c48f-421c-8e3b-3a65102cb051/33-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/34/348f4563-c48f-421c-8e3b-3a65102cb051/34-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/34/348f4563-c48f-421c-8e3b-3a65102cb051/35-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/34/348f4563-c48f-421c-8e3b-3a65102cb051/36-full.jpg</image>
+    <description>Пластиковые окна, улучшенная, комнаты изолированы, кладовка, счётчики, тихий двор.
+
+Дом 1976 года постройки. Кирпичный. Рядом с физико-математическим лицеем, ул. Новаторов 13/1. Квартира светлая, солнечная, теплая. Прекрасный вид из окон. В квартире установлены стеклопакеты. Поменяна проводка. Широкие подоконники. Балкон под решеткой. Большая пятиугольная кухня -студия 14 кв, хол 14 кв, детская 12 кв, вторая комната 18м2 пятиугольная на окнах решетки, зал 18 кв, гардеробная. одноподъездный дом, на площадке по три квартиры. Чистый и светлый подъезд. Произведен ремонт кровли ризолином! Большая парковка напротив подъезда. До школы 100 метров. Подходит под ипотеку. Торг уместен!</description>
+    <area>
+      <value>80</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>3</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>5</floor>
+    <floors-total>5</floors-total>
+    <building-type>кирпичный</building-type>
+    <balcony>балкон</balcony>
+    <ceiling-height>2.7</ceiling-height>
+    <built-year>1976</built-year>
+    <floor-covering>ламинат</floor-covering>
+  </offer>
   <offer internal-id="682928049">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -7183,6 +7244,53 @@ Cчётчики горячей и холодной воды.
     <ceiling-height>2.5</ceiling-height>
     <built-year>2005</built-year>
     <floor-covering>ламинат</floor-covering>
+  </offer>
+  <offer internal-id="686648822">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/686648822</url>
+    <newobject-id />
+    <last-update-date>2026-12-06T12:31:10+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Кокжал-барака, 2/1</address>
+      <latitude>49.894078</latitude>
+      <longitude>82.600001</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>28000000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/87/8788c17a-b761-49ca-80fe-74750bc0677a/1-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/87/8788c17a-b761-49ca-80fe-74750bc0677a/2-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/87/8788c17a-b761-49ca-80fe-74750bc0677a/3-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/87/8788c17a-b761-49ca-80fe-74750bc0677a/4-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/87/8788c17a-b761-49ca-80fe-74750bc0677a/5-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/87/8788c17a-b761-49ca-80fe-74750bc0677a/6-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/87/8788c17a-b761-49ca-80fe-74750bc0677a/7-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/87/8788c17a-b761-49ca-80fe-74750bc0677a/8-full.jpg</image>
+    <description>кирпичный дом, 2014 г.п., состояние: свежий ремонт, потолки 2.7м., санузел раздельный, телефон: есть возможность подключения, интернет ADSL, меблирована частично, Неугловая, теплая чистая квартира, расположение отличное, в шаговой доступности школы, садики, магазины, остановки</description>
+    <area>
+      <value>59</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>3</floor>
+    <floors-total>5</floors-total>
+    <building-type>кирпичный</building-type>
+    <balcony>лоджия</balcony>
+    <ceiling-height>2.7</ceiling-height>
+    <built-year>2014</built-year>
   </offer>
   <offer internal-id="686654327">
     <type>продажа</type>
@@ -11973,6 +12081,52 @@ Cчётчики горячей и холодной воды.
     <ceiling-height>2.5</ceiling-height>
     <built-year>1980</built-year>
   </offer>
+  <offer internal-id="694203381">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/694203381</url>
+    <newobject-id />
+    <last-update-date>2026-12-06T12:31:53+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Сатпаева, 2</address>
+      <latitude>49.895887622048</latitude>
+      <longitude>82.619688066132</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>30000000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/e6/e6da481a-0439-4df4-9a1b-0ab331117c6b/1-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/e6/e6da481a-0439-4df4-9a1b-0ab331117c6b/2-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/e6/e6da481a-0439-4df4-9a1b-0ab331117c6b/3-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/e6/e6da481a-0439-4df4-9a1b-0ab331117c6b/5-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/e6/e6da481a-0439-4df4-9a1b-0ab331117c6b/6-full.jpg</image>
+    <description>Пластиковые окна, комнаты изолированы, счётчики, тихий двор.
+
+Продается 3-х комнатная квартира по ул. Сатпаева- 2 на КШТ, 65кв. Две лоджий застеклены ; зимой очень тепло. Разумный торг реальному покупателю при осмотре. Этаж 8/10, кирпичная, с инфраструктурой. Рядом № 26-я школа, школа № 44, № 45-я школа через дорогу. За домом аллея. Частично меблированная. 30 000 000 т.</description>
+    <area>
+      <value>65</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>3</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>8</floor>
+    <floors-total>10</floors-total>
+    <building-type>кирпичный</building-type>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>1992</built-year>
+    <floor-covering>линолеум</floor-covering>
+  </offer>
   <offer internal-id="694243587">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -12418,6 +12572,51 @@ Cчётчики горячей и холодной воды.
     <building-type>панельный</building-type>
     <ceiling-height>2.5</ceiling-height>
     <built-year>1984</built-year>
+    <floor-covering>линолеум</floor-covering>
+  </offer>
+  <offer internal-id="694578595">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/694578595</url>
+    <newobject-id />
+    <last-update-date>2026-12-06T12:32:36+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>гвардейская, 24</address>
+      <latitude>49.993349</latitude>
+      <longitude>82.659586</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>8000000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/39/394fb647-2dec-4fed-a0f3-845a076ac96b/8-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/39/394fb647-2dec-4fed-a0f3-845a076ac96b/9-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/39/394fb647-2dec-4fed-a0f3-845a076ac96b/10-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/39/394fb647-2dec-4fed-a0f3-845a076ac96b/11-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/39/394fb647-2dec-4fed-a0f3-845a076ac96b/12-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/39/394fb647-2dec-4fed-a0f3-845a076ac96b/13-full.jpg</image>
+    <description>кирпичный дом, 1957 г.п., состояние: не новый, но аккуратный ремонт, потолки 2.5м., санузел совмещенный, меблирована частично, Рядом оптовая база Дина. Авто рынок. Автобусы 32-6-6б -67</description>
+    <area>
+      <value>38.6</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <bathroom-unit>совмещенный</bathroom-unit>
+    <floor>1</floor>
+    <floors-total>2</floors-total>
+    <building-type>кирпичный</building-type>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>1957</built-year>
     <floor-covering>линолеум</floor-covering>
   </offer>
   <offer internal-id="694611127">
@@ -18653,6 +18852,58 @@ S квартиры =47м2.
     <balcony>балкон</balcony>
     <built-year>1968</built-year>
     <floor-covering>ламинат</floor-covering>
+  </offer>
+  <offer internal-id="761043710">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/761043710</url>
+    <newobject-id />
+    <last-update-date>2026-12-06T12:33:12+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Космическая, 12/3</address>
+      <latitude>49.963231</latitude>
+      <longitude>82.610601</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>18900000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/ca/ca6964c5-5a07-4f9d-88ce-1a0e308fb808/9-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/ca/ca6964c5-5a07-4f9d-88ce-1a0e308fb808/1-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/ca/ca6964c5-5a07-4f9d-88ce-1a0e308fb808/2-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/ca/ca6964c5-5a07-4f9d-88ce-1a0e308fb808/3-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/ca/ca6964c5-5a07-4f9d-88ce-1a0e308fb808/4-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/ca/ca6964c5-5a07-4f9d-88ce-1a0e308fb808/5-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/ca/ca6964c5-5a07-4f9d-88ce-1a0e308fb808/6-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/ca/ca6964c5-5a07-4f9d-88ce-1a0e308fb808/7-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/ca/ca6964c5-5a07-4f9d-88ce-1a0e308fb808/8-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/ca/ca6964c5-5a07-4f9d-88ce-1a0e308fb808/10-full.jpg</image>
+    <description>Пластиковые окна, не угловая, улучшенная, комнаты изолированы, встроенная кухня, счётчики, тихий двор.
+
+Продается 2х комнатная квартира, рядом развитая инфраструктура. Школа номер 9, 11, 16. Детские сады, торговые дома в шаговой доступности. Рядом автобусные и трамвайные остановки</description>
+    <area>
+      <value>52</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>5</floor>
+    <floors-total>6</floors-total>
+    <building-type>панельный</building-type>
+    <balcony>балкон</balcony>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>1984</built-year>
+    <floor-covering>линолеум</floor-covering>
   </offer>
   <offer internal-id="761045196">
     <type>продажа</type>
@@ -100018,6 +100269,48 @@ Hap, City Centr, ТЦ «Центр», «Ивушка», Arzan City, City Food, �
     <ceiling-height>2.5</ceiling-height>
     <built-year>1968</built-year>
   </offer>
+  <offer internal-id="1017217556">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1017217556</url>
+    <newobject-id />
+    <last-update-date>2026-12-06T12:28:20+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Ильяса Есенберлина, 31/3</address>
+      <latitude>49.9072899996</latitude>
+      <longitude>82.600899</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>14000000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/30/30d7c5db-df9a-40f9-966a-f328183069dd/1-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/30/30d7c5db-df9a-40f9-966a-f328183069dd/2-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/30/30d7c5db-df9a-40f9-966a-f328183069dd/3-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/30/30d7c5db-df9a-40f9-966a-f328183069dd/4-full.jpg</image>
+    <description>кирпичный дом, 2019 г.п., состояние: не новый, но аккуратный ремонт, потолки 2.5м., Продам 1-комнатную, 4/5 этаж, неугловая, лоджия 6 метров</description>
+    <area>
+      <value>39</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <floor>4</floor>
+    <floors-total>5</floors-total>
+    <building-type>кирпичный</building-type>
+    <balcony>балкон</balcony>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>2019</built-year>
+  </offer>
   <offer internal-id="1017217701">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -116357,6 +116650,70 @@ Hap, City Centr, ТЦ «Центр», «Ивушка», Arzan City, City Food, �
     <ceiling-height>2.5</ceiling-height>
     <built-year>1981</built-year>
   </offer>
+  <offer internal-id="1017839362">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1017839362</url>
+    <newobject-id />
+    <last-update-date>2026-12-06T12:29:02+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Казахстан, 72</address>
+      <latitude>49.950745427974</latitude>
+      <longitude>82.631815064774</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>29300000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/f2/f25be04b-ff52-46e1-bf13-7746474055ab/1-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/f2/f25be04b-ff52-46e1-bf13-7746474055ab/2-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/f2/f25be04b-ff52-46e1-bf13-7746474055ab/3-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/f2/f25be04b-ff52-46e1-bf13-7746474055ab/4-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/f2/f25be04b-ff52-46e1-bf13-7746474055ab/5-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/f2/f25be04b-ff52-46e1-bf13-7746474055ab/6-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/f2/f25be04b-ff52-46e1-bf13-7746474055ab/7-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/f2/f25be04b-ff52-46e1-bf13-7746474055ab/8-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/f2/f25be04b-ff52-46e1-bf13-7746474055ab/9-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/f2/f25be04b-ff52-46e1-bf13-7746474055ab/10-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/f2/f25be04b-ff52-46e1-bf13-7746474055ab/11-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/f2/f25be04b-ff52-46e1-bf13-7746474055ab/12-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/f2/f25be04b-ff52-46e1-bf13-7746474055ab/13-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/f2/f25be04b-ff52-46e1-bf13-7746474055ab/14-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/f2/f25be04b-ff52-46e1-bf13-7746474055ab/15-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/f2/f25be04b-ff52-46e1-bf13-7746474055ab/16-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/f2/f25be04b-ff52-46e1-bf13-7746474055ab/17-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/f2/f25be04b-ff52-46e1-bf13-7746474055ab/18-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/f2/f25be04b-ff52-46e1-bf13-7746474055ab/19-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/f2/f25be04b-ff52-46e1-bf13-7746474055ab/20-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/f2/f25be04b-ff52-46e1-bf13-7746474055ab/21-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/f2/f25be04b-ff52-46e1-bf13-7746474055ab/22-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/f2/f25be04b-ff52-46e1-bf13-7746474055ab/23-full.jpg</image>
+    <description>Пластиковые окна, не угловая, улучшенная, комнаты изолированы, новая сантехника, кладовка.
+
+В подъезде сделан ремонт, два лифта, видеокамера. На первом этаже есть помещение для хранения великов и колясок. На восьмом этаже есть большая кладовка на 3 кв. Общий домовой счетчик тепла. Лоджия 6м и балкон, окны выходят на ул. Казахстан. Кв полностью мебельирована, холодильник и стир машина остаётся. Радиаторы заменены.</description>
+    <area>
+      <value>57.6</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>8</floor>
+    <floors-total>12</floors-total>
+    <building-type>кирпичный</building-type>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>1984</built-year>
+    <floor-covering>линолеум</floor-covering>
+  </offer>
   <offer internal-id="1017839681">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -121279,6 +121636,98 @@ Hap, City Centr, ТЦ «Центр», «Ивушка», Arzan City, City Food, �
     <ceiling-height>2.5</ceiling-height>
     <built-year>1976</built-year>
     <floor-covering>линолеум</floor-covering>
+  </offer>
+  <offer internal-id="1018024875">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1018024875</url>
+    <newobject-id />
+    <last-update-date>2026-12-06T12:29:34+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Бажова, 345</address>
+      <latitude>50.012404</latitude>
+      <longitude>82.544431</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>6700000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/5e/5ea50436-b3a5-4519-8b9b-74e945b2b8ab/1-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/5e/5ea50436-b3a5-4519-8b9b-74e945b2b8ab/2-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/5e/5ea50436-b3a5-4519-8b9b-74e945b2b8ab/3-full.jpg</image>
+    <description>Продам две комнаты в коммунальной квартире.
+Развитая инфраструктура, школа, д. сад, остановки, магазины все в шаговой доступности)
+Туалет свой, ванна на 3х хозяев.
+канализация и вода подведена к комнатам, есть возможность завести в комнаты.
+Пластиковые окна, легкий косметический ремонт.</description>
+    <area>
+      <value>36.6</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>3</floor>
+    <floors-total>5</floors-total>
+    <building-type>панельный</building-type>
+    <balcony>балкон</balcony>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>1984</built-year>
+  </offer>
+  <offer internal-id="1018025147">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1018025147</url>
+    <newobject-id />
+    <last-update-date>2026-12-06T12:30:06+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Победы, 5</address>
+      <latitude>49.944896464594</latitude>
+      <longitude>82.619473490321</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>26000000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/c5/c589b7a4-eb6b-4a4a-87e9-ceb2a6575360/1-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/c5/c589b7a4-eb6b-4a4a-87e9-ceb2a6575360/2-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/c5/c589b7a4-eb6b-4a4a-87e9-ceb2a6575360/3-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/c5/c589b7a4-eb6b-4a4a-87e9-ceb2a6575360/4-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/c5/c589b7a4-eb6b-4a4a-87e9-ceb2a6575360/5-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/c5/c589b7a4-eb6b-4a4a-87e9-ceb2a6575360/6-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/c5/c589b7a4-eb6b-4a4a-87e9-ceb2a6575360/7-full.jpg</image>
+    <description>кирпичный дом, 1982 г.п., состояние: не новый, но аккуратный ремонт, потолки 2.5м., санузел раздельный, интернет оптика, меблирована частично</description>
+    <area>
+      <value>58</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>14</floor>
+    <floors-total>14</floors-total>
+    <building-type>кирпичный</building-type>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>1982</built-year>
+    <floor-covering>ламинат</floor-covering>
   </offer>
   <offer internal-id="1018025893">
     <type>продажа</type>

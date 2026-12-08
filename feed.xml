@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-08T13:36:15+03:00</generation-date>
+  <generation-date>2026-12-08T15:26:38+03:00</generation-date>
   <offer internal-id="20803557">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -26889,57 +26889,6 @@ S квартиры =47м2.
     <building-type>кирпичный</building-type>
     <ceiling-height>3</ceiling-height>
     <built-year>1958</built-year>
-  </offer>
-  <offer internal-id="1002015381">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <url>https://krisha.kz/a/show/1002015381</url>
-    <newobject-id />
-    <last-update-date>2026-12-05T00:49:31+03:00</last-update-date>
-    <location>
-      <country>Казахстан</country>
-      <region>Восточно-Казахстанская область</region>
-      <locality-name>Усть-Каменогорск</locality-name>
-      <address>базова, 2/2</address>
-      <latitude>49.926452397904</latitude>
-      <longitude>82.626751450133</longitude>
-    </location>
-    <sales-agent>
-      <phone />
-      <category>владелец</category>
-      <agency-id />
-      <url />
-    </sales-agent>
-    <price>
-      <value>23500000</value>
-      <currency>KZT</currency>
-    </price>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/ee/eef5f7db-6c0f-48c0-b211-8176cd951239/1-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/ee/eef5f7db-6c0f-48c0-b211-8176cd951239/2-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/ee/eef5f7db-6c0f-48c0-b211-8176cd951239/3-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/ee/eef5f7db-6c0f-48c0-b211-8176cd951239/4-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/ee/eef5f7db-6c0f-48c0-b211-8176cd951239/5-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/ee/eef5f7db-6c0f-48c0-b211-8176cd951239/6-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/ee/eef5f7db-6c0f-48c0-b211-8176cd951239/7-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/ee/eef5f7db-6c0f-48c0-b211-8176cd951239/8-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/ee/eef5f7db-6c0f-48c0-b211-8176cd951239/9-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/ee/eef5f7db-6c0f-48c0-b211-8176cd951239/10-full.jpg</image>
-    <description>жил. комплекс Green Leaf, монолитный дом, 2023 г.п., состояние: свежий ремонт, потолки 2.8м., санузел раздельный, интернет ADSL, меблирована полностью, Чистая. уютная квартира в новом ЖК</description>
-    <area>
-      <value>40.3</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>1</rooms>
-    <bathroom-unit>раздельный</bathroom-unit>
-    <floor>2</floor>
-    <floors-total>12</floors-total>
-    <building-type>монолит</building-type>
-    <balcony>лоджия</balcony>
-    <ceiling-height>2.8</ceiling-height>
-    <built-year>2023</built-year>
-    <building-name>Green Leaf</building-name>
-    <floor-covering>ламинат</floor-covering>
   </offer>
   <offer internal-id="1002090958">
     <type>продажа</type>

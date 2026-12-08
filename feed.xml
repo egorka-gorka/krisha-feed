@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-08T17:12:17+03:00</generation-date>
+  <generation-date>2026-12-08T17:17:27+03:00</generation-date>
   <offer internal-id="20803557">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -32690,55 +32690,6 @@ S квартиры =47м2.
     <ceiling-height>2.7</ceiling-height>
     <built-year>2012</built-year>
     <floor-covering>ламинат</floor-covering>
-  </offer>
-  <offer internal-id="1004877003">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <url>https://krisha.kz/a/show/1004877003</url>
-    <newobject-id />
-    <last-update-date>2026-12-05T01:26:46+03:00</last-update-date>
-    <location>
-      <country>Казахстан</country>
-      <region>Восточно-Казахстанская область</region>
-      <locality-name>Усть-Каменогорск</locality-name>
-      <address>Базовая, 4/1</address>
-      <latitude>49.924681127288</latitude>
-      <longitude>82.63057299235</longitude>
-    </location>
-    <sales-agent>
-      <phone />
-      <category>владелец</category>
-      <agency-id />
-      <url />
-    </sales-agent>
-    <price>
-      <value>39500000</value>
-      <currency>KZT</currency>
-    </price>
-    <image>https://alaps-photos-kr.kcdn.kz/webp/0d/0d8bdfcf-3b69-4ee1-a6eb-c5d7529de6bb/1-full.jpg</image>
-    <image>https://alaps-photos-kr.kcdn.kz/webp/0d/0d8bdfcf-3b69-4ee1-a6eb-c5d7529de6bb/2-full.jpg</image>
-    <image>https://alaps-photos-kr.kcdn.kz/webp/0d/0d8bdfcf-3b69-4ee1-a6eb-c5d7529de6bb/3-full.jpg</image>
-    <image>https://alaps-photos-kr.kcdn.kz/webp/0d/0d8bdfcf-3b69-4ee1-a6eb-c5d7529de6bb/4-full.jpg</image>
-    <image>https://alaps-photos-kr.kcdn.kz/webp/0d/0d8bdfcf-3b69-4ee1-a6eb-c5d7529de6bb/5-full.jpg</image>
-    <image>https://alaps-photos-kr.kcdn.kz/webp/0d/0d8bdfcf-3b69-4ee1-a6eb-c5d7529de6bb/6-full.jpg</image>
-    <image>https://alaps-photos-kr.kcdn.kz/webp/0d/0d8bdfcf-3b69-4ee1-a6eb-c5d7529de6bb/7-full.jpg</image>
-    <image>https://alaps-photos-kr.kcdn.kz/webp/0d/0d8bdfcf-3b69-4ee1-a6eb-c5d7529de6bb/8-full.jpg</image>
-    <image>https://alaps-photos-kr.kcdn.kz/webp/0d/0d8bdfcf-3b69-4ee1-a6eb-c5d7529de6bb/9-full.jpg</image>
-    <image>https://alaps-photos-kr.kcdn.kz/webp/0d/0d8bdfcf-3b69-4ee1-a6eb-c5d7529de6bb/10-full.jpg</image>
-    <image>https://alaps-photos-kr.kcdn.kz/webp/0d/0d8bdfcf-3b69-4ee1-a6eb-c5d7529de6bb/11-full.jpg</image>
-    <description>жил. комплекс Novy Bereg, монолитный дом, 2023 г.п., потолки 2.8м., Неугловая, удобная планировка с большими комнатами, в квартире тепло и светло. Школа в 100 метрах, детские сады, торговый дом Maximall. На фото не вся мебель. Мебель и техника остается. Торг небольшой</description>
-    <area>
-      <value>72</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>2</rooms>
-    <floor>5</floor>
-    <floors-total>10</floors-total>
-    <building-type>монолит</building-type>
-    <ceiling-height>2.8</ceiling-height>
-    <built-year>2023</built-year>
-    <building-name>Novy Bereg</building-name>
   </offer>
   <offer internal-id="1004920073">
     <type>продажа</type>

@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-13T05:51:52+03:00</generation-date>
+  <generation-date>2026-12-13T05:57:02+03:00</generation-date>
   <offer internal-id="20803557">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -43724,7 +43724,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1008654895</url>
     <newobject-id />
-    <last-update-date>2026-12-09T15:45:17+03:00</last-update-date>
+    <last-update-date>2026-12-13T05:53:56+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -43743,10 +43743,10 @@ S квартиры =47м2.
       <value>13900000</value>
       <currency>KZT</currency>
     </price>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/57/57f1eac4-6cf8-4a92-87b7-5e5e9291d166/1-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/57/57f1eac4-6cf8-4a92-87b7-5e5e9291d166/2-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/57/57f1eac4-6cf8-4a92-87b7-5e5e9291d166/3-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/57/57f1eac4-6cf8-4a92-87b7-5e5e9291d166/5-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/57/57f1eac4-6cf8-4a92-87b7-5e5e9291d166/1-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/57/57f1eac4-6cf8-4a92-87b7-5e5e9291d166/2-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/57/57f1eac4-6cf8-4a92-87b7-5e5e9291d166/3-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/57/57f1eac4-6cf8-4a92-87b7-5e5e9291d166/5-full.jpg</image>
     <renovation>требует ремонта</renovation>
     <description>пол утеплён керамзитом и сделана стяжка, все трубы заменены и батареи, окна новые трёх слойный стеклопакет качественный профиль, необходим ремонт, квартира очень теплая. Рядом больница, школа, магазины, остановка, хороший торг</description>
     <area>
@@ -52773,7 +52773,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1010914921</url>
     <newobject-id />
-    <last-update-date>2026-12-06T09:15:09+03:00</last-update-date>
+    <last-update-date>2026-12-13T05:54:58+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -52792,21 +52792,21 @@ S квартиры =47м2.
       <value>18000000</value>
       <currency>KZT</currency>
     </price>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/b4/b432da12-b510-4cf4-a20c-7a1cb2e9ffe2/1-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/b4/b432da12-b510-4cf4-a20c-7a1cb2e9ffe2/2-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/b4/b432da12-b510-4cf4-a20c-7a1cb2e9ffe2/3-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/b4/b432da12-b510-4cf4-a20c-7a1cb2e9ffe2/4-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/b4/b432da12-b510-4cf4-a20c-7a1cb2e9ffe2/5-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/b4/b432da12-b510-4cf4-a20c-7a1cb2e9ffe2/6-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/b4/b432da12-b510-4cf4-a20c-7a1cb2e9ffe2/7-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/b4/b432da12-b510-4cf4-a20c-7a1cb2e9ffe2/8-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/b4/b432da12-b510-4cf4-a20c-7a1cb2e9ffe2/9-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/b4/b432da12-b510-4cf4-a20c-7a1cb2e9ffe2/10-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/b4/b432da12-b510-4cf4-a20c-7a1cb2e9ffe2/11-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/b4/b432da12-b510-4cf4-a20c-7a1cb2e9ffe2/12-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/b4/b432da12-b510-4cf4-a20c-7a1cb2e9ffe2/13-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/b4/b432da12-b510-4cf4-a20c-7a1cb2e9ffe2/14-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/b4/b432da12-b510-4cf4-a20c-7a1cb2e9ffe2/15-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/b4/b432da12-b510-4cf4-a20c-7a1cb2e9ffe2/1-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/b4/b432da12-b510-4cf4-a20c-7a1cb2e9ffe2/2-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/b4/b432da12-b510-4cf4-a20c-7a1cb2e9ffe2/3-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/b4/b432da12-b510-4cf4-a20c-7a1cb2e9ffe2/4-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/b4/b432da12-b510-4cf4-a20c-7a1cb2e9ffe2/5-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/b4/b432da12-b510-4cf4-a20c-7a1cb2e9ffe2/6-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/b4/b432da12-b510-4cf4-a20c-7a1cb2e9ffe2/7-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/b4/b432da12-b510-4cf4-a20c-7a1cb2e9ffe2/8-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/b4/b432da12-b510-4cf4-a20c-7a1cb2e9ffe2/9-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/b4/b432da12-b510-4cf4-a20c-7a1cb2e9ffe2/10-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/b4/b432da12-b510-4cf4-a20c-7a1cb2e9ffe2/11-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/b4/b432da12-b510-4cf4-a20c-7a1cb2e9ffe2/12-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/b4/b432da12-b510-4cf4-a20c-7a1cb2e9ffe2/13-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/b4/b432da12-b510-4cf4-a20c-7a1cb2e9ffe2/14-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/b4/b432da12-b510-4cf4-a20c-7a1cb2e9ffe2/15-full.jpg</image>
     <description>Срочно!Продам квартиру светлую и теплую в хорошем районе. Удобная планировка. В квартире сделан аккуратный ремонт.
 Преимущества: пластиковые окна, хорошие соседи, есть балкон, удобный этаж, чистый подъезд.
 Рядом находятся школы и садики …больница, рынок и торговые дома!
@@ -53145,6 +53145,54 @@ S квартиры =47м2.
     <ceiling-height>2.5</ceiling-height>
     <built-year>1983</built-year>
     <floor-covering>линолеум</floor-covering>
+  </offer>
+  <offer internal-id="1011036914">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1011036914</url>
+    <newobject-id />
+    <last-update-date>2026-12-13T05:52:55+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Мелиораторов, 1</address>
+      <latitude>49.955547</latitude>
+      <longitude>82.524614</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>30000000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/e2/e2f64657-e9c5-4c03-ae1d-2b4dbeff7eec/1-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/e2/e2f64657-e9c5-4c03-ae1d-2b4dbeff7eec/2-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/e2/e2f64657-e9c5-4c03-ae1d-2b4dbeff7eec/3-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/e2/e2f64657-e9c5-4c03-ae1d-2b4dbeff7eec/4-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/e2/e2f64657-e9c5-4c03-ae1d-2b4dbeff7eec/5-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/e2/e2f64657-e9c5-4c03-ae1d-2b4dbeff7eec/6-full.jpg</image>
+    <renovation>требует ремонта</renovation>
+    <description>Пластиковые окна, комнаты изолированы, кладовка.
+
+Квартира в двухквартирном доме + действующий бизнес (СТО), на участке 28 соток.
+Дом: Материал стен - керамзитобетон, снаружи облицован металлосайдингом с утеплением. Водопровод центральный, отопление местное, канализация - септик, электричество трёхфазное. Имеется баня, дровник, углярка, сарай, кладовки. Во дворе скважина с насосом и несколько больших ёмкостей для полива, есть теплица. На территории усадьбы располагается большой гараж с действующим бизнесом по ремонту топливоподающей аппаратуры дизелей. В гараже есть токарный и сверлильный станки, сварочный аппарат и много разного инструмента.</description>
+    <area>
+      <value>60</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>3</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>1</floor>
+    <floors-total>1</floors-total>
+    <building-type>панельный</building-type>
+    <ceiling-height>2.45</ceiling-height>
+    <built-year>1990</built-year>
   </offer>
   <offer internal-id="1011039034">
     <type>продажа</type>
@@ -65277,7 +65325,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1013126734</url>
     <newobject-id />
-    <last-update-date>2026-12-06T09:15:52+03:00</last-update-date>
+    <last-update-date>2026-12-13T05:56:00+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -65296,26 +65344,26 @@ S квартиры =47м2.
       <value>34000000</value>
       <currency>KZT</currency>
     </price>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/50/5054316b-2767-425d-8c1b-6e32593f03f3/1-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/50/5054316b-2767-425d-8c1b-6e32593f03f3/2-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/50/5054316b-2767-425d-8c1b-6e32593f03f3/3-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/50/5054316b-2767-425d-8c1b-6e32593f03f3/4-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/50/5054316b-2767-425d-8c1b-6e32593f03f3/5-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/50/5054316b-2767-425d-8c1b-6e32593f03f3/6-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/50/5054316b-2767-425d-8c1b-6e32593f03f3/7-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/50/5054316b-2767-425d-8c1b-6e32593f03f3/8-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/50/5054316b-2767-425d-8c1b-6e32593f03f3/9-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/50/5054316b-2767-425d-8c1b-6e32593f03f3/10-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/50/5054316b-2767-425d-8c1b-6e32593f03f3/11-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/50/5054316b-2767-425d-8c1b-6e32593f03f3/12-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/50/5054316b-2767-425d-8c1b-6e32593f03f3/13-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/50/5054316b-2767-425d-8c1b-6e32593f03f3/14-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/50/5054316b-2767-425d-8c1b-6e32593f03f3/15-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/50/5054316b-2767-425d-8c1b-6e32593f03f3/16-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/50/5054316b-2767-425d-8c1b-6e32593f03f3/17-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/50/5054316b-2767-425d-8c1b-6e32593f03f3/18-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/50/5054316b-2767-425d-8c1b-6e32593f03f3/19-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/50/5054316b-2767-425d-8c1b-6e32593f03f3/20-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/50/5054316b-2767-425d-8c1b-6e32593f03f3/1-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/50/5054316b-2767-425d-8c1b-6e32593f03f3/2-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/50/5054316b-2767-425d-8c1b-6e32593f03f3/3-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/50/5054316b-2767-425d-8c1b-6e32593f03f3/4-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/50/5054316b-2767-425d-8c1b-6e32593f03f3/5-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/50/5054316b-2767-425d-8c1b-6e32593f03f3/6-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/50/5054316b-2767-425d-8c1b-6e32593f03f3/7-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/50/5054316b-2767-425d-8c1b-6e32593f03f3/8-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/50/5054316b-2767-425d-8c1b-6e32593f03f3/9-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/50/5054316b-2767-425d-8c1b-6e32593f03f3/10-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/50/5054316b-2767-425d-8c1b-6e32593f03f3/11-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/50/5054316b-2767-425d-8c1b-6e32593f03f3/12-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/50/5054316b-2767-425d-8c1b-6e32593f03f3/13-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/50/5054316b-2767-425d-8c1b-6e32593f03f3/14-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/50/5054316b-2767-425d-8c1b-6e32593f03f3/15-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/50/5054316b-2767-425d-8c1b-6e32593f03f3/16-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/50/5054316b-2767-425d-8c1b-6e32593f03f3/17-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/50/5054316b-2767-425d-8c1b-6e32593f03f3/18-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/50/5054316b-2767-425d-8c1b-6e32593f03f3/19-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/50/5054316b-2767-425d-8c1b-6e32593f03f3/20-full.jpg</image>
     <description>Пластиковые окна, не угловая, кухня-студия, кладовка, тихий двор, кондиционер, удобно под коммерцию.
 
 срочно продается квартира, хороший район</description>
@@ -67905,7 +67953,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1013464560</url>
     <newobject-id />
-    <last-update-date>2026-12-06T09:16:24+03:00</last-update-date>
+    <last-update-date>2026-12-13T05:57:02+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -67924,11 +67972,11 @@ S квартиры =47м2.
       <value>71000000</value>
       <currency>KZT</currency>
     </price>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/9b/9bc13704-0e03-4d4a-ad28-8fd198d6c799/1-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/9b/9bc13704-0e03-4d4a-ad28-8fd198d6c799/2-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/9b/9bc13704-0e03-4d4a-ad28-8fd198d6c799/3-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/9b/9bc13704-0e03-4d4a-ad28-8fd198d6c799/4-full.jpg</image>
-    <description>жил. комплекс Prime Home, монолитный дом, 2024 г.п., потолки 3.3м., санузел 2 с/у и более, Есть несколько готовых вариантов планировок Рассмотрим обмен на дом Риелторов просьба не беспокоить</description>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/9b/9bc13704-0e03-4d4a-ad28-8fd198d6c799/1-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/9b/9bc13704-0e03-4d4a-ad28-8fd198d6c799/2-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/9b/9bc13704-0e03-4d4a-ad28-8fd198d6c799/3-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/9b/9bc13704-0e03-4d4a-ad28-8fd198d6c799/4-full.jpg</image>
+    <description>жил. комплекс Prime Home, монолитный дом, 2024 г.п., потолки 3.3м., санузел 2 с/у и более, Есть несколько готовых вариантов планировок Рассмотрим обмен на дом Риелторам просьба не беспокоить</description>
     <area>
       <value>146</value>
       <unit>кв.м</unit>

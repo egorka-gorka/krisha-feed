@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-13T17:23:48+03:00</generation-date>
+  <generation-date>2026-12-13T17:25:39+03:00</generation-date>
   <offer internal-id="20803557">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -68902,7 +68902,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1013631938</url>
     <newobject-id />
-    <last-update-date>2026-12-06T12:42:50+03:00</last-update-date>
+    <last-update-date>2026-12-13T17:25:39+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -134073,47 +134073,6 @@ AB Residence — это не просто квартира, а инвестиц�
     <building-type>кирпичный</building-type>
     <ceiling-height>2.5</ceiling-height>
     <built-year>1994</built-year>
-  </offer>
-  <offer internal-id="1018024336">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <url>https://krisha.kz/a/show/1018024336</url>
-    <newobject-id />
-    <last-update-date>2026-12-06T12:42:14+03:00</last-update-date>
-    <location>
-      <country>Казахстан</country>
-      <region>Восточно-Казахстанская область</region>
-      <locality-name>Усть-Каменогорск</locality-name>
-      <address>Казакстан, 64</address>
-      <latitude>49.944829</latitude>
-      <longitude>82.626743</longitude>
-    </location>
-    <sales-agent>
-      <phone />
-      <category>владелец</category>
-      <agency-id />
-      <url />
-    </sales-agent>
-    <price>
-      <value>32900000</value>
-      <currency>KZT</currency>
-    </price>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/ff/ff2f8ee9-2368-4fc7-b4bf-5018a67509d9/1-full.jpg</image>
-    <description>кирпичный дом, 1991 г.п., состояние: свежий ремонт, потолки 2.5м., санузел раздельный, телефон: есть возможность подключения, интернет через TV кабель, меблирована частично</description>
-    <area>
-      <value>62</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>3</rooms>
-    <bathroom-unit>раздельный</bathroom-unit>
-    <floor>2</floor>
-    <floors-total>10</floors-total>
-    <building-type>кирпичный</building-type>
-    <balcony>лоджия</balcony>
-    <ceiling-height>2.5</ceiling-height>
-    <built-year>1991</built-year>
-    <floor-covering>ламинат</floor-covering>
   </offer>
   <offer internal-id="1018024875">
     <type>продажа</type>

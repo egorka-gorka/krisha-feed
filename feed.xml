@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-12T17:51:15+03:00</generation-date>
+  <generation-date>2026-12-13T03:07:57+03:00</generation-date>
   <offer internal-id="20803557">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -139406,5 +139406,92 @@ AB Residence — это не просто квартира, а инвестиц�
     <building-type>кирпичный</building-type>
     <ceiling-height>2.5</ceiling-height>
     <built-year>2006</built-year>
+  </offer>
+  <offer internal-id="1018206459">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1018206459</url>
+    <newobject-id />
+    <last-update-date>2026-12-13T03:06:55+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Сатпаева, 36/2</address>
+      <latitude>49.906182</latitude>
+      <longitude>82.618712</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>25000000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/e3/e3a7bb16-9458-4a82-956d-7a713be2582c/1-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/e3/e3a7bb16-9458-4a82-956d-7a713be2582c/2-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/e3/e3a7bb16-9458-4a82-956d-7a713be2582c/3-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/e3/e3a7bb16-9458-4a82-956d-7a713be2582c/4-full.jpg</image>
+    <description>кирпичный дом, 2012 г.п., потолки 2.5м</description>
+    <area>
+      <value>44.8</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <floor>10</floor>
+    <building-type>кирпичный</building-type>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>2012</built-year>
+  </offer>
+  <offer internal-id="1018206617">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1018206617</url>
+    <newobject-id />
+    <last-update-date>2026-12-13T03:07:57+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Бажова, 333/3</address>
+      <latitude>50.009943</latitude>
+      <longitude>82.549973</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>14000000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/85/8532a2aa-a557-4df8-8682-c90a0fe0be9f/1-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/85/8532a2aa-a557-4df8-8682-c90a0fe0be9f/2-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/85/8532a2aa-a557-4df8-8682-c90a0fe0be9f/3-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/85/8532a2aa-a557-4df8-8682-c90a0fe0be9f/4-full.jpg</image>
+    <renovation>требует ремонта</renovation>
+    <description>Не угловая, кладовка, тихий двор.
+
+Продается 1.5 ком квартира, школа, остановка,больница,магазины и маркетплейсы в шаговой доступности,тихий спокойный район. Квартира зимой очень теплая, общедомовой счётчик горячей воды.</description>
+    <area>
+      <value>35</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <bathroom-unit>совмещенный</bathroom-unit>
+    <floor>4</floor>
+    <floors-total>5</floors-total>
+    <building-type>кирпичный</building-type>
+    <balcony>балкон</balcony>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>1980</built-year>
+    <floor-covering>линолеум</floor-covering>
   </offer>
 </realty-feed>

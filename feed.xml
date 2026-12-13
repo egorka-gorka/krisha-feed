@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-13T16:14:21+03:00</generation-date>
+  <generation-date>2026-12-13T16:19:55+03:00</generation-date>
   <offer internal-id="20803557">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -6184,7 +6184,7 @@ Cчётчики горячей и холодной воды.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/681973354</url>
     <newobject-id />
-    <last-update-date>2026-12-06T11:57:12+03:00</last-update-date>
+    <last-update-date>2026-12-13T16:19:55+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -52913,7 +52913,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1010882063</url>
     <newobject-id />
-    <last-update-date>2026-12-06T06:22:49+03:00</last-update-date>
+    <last-update-date>2026-12-13T16:16:24+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -83064,7 +83064,7 @@ Hap, City Centr, ТЦ «Центр», «Ивушка», Arzan City, City Food, �
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1015110790</url>
     <newobject-id />
-    <last-update-date>2026-12-13T07:41:30+03:00</last-update-date>
+    <last-update-date>2026-12-13T16:17:26+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -106271,49 +106271,6 @@ AB Residence — это не просто квартира, а инвестиц�
     <ceiling-height>2.6</ceiling-height>
     <built-year>2019</built-year>
     <floor-covering>линолеум</floor-covering>
-  </offer>
-  <offer internal-id="1016850754">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <url>https://krisha.kz/a/show/1016850754</url>
-    <newobject-id />
-    <last-update-date>2026-12-06T21:58:41+03:00</last-update-date>
-    <location>
-      <country>Казахстан</country>
-      <region>Восточно-Казахстанская область</region>
-      <locality-name>Усть-Каменогорск</locality-name>
-      <address>Космическая, 6/1</address>
-      <latitude>49.960606</latitude>
-      <longitude>82.607942</longitude>
-    </location>
-    <sales-agent>
-      <phone />
-      <category>владелец</category>
-      <agency-id />
-      <url />
-    </sales-agent>
-    <price>
-      <value>14300000</value>
-      <currency>KZT</currency>
-    </price>
-    <image>https://alaps-photos-kr.kcdn.kz/webp/33/33b483fa-eb29-49cb-8867-bd475b4d3e70/1-full.jpg</image>
-    <image>https://alaps-photos-kr.kcdn.kz/webp/33/33b483fa-eb29-49cb-8867-bd475b4d3e70/2-full.jpg</image>
-    <image>https://alaps-photos-kr.kcdn.kz/webp/33/33b483fa-eb29-49cb-8867-bd475b4d3e70/3-full.jpg</image>
-    <image>https://alaps-photos-kr.kcdn.kz/webp/33/33b483fa-eb29-49cb-8867-bd475b4d3e70/4-full.jpg</image>
-    <image>https://alaps-photos-kr.kcdn.kz/webp/33/33b483fa-eb29-49cb-8867-bd475b4d3e70/5-full.jpg</image>
-    <description>Продается 1, 5 улучшенной планировки в связи с переездом, квартира светлая, теплая, 3 этаж из 5, рядом находятся школа 9, лицей 34, детский сад, оптовка 8/1, базар Заречный. Бытовая техника вся новая, остается .</description>
-    <area>
-      <value>36.4</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>1</rooms>
-    <bathroom-unit>совмещенный</bathroom-unit>
-    <floor>3</floor>
-    <floors-total>5</floors-total>
-    <building-type>панельный</building-type>
-    <ceiling-height>2.5</ceiling-height>
-    <built-year>1980</built-year>
   </offer>
   <offer internal-id="1016852345">
     <type>продажа</type>
@@ -129700,6 +129657,49 @@ AB Residence — это не просто квартира, а инвестиц�
     <building-type>кирпичный</building-type>
     <ceiling-height>3</ceiling-height>
     <built-year>1959</built-year>
+  </offer>
+  <offer internal-id="1017853357">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1017853357</url>
+    <newobject-id />
+    <last-update-date>2026-12-13T16:15:23+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>САТПАЕВА, 30</address>
+      <latitude>50.041987</latitude>
+      <longitude>82.726241</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>12300000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/1e/1ef0f52d-4dfa-41a7-879b-b01e880b5f88/1-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/1e/1ef0f52d-4dfa-41a7-879b-b01e880b5f88/2-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/1e/1ef0f52d-4dfa-41a7-879b-b01e880b5f88/3-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/1e/1ef0f52d-4dfa-41a7-879b-b01e880b5f88/4-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/1e/1ef0f52d-4dfa-41a7-879b-b01e880b5f88/5-full.jpg</image>
+    <description>панельный дом, 1983 г.п., состояние: не новый, но аккуратный ремонт, потолки 2.5м., санузел совмещенный, УЛУЧШЕННАЯ, ПЕРЕПЛАНИРОВКА В 2Х, НЕУГЛОВАЯ, ТЕПЛАЯ, СВЕТЛАЯ, хороший двор, в шаговой доступности школа, дет сады, ЦОН, АПТЕКИ МАГАЗИНЫ, ледовый каток ЦЕНА НИЖЕ РЫНКА</description>
+    <area>
+      <value>35</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <bathroom-unit>совмещенный</bathroom-unit>
+    <floor>5</floor>
+    <floors-total>5</floors-total>
+    <building-type>панельный</building-type>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>1983</built-year>
   </offer>
   <offer internal-id="1017855300">
     <type>продажа</type>

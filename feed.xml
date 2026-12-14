@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-15T02:43:09+03:00</generation-date>
+  <generation-date>2026-12-15T02:48:18+03:00</generation-date>
   <offer internal-id="20803557">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -107502,6 +107502,60 @@ AB Residence — это не просто квартира, а инвестиц�
     <built-year>2004</built-year>
     <floor-covering>линолеум</floor-covering>
   </offer>
+  <offer internal-id="1016896889">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1016896889</url>
+    <newobject-id />
+    <last-update-date>2026-12-15T02:44:11+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Казахстан, 82</address>
+      <latitude>49.953698</latitude>
+      <longitude>82.634667</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>16500000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/89/8987fd91-60ab-4e33-ad62-acbea64a12d1/1-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/89/8987fd91-60ab-4e33-ad62-acbea64a12d1/2-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/89/8987fd91-60ab-4e33-ad62-acbea64a12d1/3-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/89/8987fd91-60ab-4e33-ad62-acbea64a12d1/4-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/89/8987fd91-60ab-4e33-ad62-acbea64a12d1/5-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/89/8987fd91-60ab-4e33-ad62-acbea64a12d1/6-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/89/8987fd91-60ab-4e33-ad62-acbea64a12d1/7-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/89/8987fd91-60ab-4e33-ad62-acbea64a12d1/8-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/89/8987fd91-60ab-4e33-ad62-acbea64a12d1/9-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/89/8987fd91-60ab-4e33-ad62-acbea64a12d1/10-full.jpg</image>
+    <description>Пластиковые окна, комнаты изолированы, кладовка, тихий двор, удобно под коммерцию.
+
+Продаётся светлая и уютная 2-х комнатная квартира площадью 41 кв. м., расположенная на первом этаже в самом центре города. Отличный вариант как для комфортного проживания, так и для коммерческого использования - например под магазин, офис или другой вид деятельности.
+Отличное расположение и развитая инфраструктура!
+В шаговой доступности находятся детские сады, школы, зеленый рынок, торговые дома и центры.
+Рядом расположены остановки общественного транспорта, откуда можно уехать практически в любую точку города.</description>
+    <area>
+      <value>41</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <bathroom-unit>совмещенный</bathroom-unit>
+    <floor>1</floor>
+    <floors-total>5</floors-total>
+    <building-type>панельный</building-type>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>1962</built-year>
+    <floor-covering>линолеум</floor-covering>
+  </offer>
   <offer internal-id="1016899824">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -139594,6 +139648,244 @@ AB Residence — это не просто квартира, а инвестиц�
     <balcony>лоджия</balcony>
     <ceiling-height>2.5</ceiling-height>
     <built-year>2007</built-year>
+    <floor-covering>линолеум</floor-covering>
+  </offer>
+  <offer internal-id="1018238192">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1018238192</url>
+    <newobject-id />
+    <last-update-date>2026-12-15T02:45:13+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>30 Гвардейской Дивизии, 16</address>
+      <latitude>49.962513</latitude>
+      <longitude>82.599578</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>11700000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/7a/7aca5e8c-df08-471d-b514-9f58c2c9a676/1-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/7a/7aca5e8c-df08-471d-b514-9f58c2c9a676/2-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/7a/7aca5e8c-df08-471d-b514-9f58c2c9a676/3-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/7a/7aca5e8c-df08-471d-b514-9f58c2c9a676/4-full.jpg</image>
+    <description>Продаётся 1,5-комнатная квартира!
+
+Кирпичный дом, хрущёвка. Общая площадь — 32 кв. м, 5/5 этаж. Квартира в хорошем состоянии, частично меблирована, имеется бытовая техника.
+
+Подходит под ипотеку во всех банках, кроме Отбасы банка.
+
+Район 45-й аптеки, ул. 30-й Гвардейской Дивизии, 16.</description>
+    <area>
+      <value>32</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <floor>5</floor>
+    <floors-total>5</floors-total>
+    <building-type>кирпичный</building-type>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>1960</built-year>
+  </offer>
+  <offer internal-id="1018245199">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1018245199</url>
+    <newobject-id />
+    <last-update-date>2026-12-15T02:46:15+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Пр.Аль-Фараби, 2/2</address>
+      <latitude>49.888008</latitude>
+      <longitude>82.620347</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>34000000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/d1/d1fbd33b-c31c-453c-9f03-8001c82bde89/2-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/d1/d1fbd33b-c31c-453c-9f03-8001c82bde89/3-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/d1/d1fbd33b-c31c-453c-9f03-8001c82bde89/4-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/d1/d1fbd33b-c31c-453c-9f03-8001c82bde89/5-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/d1/d1fbd33b-c31c-453c-9f03-8001c82bde89/6-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/d1/d1fbd33b-c31c-453c-9f03-8001c82bde89/7-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/d1/d1fbd33b-c31c-453c-9f03-8001c82bde89/8-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/d1/d1fbd33b-c31c-453c-9f03-8001c82bde89/9-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/d1/d1fbd33b-c31c-453c-9f03-8001c82bde89/10-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/d1/d1fbd33b-c31c-453c-9f03-8001c82bde89/11-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/d1/d1fbd33b-c31c-453c-9f03-8001c82bde89/12-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/d1/d1fbd33b-c31c-453c-9f03-8001c82bde89/13-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/d1/d1fbd33b-c31c-453c-9f03-8001c82bde89/14-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/d1/d1fbd33b-c31c-453c-9f03-8001c82bde89/15-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/d1/d1fbd33b-c31c-453c-9f03-8001c82bde89/16-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/d1/d1fbd33b-c31c-453c-9f03-8001c82bde89/17-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/d1/d1fbd33b-c31c-453c-9f03-8001c82bde89/18-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/d1/d1fbd33b-c31c-453c-9f03-8001c82bde89/19-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/d1/d1fbd33b-c31c-453c-9f03-8001c82bde89/20-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/d1/d1fbd33b-c31c-453c-9f03-8001c82bde89/21-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/d1/d1fbd33b-c31c-453c-9f03-8001c82bde89/22-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/d1/d1fbd33b-c31c-453c-9f03-8001c82bde89/23-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/d1/d1fbd33b-c31c-453c-9f03-8001c82bde89/24-full.jpg</image>
+    <description>Пластиковые окна, улучшенная, комнаты изолированы, счётчики, тихий двор, кондиционер.
+
+Продается 3-х комнатная квартира, улучшенной планировки в экологически чистом районе. Теплая, светлая.
+Рядом школа, садики, магазины, остановки. Балкон сделан фирмой "Евробалкон" - теплый пол, свет, шкаф, на балконе на окнах москитная сетка.
+Долгов нет. Куплена в ипотеке. Лифт работает. Есть видеонаблюдение. Стоянка для машин.</description>
+    <area>
+      <value>68.5</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>3</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>9</floor>
+    <floors-total>9</floors-total>
+    <building-type>монолит</building-type>
+    <balcony>балкон</balcony>
+    <ceiling-height>2.58</ceiling-height>
+    <built-year>2019</built-year>
+    <floor-covering>линолеум</floor-covering>
+  </offer>
+  <offer internal-id="1018246281">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1018246281</url>
+    <newobject-id />
+    <last-update-date>2026-12-15T02:47:16+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Назарбаева, 7</address>
+      <latitude>49.957558</latitude>
+      <longitude>82.609172</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>14500000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/c1/c12aa9b8-115d-4dfe-a33d-cdfaec048007/1-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/c1/c12aa9b8-115d-4dfe-a33d-cdfaec048007/2-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/c1/c12aa9b8-115d-4dfe-a33d-cdfaec048007/3-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/c1/c12aa9b8-115d-4dfe-a33d-cdfaec048007/4-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/c1/c12aa9b8-115d-4dfe-a33d-cdfaec048007/5-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/c1/c12aa9b8-115d-4dfe-a33d-cdfaec048007/6-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/c1/c12aa9b8-115d-4dfe-a33d-cdfaec048007/7-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/c1/c12aa9b8-115d-4dfe-a33d-cdfaec048007/8-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/c1/c12aa9b8-115d-4dfe-a33d-cdfaec048007/9-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/c1/c12aa9b8-115d-4dfe-a33d-cdfaec048007/10-full.jpg</image>
+    <description>Пластиковые окна, встроенная кухня, новая сантехника, кладовка, тихий двор, удобно под коммерцию.
+
+Продам или поменяю квартиру 1,5 районе дворца спорта, Назарбаева 7. Возможем обмен с доплатой на 2,3 комнатные в районе дворца спорта, михаэлиса, космичечкая, 45 Ая аптека. Рассмотрим разные варианты.Квартира находится на первом этаже, остальные выкупленны под бизнес, окна выходят во двор. Поставленные недавно пластиковые окна, заменены трубы. Косметический ремонт, но нужны доделки. Квартира очень теплая.</description>
+    <area>
+      <value>33</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <bathroom-unit>совмещенный</bathroom-unit>
+    <floor>1</floor>
+    <floors-total>5</floors-total>
+    <building-type>кирпичный</building-type>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>1960</built-year>
+  </offer>
+  <offer internal-id="1018249389">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1018249389</url>
+    <newobject-id />
+    <last-update-date>2026-12-15T02:48:18+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Сатпева, 2/2</address>
+      <latitude>50.041096</latitude>
+      <longitude>82.731936</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>20000000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/fb/fb6a971f-2f28-455c-afe7-3c4d36929c43/1-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/fb/fb6a971f-2f28-455c-afe7-3c4d36929c43/2-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/fb/fb6a971f-2f28-455c-afe7-3c4d36929c43/3-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/fb/fb6a971f-2f28-455c-afe7-3c4d36929c43/4-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/fb/fb6a971f-2f28-455c-afe7-3c4d36929c43/5-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/fb/fb6a971f-2f28-455c-afe7-3c4d36929c43/6-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/fb/fb6a971f-2f28-455c-afe7-3c4d36929c43/7-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/fb/fb6a971f-2f28-455c-afe7-3c4d36929c43/8-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/fb/fb6a971f-2f28-455c-afe7-3c4d36929c43/9-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/fb/fb6a971f-2f28-455c-afe7-3c4d36929c43/10-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/fb/fb6a971f-2f28-455c-afe7-3c4d36929c43/11-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/fb/fb6a971f-2f28-455c-afe7-3c4d36929c43/12-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/fb/fb6a971f-2f28-455c-afe7-3c4d36929c43/13-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/fb/fb6a971f-2f28-455c-afe7-3c4d36929c43/14-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/fb/fb6a971f-2f28-455c-afe7-3c4d36929c43/15-full.jpg</image>
+    <description>Не угловая.
+
+ПРОДАЁТСЯ УЮТНАЯ ЕВРОДВУШКА!
+
+Квартира в отличном состоянии, сделан свежий современный ремонт. В квартире светло, чисто, уютно и сухо.
+
+Вся мебель, находящаяся в квартире, остаётся новым владельцам. Можно заехать и сразу жить!
+
+Очень удобное расположение:
+
+- Рядом остановки общественного транспорта;
+- Магазины находятся поблизости;
+- Недалеко расположены школы №45, №26 и №44;
+- Рядом детские сады «Ботақан» и «Жансая».
+
+Отличный вариант для комфортного проживания всей семьи!
+
+Квартира ждёт своих новых хозяев! Не упустите возможность приобрести уютное жильё!
+
+Телефон для связи:</description>
+    <area>
+      <value>45.6</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <bathroom-unit>совмещенный</bathroom-unit>
+    <floor>10</floor>
+    <floors-total>10</floors-total>
+    <building-type>монолит</building-type>
+    <balcony>балкон</balcony>
+    <ceiling-height>2.7</ceiling-height>
+    <built-year>2017</built-year>
     <floor-covering>линолеум</floor-covering>
   </offer>
   <offer internal-id="1018253155">

@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-14T08:49:31+03:00</generation-date>
+  <generation-date>2026-12-14T08:55:42+03:00</generation-date>
   <offer internal-id="20803557">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -1105,6 +1105,60 @@
     <balcony>балкон</balcony>
     <ceiling-height>3</ceiling-height>
     <built-year>1953</built-year>
+    <floor-covering>линолеум</floor-covering>
+  </offer>
+  <offer internal-id="663530301">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/663530301</url>
+    <newobject-id />
+    <last-update-date>2026-12-14T08:52:37+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Севастопольская, 3/1</address>
+      <latitude>49.965619</latitude>
+      <longitude>82.580031</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>21000000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/d0/d06270e9-5cb2-4c2e-b0ec-e366e85a0b12/6-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/d0/d06270e9-5cb2-4c2e-b0ec-e366e85a0b12/1-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/d0/d06270e9-5cb2-4c2e-b0ec-e366e85a0b12/18-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/d0/d06270e9-5cb2-4c2e-b0ec-e366e85a0b12/8-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/d0/d06270e9-5cb2-4c2e-b0ec-e366e85a0b12/16-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/d0/d06270e9-5cb2-4c2e-b0ec-e366e85a0b12/19-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/d0/d06270e9-5cb2-4c2e-b0ec-e366e85a0b12/7-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/d0/d06270e9-5cb2-4c2e-b0ec-e366e85a0b12/10-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/d0/d06270e9-5cb2-4c2e-b0ec-e366e85a0b12/11-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/d0/d06270e9-5cb2-4c2e-b0ec-e366e85a0b12/14-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/d0/d06270e9-5cb2-4c2e-b0ec-e366e85a0b12/15-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/d0/d06270e9-5cb2-4c2e-b0ec-e366e85a0b12/17-full.jpg</image>
+    <description>Пластиковые окна, не угловая, улучшенная, комнаты изолированы, встроенная кухня, новая сантехника, тихий двор.
+
+продам 2х квартиру, улучш. лоджия 3м. отвечу на вопросы сразу здесь: чтоб лишний раз не беспокоили. Первый этаж, улучшенной планировки, комнаты изолированны, большие, светлая, уютная. сырости нет и не было, в таких домах скорее не бывает. подвал абсалютно чистый и сухой, кск следит хорошо. Срочное продажа, переезд. документы в порядке, на ипотеку подходит. Уместный торг, трубы внутренние в отличном состоянии меняли, сантехника тоже.</description>
+    <area>
+      <value>51</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>1</floor>
+    <floors-total>5</floors-total>
+    <building-type>панельный</building-type>
+    <balcony>лоджия</balcony>
+    <ceiling-height>2.6</ceiling-height>
+    <built-year>1986</built-year>
     <floor-covering>линолеум</floor-covering>
   </offer>
   <offer internal-id="663534509">
@@ -28770,7 +28824,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1002331893</url>
     <newobject-id />
-    <last-update-date>2026-12-12T11:39:11+03:00</last-update-date>
+    <last-update-date>2026-12-14T08:50:33+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -40670,7 +40724,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1007375289</url>
     <newobject-id />
-    <last-update-date>2026-12-07T16:42:11+03:00</last-update-date>
+    <last-update-date>2026-12-14T08:50:33+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -40729,7 +40783,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1007423960</url>
     <newobject-id />
-    <last-update-date>2026-12-12T11:44:56+03:00</last-update-date>
+    <last-update-date>2026-12-14T08:50:33+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -42795,7 +42849,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1008412947</url>
     <newobject-id />
-    <last-update-date>2026-12-09T03:00:07+03:00</last-update-date>
+    <last-update-date>2026-12-14T08:50:33+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -44000,7 +44054,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1008816443</url>
     <newobject-id />
-    <last-update-date>2026-12-13T06:05:26+03:00</last-update-date>
+    <last-update-date>2026-12-14T08:50:33+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -47695,7 +47749,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1009657179</url>
     <newobject-id />
-    <last-update-date>2026-12-12T09:07:42+03:00</last-update-date>
+    <last-update-date>2026-12-14T08:50:33+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -55591,7 +55645,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1011537353</url>
     <newobject-id />
-    <last-update-date>2026-12-13T06:07:30+03:00</last-update-date>
+    <last-update-date>2026-12-14T08:50:33+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -71682,6 +71736,48 @@ S квартиры =47м2.
     <ceiling-height>2.7</ceiling-height>
     <built-year>1980</built-year>
   </offer>
+  <offer internal-id="1013969025">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1013969025</url>
+    <newobject-id />
+    <last-update-date>2026-12-14T08:53:39+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Серикбаева, 1/1</address>
+      <latitude>49.959065</latitude>
+      <longitude>82.59364</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>5200000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/af/af0d96f6-a3ec-443d-a144-a654aa560d2c/4-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/af/af0d96f6-a3ec-443d-a144-a654aa560d2c/3-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/af/af0d96f6-a3ec-443d-a144-a654aa560d2c/1-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/af/af0d96f6-a3ec-443d-a144-a654aa560d2c/2-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/af/af0d96f6-a3ec-443d-a144-a654aa560d2c/5-full.jpg</image>
+    <description>кирпичный дом, 1988 г.п., санузел раздельный</description>
+    <area>
+      <value>17</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>7</floor>
+    <floors-total>9</floors-total>
+    <building-type>кирпичный</building-type>
+    <built-year>1988</built-year>
+  </offer>
   <offer internal-id="1013982175">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -86570,7 +86666,7 @@ AB Residence — это не просто квартира, а инвестиц�
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1015405872</url>
     <newobject-id />
-    <last-update-date>2026-12-09T03:10:32+03:00</last-update-date>
+    <last-update-date>2026-12-14T08:50:33+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -90493,7 +90589,7 @@ AB Residence — это не просто квартира, а инвестиц�
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1015722233</url>
     <newobject-id />
-    <last-update-date>2026-12-12T09:11:59+03:00</last-update-date>
+    <last-update-date>2026-12-14T08:50:33+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -96592,7 +96688,7 @@ AB Residence — это не просто квартира, а инвестиц�
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1016203506</url>
     <newobject-id />
-    <last-update-date>2026-12-12T09:27:16+03:00</last-update-date>
+    <last-update-date>2026-12-14T08:50:33+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -100526,7 +100622,7 @@ AB Residence — это не просто квартира, а инвестиц�
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1016480565</url>
     <newobject-id />
-    <last-update-date>2026-12-09T05:03:03+03:00</last-update-date>
+    <last-update-date>2026-12-14T08:50:33+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -101096,7 +101192,7 @@ AB Residence — это не просто квартира, а инвестиц�
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1016523321</url>
     <newobject-id />
-    <last-update-date>2026-12-12T11:42:03+03:00</last-update-date>
+    <last-update-date>2026-12-14T08:50:33+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -105706,7 +105802,7 @@ AB Residence — это не просто квартира, а инвестиц�
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1016828655</url>
     <newobject-id />
-    <last-update-date>2026-12-07T16:42:43+03:00</last-update-date>
+    <last-update-date>2026-12-14T08:50:33+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -106921,7 +107017,7 @@ AB Residence — это не просто квартира, а инвестиц�
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1016896027</url>
     <newobject-id />
-    <last-update-date>2026-12-08T13:15:09+03:00</last-update-date>
+    <last-update-date>2026-12-14T08:50:33+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -116598,7 +116694,7 @@ AB Residence — это не просто квартира, а инвестиц�
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1017440215</url>
     <newobject-id />
-    <last-update-date>2026-12-09T05:10:15+03:00</last-update-date>
+    <last-update-date>2026-12-14T08:50:33+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -121821,7 +121917,7 @@ AB Residence — это не просто квартира, а инвестиц�
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1017630180</url>
     <newobject-id />
-    <last-update-date>2026-12-09T05:18:59+03:00</last-update-date>
+    <last-update-date>2026-12-14T08:50:33+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -128127,7 +128223,7 @@ AB Residence — это не просто квартира, а инвестиц�
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1017828949</url>
     <newobject-id />
-    <last-update-date>2026-12-07T08:06:02+03:00</last-update-date>
+    <last-update-date>2026-12-14T08:50:33+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -128697,7 +128793,7 @@ AB Residence — это не просто квартира, а инвестиц�
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1017838917</url>
     <newobject-id />
-    <last-update-date>2026-12-13T06:10:36+03:00</last-update-date>
+    <last-update-date>2026-12-14T08:50:33+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -129019,7 +129115,7 @@ AB Residence — это не просто квартира, а инвестиц�
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1017841914</url>
     <newobject-id />
-    <last-update-date>2026-12-07T08:06:02+03:00</last-update-date>
+    <last-update-date>2026-12-14T08:50:33+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -134486,7 +134582,7 @@ AB Residence — это не просто квартира, а инвестиц�
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1018038503</url>
     <newobject-id />
-    <last-update-date>2026-12-07T11:34:24+03:00</last-update-date>
+    <last-update-date>2026-12-14T08:50:33+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -138655,5 +138751,159 @@ AB Residence — это не просто квартира, а инвестиц�
     <building-type>монолит</building-type>
     <ceiling-height>2.5</ceiling-height>
     <built-year>2021</built-year>
+  </offer>
+  <offer internal-id="1018219506">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1018219506</url>
+    <newobject-id />
+    <last-update-date>2026-12-14T08:51:35+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Потанина, 27/1</address>
+      <latitude>49.957604</latitude>
+      <longitude>82.599417</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>15900000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/52/52f60f10-64b4-4128-96c2-2cfca0a5d118/1-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/52/52f60f10-64b4-4128-96c2-2cfca0a5d118/2-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/52/52f60f10-64b4-4128-96c2-2cfca0a5d118/3-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/52/52f60f10-64b4-4128-96c2-2cfca0a5d118/4-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/52/52f60f10-64b4-4128-96c2-2cfca0a5d118/5-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/52/52f60f10-64b4-4128-96c2-2cfca0a5d118/6-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/52/52f60f10-64b4-4128-96c2-2cfca0a5d118/7-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/52/52f60f10-64b4-4128-96c2-2cfca0a5d118/8-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/52/52f60f10-64b4-4128-96c2-2cfca0a5d118/9-full.jpg</image>
+    <description>панельный дом, 1976 г.п., потолки 2.5м., санузел раздельный, меблирована частично, Комнаты раздельные. Пластиковые окна.Балкон остеклён</description>
+    <area>
+      <value>43.7</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>5</floor>
+    <floors-total>5</floors-total>
+    <building-type>панельный</building-type>
+    <balcony>балкон</balcony>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>1976</built-year>
+  </offer>
+  <offer internal-id="1018228493">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1018228493</url>
+    <newobject-id />
+    <last-update-date>2026-12-14T08:54:40+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Жастар, 23</address>
+      <latitude>49.905289</latitude>
+      <longitude>82.614427</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>35500000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/18/18ee2270-c752-46fe-b1b9-03a4dbbbe575/1-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/18/18ee2270-c752-46fe-b1b9-03a4dbbbe575/2-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/18/18ee2270-c752-46fe-b1b9-03a4dbbbe575/3-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/18/18ee2270-c752-46fe-b1b9-03a4dbbbe575/4-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/18/18ee2270-c752-46fe-b1b9-03a4dbbbe575/5-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/18/18ee2270-c752-46fe-b1b9-03a4dbbbe575/6-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/18/18ee2270-c752-46fe-b1b9-03a4dbbbe575/7-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/18/18ee2270-c752-46fe-b1b9-03a4dbbbe575/8-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/18/18ee2270-c752-46fe-b1b9-03a4dbbbe575/9-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/18/18ee2270-c752-46fe-b1b9-03a4dbbbe575/10-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/18/18ee2270-c752-46fe-b1b9-03a4dbbbe575/11-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/18/18ee2270-c752-46fe-b1b9-03a4dbbbe575/12-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/18/18ee2270-c752-46fe-b1b9-03a4dbbbe575/13-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/18/18ee2270-c752-46fe-b1b9-03a4dbbbe575/14-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/18/18ee2270-c752-46fe-b1b9-03a4dbbbe575/15-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/18/18ee2270-c752-46fe-b1b9-03a4dbbbe575/16-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/18/18ee2270-c752-46fe-b1b9-03a4dbbbe575/17-full.jpg</image>
+    <description>Продается 3-х комнатная квартира общей площадью 83,9 кв.м. по адресу Жастар 23 (бывшая Комсомольская) Квартира расположена на 2 этаже 5 этажного дома. Квартира просторная, частично меблирована, теплая, средний ремонт, большой и длинный балкон, стояки и сантехнические трубы заменены, не угловая, не в залоге, тихий двор. Во дворе находится хоккейная коробка, детская площадка, продуктовые магазины. В шаговой доступности 3 школы, детская областная больница.</description>
+    <area>
+      <value>83.9</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>3</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>2</floor>
+    <floors-total>5</floors-total>
+    <building-type>панельный</building-type>
+    <balcony>лоджия</balcony>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>1991</built-year>
+    <floor-covering>линолеум</floor-covering>
+  </offer>
+  <offer internal-id="1018228525">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1018228525</url>
+    <newobject-id />
+    <last-update-date>2026-12-14T08:55:42+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Виноградова, 23</address>
+      <latitude>49.966505</latitude>
+      <longitude>82.588637</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>31000000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/8e/8e58e5be-18b0-48d9-9ded-1fa076090523/1-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/8e/8e58e5be-18b0-48d9-9ded-1fa076090523/2-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/8e/8e58e5be-18b0-48d9-9ded-1fa076090523/3-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/8e/8e58e5be-18b0-48d9-9ded-1fa076090523/4-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/8e/8e58e5be-18b0-48d9-9ded-1fa076090523/5-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/8e/8e58e5be-18b0-48d9-9ded-1fa076090523/6-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/8e/8e58e5be-18b0-48d9-9ded-1fa076090523/7-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/8e/8e58e5be-18b0-48d9-9ded-1fa076090523/8-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/8e/8e58e5be-18b0-48d9-9ded-1fa076090523/9-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/8e/8e58e5be-18b0-48d9-9ded-1fa076090523/10-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/8e/8e58e5be-18b0-48d9-9ded-1fa076090523/11-full.jpg</image>
+    <description>панельный дом, 1982 г.п., потолки 2.5м., санузел совмещенный, меблирована полностью, Продается квартира улучшенной планировки, тёплая, с ремонтом, срочно! Полностью с мебелью. Звоните!</description>
+    <area>
+      <value>52</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <bathroom-unit>совмещенный</bathroom-unit>
+    <floor>3</floor>
+    <floors-total>5</floors-total>
+    <building-type>панельный</building-type>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>1982</built-year>
   </offer>
 </realty-feed>

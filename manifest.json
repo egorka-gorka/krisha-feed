@@ -1,15 +1,15 @@
 {
   "counts": {
-    "feed.xml": 2468,
-    "removed.json": 333,
-    "removed.xml": 333
+    "feed.xml": 2467,
+    "removed.json": 334,
+    "removed.xml": 334
   },
-  "revision": "55def114ca8c989ca2f8e7f10664905539f51a1af4abbaa852c94ffaa13f513c",
+  "revision": "e11d10e1d260b5b90b1b49baa688c469d63bad0edcf72416b93e670c8b8e9ab4",
   "schema": 2,
-  "sequence": 1928,
+  "sequence": 1929,
   "sha256": {
-    "feed.xml": "60f5ca4c8c2ddef418373418084c5fabb8bc3cba7af9b711961ebb62cfebbe52",
-    "removed.json": "0b7e70f362affc6c09d7714ad92ed36f716018cb82ae345f04413537e44aa4df",
-    "removed.xml": "756f472e2447393d79f2fe3b81150525ca58a018c906265c44f52b26dd83f1d8"
+    "feed.xml": "3e7b087a3f0e2477a18cd45881460e51a3e93ed5ea3e86890d3aba2c5a112e18",
+    "removed.json": "d922da9cdd58954eb5e436ec3af3cc36243d89d023cc5d1fb37a432f6b6e93d3",
+    "removed.xml": "83e58665a459ec1a4895b45c51ebaffa6a134e676adc39d0a2f331d9d1441f37"
   }
 }

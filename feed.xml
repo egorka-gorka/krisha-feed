@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-15T23:26:10+03:00</generation-date>
+  <generation-date>2026-12-15T23:31:13+03:00</generation-date>
   <offer internal-id="20803557">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -45074,7 +45074,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1009034864</url>
     <newobject-id />
-    <last-update-date>2026-12-15T13:32:04+03:00</last-update-date>
+    <last-update-date>2026-12-15T23:26:53+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -62593,64 +62593,6 @@ S квартиры =47м2.
     <built-year>1988</built-year>
     <floor-covering>линолеум</floor-covering>
   </offer>
-  <offer internal-id="1012621163">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <url>https://krisha.kz/a/show/1012621163</url>
-    <newobject-id />
-    <last-update-date>2026-12-09T01:12:30+03:00</last-update-date>
-    <location>
-      <country>Казахстан</country>
-      <region>Восточно-Казахстанская область</region>
-      <locality-name>Усть-Каменогорск</locality-name>
-      <address>Кокжал Барака</address>
-      <latitude>49.892349</latitude>
-      <longitude>82.618748</longitude>
-    </location>
-    <sales-agent>
-      <phone />
-      <category>владелец</category>
-      <agency-id />
-      <url />
-    </sales-agent>
-    <price>
-      <value>27000000</value>
-      <currency>KZT</currency>
-    </price>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/6c/6c2df947-855d-4b10-8f2d-d59d43f268a9/1-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/6c/6c2df947-855d-4b10-8f2d-d59d43f268a9/2-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/6c/6c2df947-855d-4b10-8f2d-d59d43f268a9/3-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/6c/6c2df947-855d-4b10-8f2d-d59d43f268a9/4-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/6c/6c2df947-855d-4b10-8f2d-d59d43f268a9/5-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/6c/6c2df947-855d-4b10-8f2d-d59d43f268a9/6-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/6c/6c2df947-855d-4b10-8f2d-d59d43f268a9/7-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/6c/6c2df947-855d-4b10-8f2d-d59d43f268a9/8-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/6c/6c2df947-855d-4b10-8f2d-d59d43f268a9/9-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/6c/6c2df947-855d-4b10-8f2d-d59d43f268a9/10-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/6c/6c2df947-855d-4b10-8f2d-d59d43f268a9/11-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/6c/6c2df947-855d-4b10-8f2d-d59d43f268a9/12-full.jpg</image>
-    <description>С 25.09 до 15.10 цена за наличный расчет 25, 5 млн. Срочно цена временная. После этого периода 27 млн
-Дом бизнес класса (травертин)
-7 этаж из 8
-В доме имеется подземный паркинг, баня для жильцов жк бесплатно
-Беседки с мангальной зоной так же для жильцов бесплатно
-В доме имеется тренажерный зал
-Развитая инфраструктура в шаговой доступности школы, сады, кофейни.
-Охраняемый, безопасный двор
-Без ключевой доступ в квартиру</description>
-    <area>
-      <value>57</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>2</rooms>
-    <floor>7</floor>
-    <floors-total>8</floors-total>
-    <building-type>монолит</building-type>
-    <ceiling-height>3</ceiling-height>
-    <built-year>2019</built-year>
-    <building-name>Оазис</building-name>
-  </offer>
   <offer internal-id="1012623733">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -64901,58 +64843,6 @@ S квартиры =47м2.
     <floors-total>9</floors-total>
     <balcony>балкон</balcony>
     <built-year>1990</built-year>
-  </offer>
-  <offer internal-id="1012965891">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <url>https://krisha.kz/a/show/1012965891</url>
-    <newobject-id />
-    <last-update-date>2026-12-09T01:13:13+03:00</last-update-date>
-    <location>
-      <country>Казахстан</country>
-      <region>Восточно-Казахстанская область</region>
-      <locality-name>Усть-Каменогорск</locality-name>
-      <address>Увалиева, 8</address>
-      <latitude>49.886859</latitude>
-      <longitude>82.613853</longitude>
-    </location>
-    <sales-agent>
-      <phone />
-      <category>владелец</category>
-      <agency-id />
-      <url />
-    </sales-agent>
-    <price>
-      <value>38500000</value>
-      <currency>KZT</currency>
-    </price>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/b8/b861d4aa-978e-4bcc-8402-207f9ee03a47/13-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/b8/b861d4aa-978e-4bcc-8402-207f9ee03a47/14-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/b8/b861d4aa-978e-4bcc-8402-207f9ee03a47/15-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/b8/b861d4aa-978e-4bcc-8402-207f9ee03a47/2-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/b8/b861d4aa-978e-4bcc-8402-207f9ee03a47/3-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/b8/b861d4aa-978e-4bcc-8402-207f9ee03a47/4-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/b8/b861d4aa-978e-4bcc-8402-207f9ee03a47/7-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/b8/b861d4aa-978e-4bcc-8402-207f9ee03a47/8-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/b8/b861d4aa-978e-4bcc-8402-207f9ee03a47/9-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/b8/b861d4aa-978e-4bcc-8402-207f9ee03a47/10-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/b8/b861d4aa-978e-4bcc-8402-207f9ee03a47/11-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/b8/b861d4aa-978e-4bcc-8402-207f9ee03a47/12-full.jpg</image>
-    <description>Светлая и тёплая квартира в хорошем районе. Общая площадь- 83 кВ. м. Удобная планировка, просторная кухня, раздельный санузел, имеется удобная кладовая для хранения вещей. Выполнен качественный ремонт, установлены пластиковые окна. Квартира находится на 2 этаже 9-этажного дома. Рядом школа #48, детские сады, магазины, остановки. Тихий двор. Квартира продается с мебелью и всей необходимой бытовой техникой. Реальному покупателю будет торг. Поможем с оформлением ипотеки.</description>
-    <area>
-      <value>83</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>3</rooms>
-    <bathroom-unit>раздельный</bathroom-unit>
-    <floor>2</floor>
-    <floors-total>9</floors-total>
-    <building-type>монолит</building-type>
-    <balcony>лоджия</balcony>
-    <ceiling-height>2.5</ceiling-height>
-    <built-year>2017</built-year>
-    <floor-covering>ламинат</floor-covering>
   </offer>
   <offer internal-id="1012966724">
     <type>продажа</type>
@@ -73146,7 +73036,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1014099462</url>
     <newobject-id />
-    <last-update-date>2026-12-12T06:23:03+03:00</last-update-date>
+    <last-update-date>2026-12-15T23:29:03+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -74935,7 +74825,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1014316677</url>
     <newobject-id />
-    <last-update-date>2026-12-09T01:14:40+03:00</last-update-date>
+    <last-update-date>2026-12-15T23:29:46+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -80849,7 +80739,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1014920086</url>
     <newobject-id />
-    <last-update-date>2026-12-09T01:15:23+03:00</last-update-date>
+    <last-update-date>2026-12-15T23:30:29+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -84995,7 +84885,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1015261771</url>
     <newobject-id />
-    <last-update-date>2026-12-09T01:16:06+03:00</last-update-date>
+    <last-update-date>2026-12-15T23:31:13+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>

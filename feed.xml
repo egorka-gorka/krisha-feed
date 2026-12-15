@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-15T05:11:39+03:00</generation-date>
+  <generation-date>2026-12-15T05:16:42+03:00</generation-date>
   <offer internal-id="20803557">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -65838,7 +65838,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1013264266</url>
     <newobject-id />
-    <last-update-date>2026-12-09T04:40:08+03:00</last-update-date>
+    <last-update-date>2026-12-15T05:13:05+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -71093,7 +71093,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1013951259</url>
     <newobject-id />
-    <last-update-date>2026-12-14T08:41:05+03:00</last-update-date>
+    <last-update-date>2026-12-15T05:13:49+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -74711,7 +74711,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1014401647</url>
     <newobject-id />
-    <last-update-date>2026-12-07T16:35:16+03:00</last-update-date>
+    <last-update-date>2026-12-15T05:12:22+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -91150,53 +91150,6 @@ AB Residence — это не просто квартира, а инвестиц�
     <ceiling-height>2.5</ceiling-height>
     <built-year>1973</built-year>
   </offer>
-  <offer internal-id="1015844051">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <url>https://krisha.kz/a/show/1015844051</url>
-    <newobject-id />
-    <last-update-date>2026-12-07T16:36:54+03:00</last-update-date>
-    <location>
-      <country>Казахстан</country>
-      <region>Восточно-Казахстанская область</region>
-      <locality-name>Усть-Каменогорск</locality-name>
-      <address>Аль-Фараби, 32</address>
-      <latitude>49.8899</latitude>
-      <longitude>82.59409</longitude>
-    </location>
-    <sales-agent>
-      <phone />
-      <category>владелец</category>
-      <agency-id />
-      <url />
-    </sales-agent>
-    <price>
-      <value>19000000</value>
-      <currency>KZT</currency>
-    </price>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/96/96fb50fd-b189-466b-b482-3285c7b0539c/1-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/96/96fb50fd-b189-466b-b482-3285c7b0539c/2-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/96/96fb50fd-b189-466b-b482-3285c7b0539c/3-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/96/96fb50fd-b189-466b-b482-3285c7b0539c/5-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/96/96fb50fd-b189-466b-b482-3285c7b0539c/6-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/96/96fb50fd-b189-466b-b482-3285c7b0539c/7-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/96/96fb50fd-b189-466b-b482-3285c7b0539c/8-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/96/96fb50fd-b189-466b-b482-3285c7b0539c/9-full.jpg</image>
-    <description>монолитный дом, 2019 г.п., состояние: свежий ремонт, санузел раздельный, без мебели, Продается однокомнатная квартира. Окна с двух сторон (кухня, зал-балкон). Косметический ремонт, без мебели, пустая, никто не проживает</description>
-    <area>
-      <value>43.7</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>1</rooms>
-    <bathroom-unit>раздельный</bathroom-unit>
-    <floor>4</floor>
-    <floors-total>9</floors-total>
-    <building-type>монолит</building-type>
-    <balcony>балкон</balcony>
-    <built-year>2019</built-year>
-    <floor-covering>линолеум</floor-covering>
-  </offer>
   <offer internal-id="1015847650">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -94569,7 +94522,7 @@ AB Residence — это не просто квартира, а инвестиц�
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1016085094</url>
     <newobject-id />
-    <last-update-date>2026-12-09T04:40:08+03:00</last-update-date>
+    <last-update-date>2026-12-15T05:15:15+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -95104,7 +95057,7 @@ AB Residence — это не просто квартира, а инвестиц�
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1016103401</url>
     <newobject-id />
-    <last-update-date>2026-12-08T02:54:10+03:00</last-update-date>
+    <last-update-date>2026-12-15T05:15:58+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -95162,7 +95115,7 @@ AB Residence — это не просто квартира, а инвестиц�
     <building-type>кирпичный</building-type>
     <balcony>лоджия</balcony>
     <ceiling-height>2.5</ceiling-height>
-    <built-year>2000</built-year>
+    <built-year>1996</built-year>
     <floor-covering>линолеум</floor-covering>
   </offer>
   <offer internal-id="1016112404">
@@ -106235,54 +106188,6 @@ AB Residence — это не просто квартира, а инвестиц�
     <ceiling-height>2.5</ceiling-height>
     <built-year>2021</built-year>
     <floor-covering>ламинат</floor-covering>
-  </offer>
-  <offer internal-id="1016903312">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <url>https://krisha.kz/a/show/1016903312</url>
-    <newobject-id />
-    <last-update-date>2026-12-07T16:38:30+03:00</last-update-date>
-    <location>
-      <country>Казахстан</country>
-      <region>Восточно-Казахстанская область</region>
-      <locality-name>Усть-Каменогорск</locality-name>
-      <address>Сатпаева 16/2, 93</address>
-      <latitude>50.022952586095</latitude>
-      <longitude>82.785835089944</longitude>
-    </location>
-    <sales-agent>
-      <phone />
-      <category>владелец</category>
-      <agency-id />
-      <url />
-    </sales-agent>
-    <price>
-      <value>14700000</value>
-      <currency>KZT</currency>
-    </price>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/17/17bda05c-0b1a-40c3-bf8e-c72a6bc1e19e/1-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/17/17bda05c-0b1a-40c3-bf8e-c72a6bc1e19e/2-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/17/17bda05c-0b1a-40c3-bf8e-c72a6bc1e19e/3-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/17/17bda05c-0b1a-40c3-bf8e-c72a6bc1e19e/4-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/17/17bda05c-0b1a-40c3-bf8e-c72a6bc1e19e/5-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/17/17bda05c-0b1a-40c3-bf8e-c72a6bc1e19e/6-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/17/17bda05c-0b1a-40c3-bf8e-c72a6bc1e19e/7-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/17/17bda05c-0b1a-40c3-bf8e-c72a6bc1e19e/8-full.jpg</image>
-    <description>Пластиковые окна, не угловая, улучшенная, новая сантехника, кладовка, счётчики, тихий двор.
-
-Улучшенная 35 кв, окна пластиковые, состояние хорошее, заезжай и живи. Всё в шаговой доступности. Школа 44, 24 дедсад, магазины, ЦОН, поликлинка, рынок Достык всё в шаговой доступности. срочно торг звоните в любое время.</description>
-    <area>
-      <value>35</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>1</rooms>
-    <bathroom-unit>совмещенный</bathroom-unit>
-    <floor>3</floor>
-    <floors-total>5</floors-total>
-    <building-type>панельный</building-type>
-    <ceiling-height>2.5</ceiling-height>
-    <built-year>1989</built-year>
   </offer>
   <offer internal-id="1016905582">
     <type>продажа</type>

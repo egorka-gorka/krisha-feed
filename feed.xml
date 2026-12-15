@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-15T05:38:27+03:00</generation-date>
+  <generation-date>2026-12-15T05:43:34+03:00</generation-date>
   <offer internal-id="20803557">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -17404,7 +17404,7 @@ ____
     <category>квартира</category>
     <url>https://krisha.kz/a/show/697388364</url>
     <newobject-id />
-    <last-update-date>2026-12-15T05:30:08+03:00</last-update-date>
+    <last-update-date>2026-12-15T05:40:37+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -20110,7 +20110,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/699616753</url>
     <newobject-id />
-    <last-update-date>2026-12-08T17:46:25+03:00</last-update-date>
+    <last-update-date>2026-12-15T05:39:11+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -29297,7 +29297,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1002908559</url>
     <newobject-id />
-    <last-update-date>2026-12-15T02:51:24+03:00</last-update-date>
+    <last-update-date>2026-12-15T05:40:37+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -33554,7 +33554,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1004612899</url>
     <newobject-id />
-    <last-update-date>2026-12-15T02:52:27+03:00</last-update-date>
+    <last-update-date>2026-12-15T05:40:37+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -33665,7 +33665,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1004675015</url>
     <newobject-id />
-    <last-update-date>2026-12-13T16:21:59+03:00</last-update-date>
+    <last-update-date>2026-12-15T05:39:11+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -33706,7 +33706,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1004699371</url>
     <newobject-id />
-    <last-update-date>2026-12-13T16:23:01+03:00</last-update-date>
+    <last-update-date>2026-12-15T05:39:11+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -36623,6 +36623,43 @@ S квартиры =47м2.
     <ceiling-height>2.5</ceiling-height>
     <built-year>1991</built-year>
     <floor-covering>ламинат</floor-covering>
+  </offer>
+  <offer internal-id="1005724841">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1005724841</url>
+    <newobject-id />
+    <last-update-date>2026-12-15T05:42:51+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Пр. Сатпаева, 3</address>
+      <latitude>49.895802</latitude>
+      <longitude>82.622476</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>5000000</value>
+      <currency>KZT</currency>
+    </price>
+    <description>кирпичный дом, 1976 г.п., санузел совмещенный, В комнате имеется свой санузел (ванна, унитаз, раковина)</description>
+    <area>
+      <value>11</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <bathroom-unit>совмещенный</bathroom-unit>
+    <floor>6</floor>
+    <floors-total>9</floors-total>
+    <building-type>кирпичный</building-type>
+    <built-year>1976</built-year>
   </offer>
   <offer internal-id="1005744871">
     <type>продажа</type>
@@ -43682,7 +43719,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1008836459</url>
     <newobject-id />
-    <last-update-date>2026-12-15T05:30:52+03:00</last-update-date>
+    <last-update-date>2026-12-15T05:40:37+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -45217,7 +45254,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1009200094</url>
     <newobject-id />
-    <last-update-date>2026-12-13T16:25:05+03:00</last-update-date>
+    <last-update-date>2026-12-15T05:39:11+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -45276,13 +45313,77 @@ S квартиры =47м2.
     <built-year>1977</built-year>
     <floor-covering>линолеум</floor-covering>
   </offer>
+  <offer internal-id="1009206813">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1009206813</url>
+    <newobject-id />
+    <last-update-date>2026-12-15T05:43:34+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Аманжолова, 13/1</address>
+      <latitude>49.872103</latitude>
+      <longitude>82.480282</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>23500000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/b8/b8a8e5c9-789d-4501-83c5-9190c8d8e29f/1-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/b8/b8a8e5c9-789d-4501-83c5-9190c8d8e29f/2-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/b8/b8a8e5c9-789d-4501-83c5-9190c8d8e29f/3-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/b8/b8a8e5c9-789d-4501-83c5-9190c8d8e29f/4-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/b8/b8a8e5c9-789d-4501-83c5-9190c8d8e29f/5-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/b8/b8a8e5c9-789d-4501-83c5-9190c8d8e29f/6-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/b8/b8a8e5c9-789d-4501-83c5-9190c8d8e29f/7-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/b8/b8a8e5c9-789d-4501-83c5-9190c8d8e29f/8-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/b8/b8a8e5c9-789d-4501-83c5-9190c8d8e29f/9-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/b8/b8a8e5c9-789d-4501-83c5-9190c8d8e29f/10-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/b8/b8a8e5c9-789d-4501-83c5-9190c8d8e29f/11-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/b8/b8a8e5c9-789d-4501-83c5-9190c8d8e29f/12-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/b8/b8a8e5c9-789d-4501-83c5-9190c8d8e29f/13-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/b8/b8a8e5c9-789d-4501-83c5-9190c8d8e29f/14-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/b8/b8a8e5c9-789d-4501-83c5-9190c8d8e29f/15-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/b8/b8a8e5c9-789d-4501-83c5-9190c8d8e29f/16-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/b8/b8a8e5c9-789d-4501-83c5-9190c8d8e29f/17-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/b8/b8a8e5c9-789d-4501-83c5-9190c8d8e29f/18-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/b8/b8a8e5c9-789d-4501-83c5-9190c8d8e29f/19-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/b8/b8a8e5c9-789d-4501-83c5-9190c8d8e29f/20-full.jpg</image>
+    <description>Продаю двухкомнатную квартиру в экологическом чистом районе, в посёлке Касым Кайсенова. Центр Уланского района. Не далеко от города. В посёлке есть аптеки, школы, магазины, супермаркеты, игровые площадки. В город автобусы ездят каждые 30 минут. Квартира очень тёплая, даже жарко зимой.
+Есть застекленная лоджия 6 метров.
+Возле дома есть большая автостоянка.
+Можно обмен на двухкомнатную на КШТ.
+Звоните, приезжайте! Реальному покупателю, торг уместен.</description>
+    <area>
+      <value>64.1</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>1</floor>
+    <floors-total>5</floors-total>
+    <building-type>кирпичный</building-type>
+    <balcony>лоджия</balcony>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>2020</built-year>
+    <floor-covering>линолеум</floor-covering>
+  </offer>
   <offer internal-id="1009221702">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1009221702</url>
     <newobject-id />
-    <last-update-date>2026-12-15T03:41:52+03:00</last-update-date>
+    <last-update-date>2026-12-15T05:41:24+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -45428,7 +45529,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1009247445</url>
     <newobject-id />
-    <last-update-date>2026-12-15T01:35:17+03:00</last-update-date>
+    <last-update-date>2026-12-15T05:41:24+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -66415,7 +66516,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1013314650</url>
     <newobject-id />
-    <last-update-date>2026-12-13T16:29:12+03:00</last-update-date>
+    <last-update-date>2026-12-15T05:39:11+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -70821,7 +70922,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1013949108</url>
     <newobject-id />
-    <last-update-date>2026-12-13T16:30:14+03:00</last-update-date>
+    <last-update-date>2026-12-15T05:39:11+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -71172,7 +71273,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1013966188</url>
     <newobject-id />
-    <last-update-date>2026-12-15T04:21:23+03:00</last-update-date>
+    <last-update-date>2026-12-15T05:40:37+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -75492,7 +75593,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1014519220</url>
     <newobject-id />
-    <last-update-date>2026-12-13T16:31:16+03:00</last-update-date>
+    <last-update-date>2026-12-15T05:39:11+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -76929,7 +77030,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1014681410</url>
     <newobject-id />
-    <last-update-date>2026-12-15T03:37:06+03:00</last-update-date>
+    <last-update-date>2026-12-15T05:40:37+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -77722,7 +77823,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1014733712</url>
     <newobject-id />
-    <last-update-date>2026-12-15T01:35:17+03:00</last-update-date>
+    <last-update-date>2026-12-15T05:41:24+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -87337,7 +87438,7 @@ AB Residence — это не просто квартира, а инвестиц�
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1015502758</url>
     <newobject-id />
-    <last-update-date>2026-12-09T05:49:55+03:00</last-update-date>
+    <last-update-date>2026-12-15T05:39:11+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -95169,7 +95270,7 @@ AB Residence — это не просто квартира, а инвестиц�
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1016123467</url>
     <newobject-id />
-    <last-update-date>2026-12-15T01:35:17+03:00</last-update-date>
+    <last-update-date>2026-12-15T05:41:24+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -96073,7 +96174,7 @@ AB Residence — это не просто квартира, а инвестиц�
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1016213157</url>
     <newobject-id />
-    <last-update-date>2026-12-13T16:33:20+03:00</last-update-date>
+    <last-update-date>2026-12-15T05:39:11+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -97980,7 +98081,7 @@ AB Residence — это не просто квартира, а инвестиц�
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1016368147</url>
     <newobject-id />
-    <last-update-date>2026-12-15T01:35:17+03:00</last-update-date>
+    <last-update-date>2026-12-15T05:41:24+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -109170,7 +109271,7 @@ AB Residence — это не просто квартира, а инвестиц�
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1017056281</url>
     <newobject-id />
-    <last-update-date>2026-12-15T04:17:46+03:00</last-update-date>
+    <last-update-date>2026-12-15T05:41:24+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -110498,7 +110599,7 @@ AB Residence — это не просто квартира, а инвестиц�
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1017176797</url>
     <newobject-id />
-    <last-update-date>2026-12-15T04:22:06+03:00</last-update-date>
+    <last-update-date>2026-12-15T05:41:24+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -126749,7 +126850,7 @@ AB Residence — это не просто квартира, а инвестиц�
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1017825814</url>
     <newobject-id />
-    <last-update-date>2026-12-15T01:35:17+03:00</last-update-date>
+    <last-update-date>2026-12-15T05:41:24+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -127275,7 +127376,7 @@ AB Residence — это не просто квартира, а инвестиц�
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1017837499</url>
     <newobject-id />
-    <last-update-date>2026-12-15T01:35:17+03:00</last-update-date>
+    <last-update-date>2026-12-15T05:41:24+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -131369,7 +131470,7 @@ AB Residence — это не просто квартира, а инвестиц�
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1017981139</url>
     <newobject-id />
-    <last-update-date>2026-12-15T01:35:17+03:00</last-update-date>
+    <last-update-date>2026-12-15T05:41:24+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -133361,7 +133462,7 @@ AB Residence — это не просто квартира, а инвестиц�
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1018048050</url>
     <newobject-id />
-    <last-update-date>2026-12-15T03:39:39+03:00</last-update-date>
+    <last-update-date>2026-12-15T05:41:24+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -133419,7 +133520,7 @@ AB Residence — это не просто квартира, а инвестиц�
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1018055533</url>
     <newobject-id />
-    <last-update-date>2026-12-15T04:22:49+03:00</last-update-date>
+    <last-update-date>2026-12-15T05:41:24+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>

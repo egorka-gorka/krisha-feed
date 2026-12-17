@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-17T22:27:36+03:00</generation-date>
+  <generation-date>2026-12-17T22:33:22+03:00</generation-date>
   <offer internal-id="20803557">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -14649,6 +14649,46 @@ Cчётчики горячей и холодной воды.
     <built-year>2017</built-year>
     <floor-covering>линолеум</floor-covering>
   </offer>
+  <offer internal-id="695029520">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/695029520</url>
+    <newobject-id />
+    <last-update-date>2026-12-17T22:31:55+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>30 Гвардейской Дивизии, 26</address>
+      <latitude>49.962101</latitude>
+      <longitude>82.593371</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>4000000</value>
+      <currency>KZT</currency>
+    </price>
+    <description>Пластиковые окна, не угловая, тихий двор.
+
+Продам 1 комнату на 30 Гвардейской Дивизии 26, 5/5 этаж, секция на 5 хозяев,2 туалета и 1 ванная,не угловая , квартира уютная,светлая,чистая, квартире имеется телевизор, холодильник, двойная дверь , одно железная , кровать , шкаф, пластиковые окна, соседи тихие, во дворе детская площадка, район удобный, рядом школы , университеты "ВКГУ", "СДИ",колледжи</description>
+    <area>
+      <value>14</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <floor>5</floor>
+    <floors-total>5</floors-total>
+    <building-type>панельный</building-type>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>1980</built-year>
+    <floor-covering>линолеум</floor-covering>
+  </offer>
   <offer internal-id="695048117">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -16387,6 +16427,43 @@ Cчётчики горячей и холодной воды.
     <ceiling-height>2.5</ceiling-height>
     <built-year>2015</built-year>
     <floor-covering>линолеум</floor-covering>
+  </offer>
+  <offer internal-id="696584831">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/696584831</url>
+    <newobject-id />
+    <last-update-date>2026-12-17T22:29:45+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Адольфа Янушкевича, 90</address>
+      <latitude>49.942939</latitude>
+      <longitude>82.572656</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>11000000</value>
+      <currency>KZT</currency>
+    </price>
+    <description>панельный дом, 1969 г.п., состояние: свежий ремонт, потолки 2.5м</description>
+    <area>
+      <value>46</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <floor>1</floor>
+    <floors-total>2</floors-total>
+    <building-type>панельный</building-type>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>1969</built-year>
   </offer>
   <offer internal-id="696587783">
     <type>продажа</type>
@@ -46984,6 +47061,42 @@ S квартиры =47м2.
     <ceiling-height>2.5</ceiling-height>
     <built-year>1990</built-year>
     <floor-covering>ламинат</floor-covering>
+  </offer>
+  <offer internal-id="1009419459">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1009419459</url>
+    <newobject-id />
+    <last-update-date>2026-12-17T22:31:12+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Военный городок, 2</address>
+      <latitude>49.936463</latitude>
+      <longitude>82.501743</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>10000000</value>
+      <currency>KZT</currency>
+    </price>
+    <description>2010 г.п., санузел раздельный, меблирована полностью, 3 этаж теплая солнечная</description>
+    <area>
+      <value>33</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>3</floor>
+    <floors-total>5</floors-total>
+    <built-year>2010</built-year>
   </offer>
   <offer internal-id="1009427298">
     <type>продажа</type>
@@ -111449,6 +111562,43 @@ AB Residence — это не просто квартира, а инвестиц�
     <built-year>1979</built-year>
     <floor-covering>линолеум</floor-covering>
   </offer>
+  <offer internal-id="1017052318">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1017052318</url>
+    <newobject-id />
+    <last-update-date>2026-12-17T22:33:22+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Сатпаева, 5</address>
+      <latitude>50.04116</latitude>
+      <longitude>82.731424</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>5500000</value>
+      <currency>KZT</currency>
+    </price>
+    <description>кирпичный дом, 1980 г.п., потолки 2.5м., ПРОДАМ КОМНАТУ! Адрес: проспект Сатпаева, 5 Площадь: 24 кв. м Цена: 5 500 000 тенге. Комната в удобном расположении. Отличный вариант для проживания или инвестиций. По всем вопросам обращаться в личные сообщения</description>
+    <area>
+      <value>24</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <floor>6</floor>
+    <floors-total>9</floors-total>
+    <building-type>кирпичный</building-type>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>1980</built-year>
+  </offer>
   <offer internal-id="1017053794">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -123605,6 +123755,45 @@ AB Residence — это не просто квартира, а инвестиц�
     <ceiling-height>2.5</ceiling-height>
     <built-year>1969</built-year>
     <floor-covering>линолеум</floor-covering>
+  </offer>
+  <offer internal-id="1017632195">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1017632195</url>
+    <newobject-id />
+    <last-update-date>2026-12-17T22:32:38+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Набережная Славского, 28</address>
+      <latitude>49.944840999766</latitude>
+      <longitude>82.605444</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>24000000</value>
+      <currency>KZT</currency>
+    </price>
+    <description>кирпичный дом, 1970 г.п., состояние: не новый, но аккуратный ремонт, потолки 2.5м., санузел раздельный, меблирована частично, Комнаты на разные стороны дома: зал на р. Иртыш, спальня во двор. Кухня выходит тоже во двор</description>
+    <area>
+      <value>49.6</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>4</floor>
+    <floors-total>5</floors-total>
+    <building-type>кирпичный</building-type>
+    <balcony>балкон</balcony>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>1970</built-year>
   </offer>
   <offer internal-id="1017636547">
     <type>продажа</type>

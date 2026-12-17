@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-17T08:47:38+03:00</generation-date>
+  <generation-date>2026-12-17T08:52:41+03:00</generation-date>
   <offer internal-id="20803557">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -17322,6 +17322,47 @@ ____
     <built-year>2000</built-year>
     <floor-covering>линолеум</floor-covering>
   </offer>
+  <offer internal-id="697392752">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/697392752</url>
+    <newobject-id />
+    <last-update-date>2026-12-17T08:51:58+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Шлюзная, 2</address>
+      <latitude>49.894705</latitude>
+      <longitude>82.707691</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>11000000</value>
+      <currency>KZT</currency>
+    </price>
+    <description>Не угловая, счётчики, тихий двор.
+
+Продам или обменяю на большую квартиру или дом, в живописном и экологически чистом районе, отличный район и расположение, рядом красивейшие места реки Иртыш, отличные прогулки на свежем воздухе, продуктовые магазины, двор тихий и спокойный, напротив новая детская площадка, хорошие соседи, установили новые пластиковые трехкамерные окна</description>
+    <area>
+      <value>42.8</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <bathroom-unit>совмещенный</bathroom-unit>
+    <floor>1</floor>
+    <floors-total>3</floors-total>
+    <building-type>кирпичный</building-type>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>1962</built-year>
+    <floor-covering>линолеум</floor-covering>
+  </offer>
   <offer internal-id="697407730">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -19458,6 +19499,44 @@ S квартиры =47м2.
     <built-year>1971</built-year>
     <floor-covering>линолеум</floor-covering>
   </offer>
+  <offer internal-id="699083676">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/699083676</url>
+    <newobject-id />
+    <last-update-date>2026-12-17T08:49:05+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Сатпаева, 5</address>
+      <latitude>49.896759</latitude>
+      <longitude>82.623024</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>5000000</value>
+      <currency>KZT</currency>
+    </price>
+    <description>монолитный дом, 1986 г.п., состояние: не новый, но аккуратный ремонт, санузел совмещенный, меблирована частично, Район очень хороши. все в доступном месте</description>
+    <area>
+      <value>19</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <bathroom-unit>совмещенный</bathroom-unit>
+    <floor>8</floor>
+    <floors-total>9</floors-total>
+    <building-type>монолит</building-type>
+    <built-year>1986</built-year>
+    <floor-covering>линолеум</floor-covering>
+  </offer>
   <offer internal-id="699180370">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -20795,6 +20874,44 @@ S квартиры =47м2.
     <building-type>кирпичный</building-type>
     <ceiling-height>2.6</ceiling-height>
     <built-year>1960</built-year>
+    <floor-covering>линолеум</floor-covering>
+  </offer>
+  <offer internal-id="760330448">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/760330448</url>
+    <newobject-id />
+    <last-update-date>2026-12-17T08:52:41+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Назарбаева</address>
+      <latitude>49.963822</latitude>
+      <longitude>82.602148</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>23500000</value>
+      <currency>KZT</currency>
+    </price>
+    <description>кирпичный дом, 1978 г.п., состояние: не новый, но аккуратный ремонт, санузел раздельный, интернет через TV кабель, меблирована частично</description>
+    <area>
+      <value>89</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>4</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>5</floor>
+    <floors-total>5</floors-total>
+    <building-type>кирпичный</building-type>
+    <built-year>1978</built-year>
     <floor-covering>линолеум</floor-covering>
   </offer>
   <offer internal-id="760423287">
@@ -35964,6 +36081,48 @@ S квартиры =47м2.
     <building-type>кирпичный</building-type>
     <ceiling-height>2.5</ceiling-height>
     <built-year>1964</built-year>
+  </offer>
+  <offer internal-id="1005307989">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1005307989</url>
+    <newobject-id />
+    <last-update-date>2026-12-17T08:51:15+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Амурская, 5</address>
+      <latitude>49.963561</latitude>
+      <longitude>82.593335</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>35000000</value>
+      <currency>KZT</currency>
+    </price>
+    <description>Пластиковые окна, улучшенная, встроенная кухня, новая сантехника, счётчики, тихий двор, кондиционер.
+
+Продам 3х комнатную квартиру, в уютном тихом районе. Школы, детские сады, рынок дос-нар, супермаркет, магазины, автобусные остановки в шаговой доступности. В квартире сделан ремонт, линолиум, натяжные потолки, пластиковые окна с энергосберегающим стеклом,остается вся мебель в квартире. Квартира светлая, теплая, крыша перекрыта с гарантией на 10 лет. В подъезде делают ремонт каждые 3 года. Прекрасные соседи, место для вашего авто всегда есть.</description>
+    <area>
+      <value>71</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>3</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>5</floor>
+    <floors-total>5</floors-total>
+    <building-type>панельный</building-type>
+    <balcony>балкон</balcony>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>1990</built-year>
+    <floor-covering>линолеум</floor-covering>
   </offer>
   <offer internal-id="1005319486">
     <type>продажа</type>
@@ -54317,6 +54476,49 @@ S квартиры =47м2.
     <ceiling-height>2.5</ceiling-height>
     <built-year>1978</built-year>
     <floor-covering>линолеум</floor-covering>
+  </offer>
+  <offer internal-id="1011214668">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1011214668</url>
+    <newobject-id />
+    <last-update-date>2026-12-17T08:49:48+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Каныша Сатпаева</address>
+      <latitude>49.925509259858</latitude>
+      <longitude>82.628227651816</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>33000000</value>
+      <currency>KZT</currency>
+    </price>
+    <description>Пластиковые окна, не угловая, улучшенная, комнаты изолированы, встроенная кухня, новая сантехника, счётчики, тихий двор, кондиционер, удобно под коммерцию.
+
+Квартира теплая, очень уютная, ремонт аккуратный. Огромная 10 метровая застеклённая лоджия. Район новый, перспективный, очень удобный, детские площадки, детсад, школа, секции, магазины и супермаркеты, Максимол, спортивные комплексы.</description>
+    <area>
+      <value>62</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>1</floor>
+    <floors-total>16</floors-total>
+    <building-type>монолит</building-type>
+    <balcony>лоджия</balcony>
+    <ceiling-height>2.7</ceiling-height>
+    <built-year>2022</built-year>
+    <building-name>Park city</building-name>
+    <floor-covering>ламинат</floor-covering>
   </offer>
   <offer internal-id="1011217404">
     <type>продажа</type>
@@ -79791,6 +79993,55 @@ S квартиры =47м2.
     <ceiling-height>2.5</ceiling-height>
     <built-year>1978</built-year>
     <floor-covering>ламинат</floor-covering>
+  </offer>
+  <offer internal-id="1014802391">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1014802391</url>
+    <newobject-id />
+    <last-update-date>2026-12-17T08:50:31+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Сатпаева, 6/1</address>
+      <latitude>49.899318</latitude>
+      <longitude>82.62138</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>60000000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/0b/0b075df2-7c33-49f4-be84-61b4c4d848ec/1-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/0b/0b075df2-7c33-49f4-be84-61b4c4d848ec/2-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/0b/0b075df2-7c33-49f4-be84-61b4c4d848ec/3-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/0b/0b075df2-7c33-49f4-be84-61b4c4d848ec/4-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/0b/0b075df2-7c33-49f4-be84-61b4c4d848ec/5-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/0b/0b075df2-7c33-49f4-be84-61b4c4d848ec/6-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/0b/0b075df2-7c33-49f4-be84-61b4c4d848ec/7-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/0b/0b075df2-7c33-49f4-be84-61b4c4d848ec/8-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/0b/0b075df2-7c33-49f4-be84-61b4c4d848ec/9-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/0b/0b075df2-7c33-49f4-be84-61b4c4d848ec/10-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/0b/0b075df2-7c33-49f4-be84-61b4c4d848ec/11-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/0b/0b075df2-7c33-49f4-be84-61b4c4d848ec/12-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/0b/0b075df2-7c33-49f4-be84-61b4c4d848ec/13-full.jpg</image>
+    <description>Продам 4-х комнатную квартиру в центре КШТ. Просторная квартира для большой семьи. Вся инфраструктура рядом: школа, детский сад, ТД «Айгерим», ТД «Керуен», ТД «Достык», казпочта, ДоДо Пицца, Народный банк, Форте банк, остановка. Все в 5 минутах пешком. Двор большой, просторный. Хорошая детская площадка. Лоджия узаконена. Общая площадь : 102, 6 кв. м. Этаж: 4/6, дом панельный 1989 г.п. Комнаты: все изолированные. Санузел: раздельный. Окна: пластик. В подвале сделал новый ремонт труб. Документы: полный порядок, НЕ В ЗАЛОГЕ, ДОЛГОВ НЕТ. Готовы к сделке, ипотека - без проблем.</description>
+    <area>
+      <value>102.6</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>4</rooms>
+    <floor>4</floor>
+    <floors-total>6</floors-total>
+    <building-type>панельный</building-type>
+    <built-year>1989</built-year>
   </offer>
   <offer internal-id="1014815652">
     <type>продажа</type>

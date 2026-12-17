@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-17T22:33:22+03:00</generation-date>
+  <generation-date>2026-12-17T22:38:24+03:00</generation-date>
   <offer internal-id="20803557">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -28542,6 +28542,46 @@ S квартиры =47м2.
     <ceiling-height>2.5</ceiling-height>
     <built-year>1996</built-year>
     <floor-covering>ламинат</floor-covering>
+  </offer>
+  <offer internal-id="1002047009">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1002047009</url>
+    <newobject-id />
+    <last-update-date>2026-12-17T22:34:48+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Канипа битибаева, 10</address>
+      <latitude>49.964240656603</latitude>
+      <longitude>82.596054173751</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>5500000</value>
+      <currency>KZT</currency>
+    </price>
+    <renovation>требует ремонта</renovation>
+    <description>панельный дом, 1969 г.п., состояние: требует ремонта, потолки 2.5м., санузел раздельный, Доля 1/2 2х комнатной квартиры</description>
+    <area>
+      <value>18</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>2</floor>
+    <floors-total>5</floors-total>
+    <building-type>панельный</building-type>
+    <balcony>балкон</balcony>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>1969</built-year>
   </offer>
   <offer internal-id="1002090958">
     <type>продажа</type>
@@ -62488,6 +62528,57 @@ S квартиры =47м2.
     <balcony>лоджия</balcony>
     <ceiling-height>2.5</ceiling-height>
     <built-year>1981</built-year>
+  </offer>
+  <offer internal-id="1012527936">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1012527936</url>
+    <newobject-id />
+    <last-update-date>2026-12-17T22:34:05+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Казыбек би, 18/1</address>
+      <latitude>49.898326704928</latitude>
+      <longitude>82.616181032028</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>150000000</value>
+      <currency>KZT</currency>
+    </price>
+    <description>Пластиковые окна, улучшенная, комнаты изолированы, счётчики, тихий двор, кондиционер.
+
+Продаём светлую, тёплую и очень уютную квартиру с хорошим дорогим ремонтом. Делали всё качественно, для себя, на материалах и сантехнике не экономили.
+
+Квартира очень просторная: кухня — 39 м², комнаты — примерно по 33 м², есть отдельная гардеробная.
+
+В санузлах установлена сантехника Hansgrohe, унитаз и раковина Hatria. Кухня оборудована техникой Gorenje. Во всех комнатах красивые хрустальные люстры.
+
+Дом кирпично-монолитный, 2016 года постройки, квартира тёплая и светлая. Высота потолков — 2, 7 м. На окнах установлены решётки. Чистый подъезд, спокойный двор, есть охраняемая парковка.
+
+Расположение очень удобное для семьи: рядом рынок «Достык», детские сады «Балдырған» и «Мұрагер», школа №26, магазины, аптеки и остановки — всё рядом.
+
+Квартира в хорошем состоянии, можно заехать и жить без дополнительных вложений. Документы полностью в порядке.</description>
+    <area>
+      <value>183</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>5</rooms>
+    <floor>1</floor>
+    <floors-total>5</floors-total>
+    <building-type>монолит</building-type>
+    <ceiling-height>2.7</ceiling-height>
+    <built-year>2016</built-year>
+    <building-name>Green House</building-name>
+    <floor-covering>паркет</floor-covering>
   </offer>
   <offer internal-id="1012532256">
     <type>продажа</type>
@@ -96473,6 +96564,41 @@ AB Residence — это не просто квартира, а инвестиц�
     <built-year>2018</built-year>
     <floor-covering>ламинат</floor-covering>
   </offer>
+  <offer internal-id="1016087172">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1016087172</url>
+    <newobject-id />
+    <last-update-date>2026-12-17T22:35:31+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Рудная 10, 11</address>
+      <latitude>50.034361</latitude>
+      <longitude>82.547063</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>3500000</value>
+      <currency>KZT</currency>
+    </price>
+    <description>1960 г.п., потолки 2.7м</description>
+    <area>
+      <value>34</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <floor>1</floor>
+    <ceiling-height>2.7</ceiling-height>
+    <built-year>1960</built-year>
+  </offer>
   <offer internal-id="1016087325">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -114871,6 +114997,42 @@ AB Residence — это не просто квартира, а инвестиц�
     <built-year>1986</built-year>
     <floor-covering>ламинат</floor-covering>
   </offer>
+  <offer internal-id="1017252878">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1017252878</url>
+    <newobject-id />
+    <last-update-date>2026-12-17T22:36:58+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Сатпаева, 5</address>
+      <latitude>49.896759</latitude>
+      <longitude>82.623024</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>4000000</value>
+      <currency>KZT</currency>
+    </price>
+    <description>кирпичный дом, 1980 г.п., потолки 2.5м., санузел совмещенный, интернет ADSL, меблирована частично, Продам срочно комнату на кшт, 6 этаж есть кладовка</description>
+    <area>
+      <value>21</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <bathroom-unit>совмещенный</bathroom-unit>
+    <building-type>кирпичный</building-type>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>1980</built-year>
+  </offer>
   <offer internal-id="1017256946">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -119795,6 +119957,44 @@ AB Residence — это не просто квартира, а инвестиц�
     <floors-total>5</floors-total>
     <building-type>монолит</building-type>
     <built-year>1979</built-year>
+  </offer>
+  <offer internal-id="1017493689">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1017493689</url>
+    <newobject-id />
+    <last-update-date>2026-12-17T22:38:24+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Сатпаева, 5</address>
+      <latitude>49.896759</latitude>
+      <longitude>82.623024</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>9000000</value>
+      <currency>KZT</currency>
+    </price>
+    <renovation>требует ремонта</renovation>
+    <description>кирпичный дом, 1980 г.п., состояние: требует ремонта, санузел совмещенный, Продам полуторка на кшт на 6 этаже</description>
+    <area>
+      <value>38</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <bathroom-unit>совмещенный</bathroom-unit>
+    <floor>6</floor>
+    <floors-total>9</floors-total>
+    <building-type>кирпичный</building-type>
+    <built-year>1980</built-year>
   </offer>
   <offer internal-id="1017501074">
     <type>продажа</type>
@@ -130830,6 +131030,57 @@ AB Residence — это не просто квартира, а инвестиц�
     <ceiling-height>2.5</ceiling-height>
     <built-year>1988</built-year>
     <floor-covering>линолеум</floor-covering>
+  </offer>
+  <offer internal-id="1017846121">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1017846121</url>
+    <newobject-id />
+    <last-update-date>2026-12-17T22:36:15+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Гагарина, 17, 75</address>
+      <latitude>49.969593</latitude>
+      <longitude>82.584262</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>40000000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/3e/3e64a452-3df5-484d-83c4-2799f45bc82e/1-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/3e/3e64a452-3df5-484d-83c4-2799f45bc82e/2-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/3e/3e64a452-3df5-484d-83c4-2799f45bc82e/3-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/3e/3e64a452-3df5-484d-83c4-2799f45bc82e/4-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/3e/3e64a452-3df5-484d-83c4-2799f45bc82e/5-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/3e/3e64a452-3df5-484d-83c4-2799f45bc82e/6-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/3e/3e64a452-3df5-484d-83c4-2799f45bc82e/7-full.jpg</image>
+    <description>Пластиковые окна, не угловая, улучшенная, комнаты изолированы, встроенная кухня, кладовка, счётчики, тихий двор, кондиционер.
+
+Продается 4 комнатная квартира теплая, светлая.
+Окна цвета под дерево, на полу паркет, в кухне встроенная мебель, варочная, духовка, посудомоечная машина, в зале есть кондиционер, электрический теплый пол по всей квартире ( отлично в межсезоние),
+Две лоджии один большой из зала и детской можно заходить(смотрит во двор) второй из спальни( на сдадион Восток).
+По всем вопросам можете звонить.</description>
+    <area>
+      <value>92</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>4</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>1</floor>
+    <floors-total>9</floors-total>
+    <building-type>панельный</building-type>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>1991</built-year>
+    <floor-covering>паркет</floor-covering>
   </offer>
   <offer internal-id="1017849255">
     <type>продажа</type>

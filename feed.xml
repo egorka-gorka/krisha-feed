@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-17T00:49:43+03:00</generation-date>
+  <generation-date>2026-12-17T08:42:33+03:00</generation-date>
   <offer internal-id="20803557">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -21742,6 +21742,61 @@ S квартиры =47м2.
     <balcony>балкон</balcony>
     <built-year>1968</built-year>
     <floor-covering>ламинат</floor-covering>
+  </offer>
+  <offer internal-id="761040224">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/761040224</url>
+    <newobject-id />
+    <last-update-date>2026-12-17T02:22:10+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Утепова, 21</address>
+      <latitude>49.898796</latitude>
+      <longitude>82.61494</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>32000000</value>
+      <currency>KZT</currency>
+    </price>
+    <description>Пластиковые окна, не угловая, улучшенная, комнаты изолированы, счётчики, тихий двор, кондиционер.
+
+Просторная 3-комнатная квартира в уютном районе КШТ!
+Продается светлая, теплая и уютная 3-комнатная квартира в одном из самых комфортных спальных районов Усть-Каменогорска – КШТ.
+Преимущества:
+1. Идеальная локация – все, что нужно для жизни, в шаговой доступности:
+• Две школы (казахская и русская) – ваши дети могут безопасно добираться пешком.
+• ТЦ, супермаркеты, аптеки – всё для удобного шопинга и покупок.
+• Больница и поликлиника – забота о здоровье рядом.
+• Зеленые дворы и благоустроенные детские площадки – идеально для семей с детьми.
+2. Просторная планировка – комфортная площадь, удобная для большой семьи.
+3. Теплая и уютная – зимой не замерзнете, летом прохладно.
+4. Спокойные соседи и чистый подъезд – приятно возвращаться домой.
+Почему продаем?
+Квартира по-настоящему удобная и любимая, но родители уже в возрасте, и им тяжело подниматься. Поэтому ищем новых хозяев, которые оценят этот уют и комфорт!
+
+Звоните и приезжайте на просмотр – эта квартира может стать вашим новым счастливым домом!</description>
+    <area>
+      <value>64</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>3</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>5</floor>
+    <floors-total>5</floors-total>
+    <building-type>панельный</building-type>
+    <ceiling-height>2.7</ceiling-height>
+    <built-year>1995</built-year>
+    <floor-covering>линолеум</floor-covering>
   </offer>
   <offer internal-id="761043710">
     <type>продажа</type>
@@ -44180,7 +44235,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1008903679</url>
     <newobject-id />
-    <last-update-date>2026-12-16T21:59:55+03:00</last-update-date>
+    <last-update-date>2026-12-17T08:42:33+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -57352,7 +57407,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1011725195</url>
     <newobject-id />
-    <last-update-date>2026-12-15T06:13:08+03:00</last-update-date>
+    <last-update-date>2026-12-17T05:53:28+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -95354,7 +95409,7 @@ AB Residence — это не просто квартира, а инвестиц�
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1016073635</url>
     <newobject-id />
-    <last-update-date>2026-12-16T11:31:11+03:00</last-update-date>
+    <last-update-date>2026-12-17T08:42:33+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -95735,7 +95790,7 @@ AB Residence — это не просто квартира, а инвестиц�
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1016087325</url>
     <newobject-id />
-    <last-update-date>2026-12-10T01:59:37+03:00</last-update-date>
+    <last-update-date>2026-12-17T05:53:28+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -95751,7 +95806,7 @@ AB Residence — это не просто квартира, а инвестиц�
       <url />
     </sales-agent>
     <price>
-      <value>23000000</value>
+      <value>21500000</value>
       <currency>KZT</currency>
     </price>
     <image>https://kzala2-photos-kr.kcdn.kz/webp/8b/8b2284ab-27ed-474f-9d23-65134c8f1234/1-full.jpg</image>
@@ -109529,7 +109584,7 @@ AB Residence — это не просто квартира, а инвестиц�
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1016998351</url>
     <newobject-id />
-    <last-update-date>2026-12-16T21:59:55+03:00</last-update-date>
+    <last-update-date>2026-12-17T08:42:33+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -132111,7 +132166,7 @@ AB Residence — это не просто квартира, а инвестиц�
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1017939808</url>
     <newobject-id />
-    <last-update-date>2026-12-16T21:59:55+03:00</last-update-date>
+    <last-update-date>2026-12-17T08:42:33+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -134384,7 +134439,7 @@ AB Residence — это не просто квартира, а инвестиц�
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1018013335</url>
     <newobject-id />
-    <last-update-date>2026-12-16T21:59:55+03:00</last-update-date>
+    <last-update-date>2026-12-17T08:42:33+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>

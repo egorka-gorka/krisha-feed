@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-17T22:38:24+03:00</generation-date>
+  <generation-date>2026-12-17T22:43:32+03:00</generation-date>
   <offer internal-id="20803557">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -36152,6 +36152,46 @@ S квартиры =47м2.
     <building-name>Green Leaf</building-name>
     <floor-covering>ламинат</floor-covering>
   </offer>
+  <offer internal-id="1005268162">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1005268162</url>
+    <newobject-id />
+    <last-update-date>2026-12-17T22:40:34+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Молдагулова, 15/3</address>
+      <latitude>49.890778724902</latitude>
+      <longitude>82.659403386128</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>38000000</value>
+      <currency>KZT</currency>
+    </price>
+    <description>кирпичный дом, 2009 г.п., состояние: свежий ремонт, потолки 2.5м., санузел раздельный, интернет оптика, меблирована частично, Продаётся 3-х комнатная квартира. Тихий район. Хороший ремонт. Большая парковка. Реальному покупателю торг</description>
+    <area>
+      <value>82.8</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>3</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>3</floor>
+    <floors-total>5</floors-total>
+    <building-type>кирпичный</building-type>
+    <balcony>лоджия</balcony>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>2009</built-year>
+    <floor-covering>ламинат</floor-covering>
+  </offer>
   <offer internal-id="1005268964">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -57431,6 +57471,45 @@ S квартиры =47м2.
     <built-year>2021</built-year>
     <floor-covering>линолеум</floor-covering>
   </offer>
+  <offer internal-id="1011665316">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1011665316</url>
+    <newobject-id />
+    <last-update-date>2026-12-17T22:42:01+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Кабанбай Батыра, 164</address>
+      <latitude>49.955019</latitude>
+      <longitude>82.6258</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>5600000</value>
+      <currency>KZT</currency>
+    </price>
+    <description>монолитный дом, 1970 г.п., потолки 2.5м., санузел совмещенный, меблирована полностью, Комната гостиничного типа, в центре города, сол своим сан узлом, домофон на каждом этаже, тихий район, крыша новая, срочная продажа!</description>
+    <area>
+      <value>15</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <bathroom-unit>совмещенный</bathroom-unit>
+    <floor>4</floor>
+    <floors-total>6</floors-total>
+    <building-type>монолит</building-type>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>1970</built-year>
+    <floor-covering>линолеум</floor-covering>
+  </offer>
   <offer internal-id="1011667281">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -76549,6 +76628,46 @@ S квартиры =47м2.
     <building-name>Adal Orda</building-name>
     <floor-covering>ламинат</floor-covering>
   </offer>
+  <offer internal-id="1014420749">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1014420749</url>
+    <newobject-id />
+    <last-update-date>2026-12-17T22:39:08+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Льва Толстого, 16</address>
+      <latitude>49.945652</latitude>
+      <longitude>82.653441</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>25000000</value>
+      <currency>KZT</currency>
+    </price>
+    <description>панельный дом, 1985 г.п., состояние: не новый, но аккуратный ремонт, потолки 2.5м., санузел раздельный, интернет оптика, меблирована частично</description>
+    <area>
+      <value>52</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>3</floor>
+    <floors-total>5</floors-total>
+    <building-type>панельный</building-type>
+    <balcony>балкон</balcony>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>1985</built-year>
+    <floor-covering>линолеум</floor-covering>
+  </offer>
   <offer internal-id="1014420980">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -84643,6 +84762,46 @@ S квартиры =47м2.
     <built-year>1996</built-year>
     <floor-covering>линолеум</floor-covering>
   </offer>
+  <offer internal-id="1015163147">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1015163147</url>
+    <newobject-id />
+    <last-update-date>2026-12-17T22:41:17+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Уланская, 3</address>
+      <latitude>50.022157</latitude>
+      <longitude>82.50194</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>20000000</value>
+      <currency>KZT</currency>
+    </price>
+    <renovation>требует ремонта</renovation>
+    <description>панельный дом, 1990 г.п., состояние: требует ремонта, потолки 2.4м., санузел раздельный, меблирована частично, В кухне, в коридоре, в зале ламинат. в одной спальне ковролан, в другой спальне деревянный пол</description>
+    <area>
+      <value>68.3</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>3</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>1</floor>
+    <building-type>панельный</building-type>
+    <balcony>балкон</balcony>
+    <ceiling-height>2.4</ceiling-height>
+    <built-year>1990</built-year>
+    <floor-covering>ламинат</floor-covering>
+  </offer>
   <offer internal-id="1015171502">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -89132,6 +89291,42 @@ AB Residence — это не просто квартира, а инвестиц�
     <ceiling-height>2.5</ceiling-height>
     <built-year>1993</built-year>
     <floor-covering>линолеум</floor-covering>
+  </offer>
+  <offer internal-id="1015480932">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1015480932</url>
+    <newobject-id />
+    <last-update-date>2026-12-17T22:39:51+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Тынышбева, 123</address>
+      <latitude>50.004895</latitude>
+      <longitude>82.569467</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>3500000</value>
+      <currency>KZT</currency>
+    </price>
+    <description>кирпичный дом, 1968 г.п., санузел совмещенный, меблирована полностью, Комната, саузел, туалет общая</description>
+    <area>
+      <value>18</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <bathroom-unit>совмещенный</bathroom-unit>
+    <floor>2</floor>
+    <building-type>кирпичный</building-type>
+    <built-year>1968</built-year>
   </offer>
   <offer internal-id="1015494044">
     <type>продажа</type>
@@ -126681,6 +126876,46 @@ AB Residence — это не просто квартира, а инвестиц�
     <balcony>балкон</balcony>
     <built-year>1971</built-year>
     <floor-covering>ламинат</floor-covering>
+  </offer>
+  <offer internal-id="1017726418">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1017726418</url>
+    <newobject-id />
+    <last-update-date>2026-12-17T22:43:32+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>казахстан, 116</address>
+      <latitude>49.957129</latitude>
+      <longitude>82.63676</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>29000000</value>
+      <currency>KZT</currency>
+    </price>
+    <description>Пластиковые окна, не угловая, комнаты изолированы, кухня-студия, встроенная кухня, новая сантехника, кладовка, тихий двор, удобно под коммерцию.
+
+продается квартира сталинка ,3 м потолки ремонт,полностью с мебелью.</description>
+    <area>
+      <value>78</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>3</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>4</floor>
+    <building-type>кирпичный</building-type>
+    <ceiling-height>3</ceiling-height>
+    <built-year>1958</built-year>
+    <floor-covering>линолеум</floor-covering>
   </offer>
   <offer internal-id="1017726599">
     <type>продажа</type>

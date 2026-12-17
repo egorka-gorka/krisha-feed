@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-17T22:11:48+03:00</generation-date>
+  <generation-date>2026-12-17T22:16:51+03:00</generation-date>
   <offer internal-id="20803557">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -96531,6 +96531,44 @@ AB Residence — это не просто квартира, а инвестиц�
     <built-year>2011</built-year>
     <floor-covering>линолеум</floor-covering>
   </offer>
+  <offer internal-id="1016093211">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1016093211</url>
+    <newobject-id />
+    <last-update-date>2026-12-17T22:13:58+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Сатпаева, 15/2</address>
+      <latitude>49.901743142504</latitude>
+      <longitude>82.626925902424</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>4500000</value>
+      <currency>KZT</currency>
+    </price>
+    <description>панельный дом, 1983 г.п., потолки 2.5м., санузел раздельный, без мебели, Солнечная сторона. Самая большая плошадь в секции. С/У общий. Есть место для парковки авто. Зимой тёплый, уютный. Звоните вечером после 16.00. Документы всё в порядке. Живите в элитном районе с удобством</description>
+    <area>
+      <value>24</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>4</floor>
+    <floors-total>5</floors-total>
+    <building-type>панельный</building-type>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>1983</built-year>
+  </offer>
   <offer internal-id="1016093569">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -114326,6 +114364,51 @@ AB Residence — это не просто квартира, а инвестиц�
     <built-year>1982</built-year>
     <floor-covering>паркет</floor-covering>
   </offer>
+  <offer internal-id="1017249715">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1017249715</url>
+    <newobject-id />
+    <last-update-date>2026-12-17T22:12:32+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Жастар, 37/2</address>
+      <latitude>49.909576</latitude>
+      <longitude>82.611706</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>31500000</value>
+      <currency>KZT</currency>
+    </price>
+    <description>Пластиковые окна, не угловая, улучшенная, комнаты изолированы, встроенная кухня, счётчики, тихий двор.
+
+Продаётся 2х комнатная квартира улучшенной планировки в районе КШТ, по улице Жастар 37/2, в экологически чистом районе.
+Рядом остановки, школы, магазины.
+Вариант обмена на 2х или 1.5 комнатная квартира + доплата.
+На ипотеку согласны.</description>
+    <area>
+      <value>58</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <bathroom-unit>совмещенный</bathroom-unit>
+    <floor>4</floor>
+    <floors-total>10</floors-total>
+    <building-type>кирпичный</building-type>
+    <balcony>лоджия</balcony>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>2008</built-year>
+    <floor-covering>ламинат</floor-covering>
+  </offer>
   <offer internal-id="1017252846">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -130182,6 +130265,46 @@ AB Residence — это не просто квартира, а инвестиц�
     <ceiling-height>2.9</ceiling-height>
     <built-year>2021</built-year>
     <floor-covering>ламинат</floor-covering>
+  </offer>
+  <offer internal-id="1017842969">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1017842969</url>
+    <newobject-id />
+    <last-update-date>2026-12-17T22:14:41+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Казыбек би, 28</address>
+      <latitude>49.898965574486</latitude>
+      <longitude>82.611005</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>29000000</value>
+      <currency>KZT</currency>
+    </price>
+    <description>панельный дом, 1988 г.п., потолки 2.5м., санузел раздельный, меблирована частично, Продаю квартиру в хорошем состоянии</description>
+    <area>
+      <value>70</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>3</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>2</floor>
+    <floors-total>5</floors-total>
+    <building-type>панельный</building-type>
+    <balcony>лоджия</balcony>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>1988</built-year>
+    <floor-covering>линолеум</floor-covering>
   </offer>
   <offer internal-id="1017849255">
     <type>продажа</type>

@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-18T05:27:35+03:00</generation-date>
+  <generation-date>2026-12-18T05:33:10+03:00</generation-date>
   <offer internal-id="20803557">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -42723,7 +42723,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1008075791</url>
     <newobject-id />
-    <last-update-date>2026-12-10T12:11:10+03:00</last-update-date>
+    <last-update-date>2026-12-18T05:28:18+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -44841,7 +44841,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1008836485</url>
     <newobject-id />
-    <last-update-date>2026-12-09T10:39:38+03:00</last-update-date>
+    <last-update-date>2026-12-18T05:29:16+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -50811,7 +50811,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1010143312</url>
     <newobject-id />
-    <last-update-date>2026-12-09T10:40:20+03:00</last-update-date>
+    <last-update-date>2026-12-18T05:30:14+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -53031,49 +53031,6 @@ S квартиры =47м2.
     <building-type>панельный</building-type>
     <ceiling-height>2.5</ceiling-height>
     <built-year>1976</built-year>
-    <floor-covering>линолеум</floor-covering>
-  </offer>
-  <offer internal-id="1010704685">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <url>https://krisha.kz/a/show/1010704685</url>
-    <newobject-id />
-    <last-update-date>2026-12-09T10:41:04+03:00</last-update-date>
-    <location>
-      <country>Казахстан</country>
-      <region>Восточно-Казахстанская область</region>
-      <locality-name>Усть-Каменогорск</locality-name>
-      <address>Нуржау, 27</address>
-      <latitude>49.990245</latitude>
-      <longitude>82.664796</longitude>
-    </location>
-    <sales-agent>
-      <phone />
-      <category>владелец</category>
-      <agency-id />
-      <url />
-    </sales-agent>
-    <price>
-      <value>15000000</value>
-      <currency>KZT</currency>
-    </price>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/44/44014bdb-ffa1-495e-95c5-deb9da315907/4-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/44/44014bdb-ffa1-495e-95c5-deb9da315907/5-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/44/44014bdb-ffa1-495e-95c5-deb9da315907/6-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/44/44014bdb-ffa1-495e-95c5-deb9da315907/8-full.jpg</image>
-    <description>кирпичный дом, 2016 г.п., состояние: не новый, но аккуратный ремонт, потолки 2.5м., санузел совмещенный, без мебели, Продам полуторку адрес поселок Касым Кайсенова</description>
-    <area>
-      <value>38</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>1</rooms>
-    <bathroom-unit>совмещенный</bathroom-unit>
-    <floor>2</floor>
-    <building-type>кирпичный</building-type>
-    <balcony>балкон</balcony>
-    <ceiling-height>2.5</ceiling-height>
-    <built-year>2016</built-year>
     <floor-covering>линолеум</floor-covering>
   </offer>
   <offer internal-id="1010726194">
@@ -57309,7 +57266,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1011566737</url>
     <newobject-id />
-    <last-update-date>2026-12-09T10:41:47+03:00</last-update-date>
+    <last-update-date>2026-12-18T05:32:08+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -57484,61 +57441,6 @@ S квартиры =47м2.
     <ceiling-height>2.7</ceiling-height>
     <built-year>2018</built-year>
     <building-name>Ertis City</building-name>
-    <floor-covering>ламинат</floor-covering>
-  </offer>
-  <offer internal-id="1011586821">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <url>https://krisha.kz/a/show/1011586821</url>
-    <newobject-id />
-    <last-update-date>2026-12-09T10:42:30+03:00</last-update-date>
-    <location>
-      <country>Казахстан</country>
-      <region>Восточно-Казахстанская область</region>
-      <locality-name>Усть-Каменогорск</locality-name>
-      <address>Карбышева, 40</address>
-      <latitude>49.961452</latitude>
-      <longitude>82.580363</longitude>
-    </location>
-    <sales-agent>
-      <phone />
-      <category>владелец</category>
-      <agency-id />
-      <url />
-    </sales-agent>
-    <price>
-      <value>35000000</value>
-      <currency>KZT</currency>
-    </price>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/fe/fec977f1-00e8-49d2-9a67-68e5198ac782/1-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/fe/fec977f1-00e8-49d2-9a67-68e5198ac782/2-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/fe/fec977f1-00e8-49d2-9a67-68e5198ac782/3-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/fe/fec977f1-00e8-49d2-9a67-68e5198ac782/4-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/fe/fec977f1-00e8-49d2-9a67-68e5198ac782/5-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/fe/fec977f1-00e8-49d2-9a67-68e5198ac782/6-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/fe/fec977f1-00e8-49d2-9a67-68e5198ac782/7-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/fe/fec977f1-00e8-49d2-9a67-68e5198ac782/8-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/fe/fec977f1-00e8-49d2-9a67-68e5198ac782/9-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/fe/fec977f1-00e8-49d2-9a67-68e5198ac782/10-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/fe/fec977f1-00e8-49d2-9a67-68e5198ac782/11-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/fe/fec977f1-00e8-49d2-9a67-68e5198ac782/12-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/fe/fec977f1-00e8-49d2-9a67-68e5198ac782/13-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/fe/fec977f1-00e8-49d2-9a67-68e5198ac782/14-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/fe/fec977f1-00e8-49d2-9a67-68e5198ac782/15-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/fe/fec977f1-00e8-49d2-9a67-68e5198ac782/16-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/fe/fec977f1-00e8-49d2-9a67-68e5198ac782/17-full.jpg</image>
-    <description>кирпичный дом, 1990 г.п., состояние: не новый, но аккуратный ремонт, санузел раздельный, меблирована полностью</description>
-    <area>
-      <value>65</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>3</rooms>
-    <bathroom-unit>раздельный</bathroom-unit>
-    <floor>2</floor>
-    <floors-total>9</floors-total>
-    <building-type>кирпичный</building-type>
-    <built-year>1990</built-year>
     <floor-covering>ламинат</floor-covering>
   </offer>
   <offer internal-id="1011596591">

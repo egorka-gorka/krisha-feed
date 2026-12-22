@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-23T01:16:16+03:00</generation-date>
+  <generation-date>2026-12-23T01:22:02+03:00</generation-date>
   <offer internal-id="20803557">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -5208,7 +5208,7 @@
     <category>квартира</category>
     <url>https://krisha.kz/a/show/680962242</url>
     <newobject-id />
-    <last-update-date>2026-12-15T03:49:48+03:00</last-update-date>
+    <last-update-date>2026-12-23T01:18:26+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -9387,7 +9387,7 @@ Cчётчики горячей и холодной воды.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/689093072</url>
     <newobject-id />
-    <last-update-date>2026-12-15T03:50:31+03:00</last-update-date>
+    <last-update-date>2026-12-23T01:19:09+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -11688,62 +11688,6 @@ Cчётчики горячей и холодной воды.
     <balcony>балкон</balcony>
     <ceiling-height>3</ceiling-height>
     <built-year>2019</built-year>
-    <floor-covering>линолеум</floor-covering>
-  </offer>
-  <offer internal-id="691856241">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <url>https://krisha.kz/a/show/691856241</url>
-    <newobject-id />
-    <last-update-date>2026-12-15T03:51:14+03:00</last-update-date>
-    <location>
-      <country>Казахстан</country>
-      <region>Восточно-Казахстанская область</region>
-      <locality-name>Усть-Каменогорск</locality-name>
-      <address>Н.Назарбаева, 29/1</address>
-      <latitude>49.965172</latitude>
-      <longitude>82.597117</longitude>
-    </location>
-    <sales-agent>
-      <phone />
-      <category>владелец</category>
-      <agency-id />
-      <url />
-    </sales-agent>
-    <price>
-      <value>16300000</value>
-      <currency>KZT</currency>
-    </price>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/ce/ce1e8f5f-3691-437f-9781-7ea68c4e9ca7/19-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/ce/ce1e8f5f-3691-437f-9781-7ea68c4e9ca7/20-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/ce/ce1e8f5f-3691-437f-9781-7ea68c4e9ca7/21-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/ce/ce1e8f5f-3691-437f-9781-7ea68c4e9ca7/22-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/ce/ce1e8f5f-3691-437f-9781-7ea68c4e9ca7/23-full.jpg</image>
-    <description>Продается 2-комнатная квартира рядом остановкой 45 аптека.
-
-Предлагаем вашему вниманию уютную 2-комнатную квартиру площадью 45 кв. м, расположенную в одном из лучших районов города. Квартира находится на 3 этаже 5 этажного дома.
-
-**Преимущества квартиры:
-- Расположение: Квартира находится в районе с развитой инфраструктурой. В пешей доступности расположены лицей №11 и школа №37, что идеально подходит для семей с детьми. Всего в нескольких минутах ходьбы находится парк Металлургов, отличное место для прогулок и отдыха на свежем воздухе.
-- Транспортная доступность: Рядом с домом остановки общественного транспорта, откуда можно уехать в любую часть города.
-- Комфорт и удобства:
-- Квартира включает в себя две просторные комнаты и балкон. Напротив дома находится гаражный кооператив, что удобно для автовладельцев.
-- *Состояние квартиры: Хотя ремонт делался давно, квартира готова к проживанию и ждет своих новых хозяев, которые смогут обустроить её по своему вкусу.
--
-Квартира продается в связи с переездом.</description>
-    <area>
-      <value>45</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>2</rooms>
-    <bathroom-unit>совмещенный</bathroom-unit>
-    <floor>3</floor>
-    <floors-total>5</floors-total>
-    <building-type>панельный</building-type>
-    <balcony>балкон</balcony>
-    <ceiling-height>2.5</ceiling-height>
-    <built-year>1962</built-year>
     <floor-covering>линолеум</floor-covering>
   </offer>
   <offer internal-id="691929205">
@@ -52094,85 +52038,6 @@ S квартиры =47м2.
     <building-name>Riviera Residence</building-name>
     <floor-covering>ламинат</floor-covering>
   </offer>
-  <offer internal-id="1010260163">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <url>https://krisha.kz/a/show/1010260163</url>
-    <newobject-id />
-    <last-update-date>2026-12-15T03:53:24+03:00</last-update-date>
-    <location>
-      <country>Казахстан</country>
-      <region>Восточно-Казахстанская область</region>
-      <locality-name>Усть-Каменогорск</locality-name>
-      <address>Сатпаева, 17/2</address>
-      <latitude>49.902655</latitude>
-      <longitude>82.628324</longitude>
-    </location>
-    <sales-agent>
-      <phone />
-      <category>владелец</category>
-      <agency-id />
-      <url />
-    </sales-agent>
-    <price>
-      <value>29500000</value>
-      <currency>KZT</currency>
-    </price>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/ce/ceec456d-cd51-43e9-875b-3b00eaa3864c/1-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/ce/ceec456d-cd51-43e9-875b-3b00eaa3864c/2-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/ce/ceec456d-cd51-43e9-875b-3b00eaa3864c/3-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/ce/ceec456d-cd51-43e9-875b-3b00eaa3864c/4-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/ce/ceec456d-cd51-43e9-875b-3b00eaa3864c/5-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/ce/ceec456d-cd51-43e9-875b-3b00eaa3864c/6-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/ce/ceec456d-cd51-43e9-875b-3b00eaa3864c/7-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/ce/ceec456d-cd51-43e9-875b-3b00eaa3864c/8-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/ce/ceec456d-cd51-43e9-875b-3b00eaa3864c/9-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/ce/ceec456d-cd51-43e9-875b-3b00eaa3864c/10-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/ce/ceec456d-cd51-43e9-875b-3b00eaa3864c/11-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/ce/ceec456d-cd51-43e9-875b-3b00eaa3864c/12-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/ce/ceec456d-cd51-43e9-875b-3b00eaa3864c/13-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/ce/ceec456d-cd51-43e9-875b-3b00eaa3864c/14-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/ce/ceec456d-cd51-43e9-875b-3b00eaa3864c/15-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/ce/ceec456d-cd51-43e9-875b-3b00eaa3864c/16-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/ce/ceec456d-cd51-43e9-875b-3b00eaa3864c/17-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/ce/ceec456d-cd51-43e9-875b-3b00eaa3864c/18-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/ce/ceec456d-cd51-43e9-875b-3b00eaa3864c/19-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/ce/ceec456d-cd51-43e9-875b-3b00eaa3864c/20-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/ce/ceec456d-cd51-43e9-875b-3b00eaa3864c/21-full.jpg</image>
-    <description>Пластиковые окна, не угловая, улучшенная, комнаты изолированы, встроенная кухня, новая сантехника, счётчики, тихий двор.
-
-Продается улучшенная 3-х комнатная квартира в центре КШТ. Квартира после ремонта.
-
-Просторная и светлая- отличный вариант для семьи
-Комнат: 3, планировка распашенка с большой прихожей.
-Окна: Пластиковые
-Санузел: Раздельный
-Лоджия: остекленная
-Ремонт: аккуратный свежий ремонт- заходи и живи. Вся мебель и техника остаются.
-
-Развитая инфраструктура:
-Детские сады: Ақбота, Аружан, Балапан, Жанартау
-Школы: 45, 24
-Супермаркеты и магазины: A’Store, Sulpak, Doscar, Сарлау
-Кафе и ресто-бары: Сарыарка, Graf-In, Vinograd, Granat, Феникс
-Бани: Рахат, Maybas, Paradise, Бел-Карагай, Relax, аквапарк Atlantic
-СТО, шиномонтаж, заправки, автомойка, аптеки, остановки в шаговой доступности.
-
-Документы в порядке. Подходит в ипотеку в любом банке. Риелторов прошу не беспокоить!</description>
-    <area>
-      <value>68.2</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>3</rooms>
-    <bathroom-unit>раздельный</bathroom-unit>
-    <floor>5</floor>
-    <floors-total>5</floors-total>
-    <balcony>лоджия</balcony>
-    <ceiling-height>2.5</ceiling-height>
-    <built-year>1983</built-year>
-    <floor-covering>линолеум</floor-covering>
-  </offer>
   <offer internal-id="1010269545">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -53598,7 +53463,7 @@ P.S. Риэлторов и агентства прошу не утруждать
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1010648365</url>
     <newobject-id />
-    <last-update-date>2026-12-15T03:47:38+03:00</last-update-date>
+    <last-update-date>2026-12-23T01:17:00+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -66902,7 +66767,7 @@ P.S. Риэлторов и агентства прошу не утруждать
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1012966724</url>
     <newobject-id />
-    <last-update-date>2026-12-15T03:55:34+03:00</last-update-date>
+    <last-update-date>2026-12-23T01:21:19+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -75916,7 +75781,7 @@ P.S. Риэлторов и агентства прошу не утруждать
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1014190701</url>
     <newobject-id />
-    <last-update-date>2026-12-15T03:56:17+03:00</last-update-date>
+    <last-update-date>2026-12-23T01:22:02+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -136066,7 +135931,7 @@ AB Residence — это не просто квартира, а инвестиц�
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1018046228</url>
     <newobject-id />
-    <last-update-date>2026-12-15T03:48:22+03:00</last-update-date>
+    <last-update-date>2026-12-23T01:17:43+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>

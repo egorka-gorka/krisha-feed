@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-23T12:58:30+03:00</generation-date>
+  <generation-date>2026-12-23T13:47:17+03:00</generation-date>
   <offer internal-id="20803557">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -65122,6 +65122,68 @@ P.S. Риэлторов и агентства прошу не утруждать
     <building-type>панельный</building-type>
     <built-year>1968</built-year>
     <floor-covering>линолеум</floor-covering>
+  </offer>
+  <offer internal-id="1012991504">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1012991504</url>
+    <newobject-id />
+    <last-update-date>2026-12-23T13:47:17+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Есенберлина, 13/1</address>
+      <latitude>49.895877</latitude>
+      <longitude>82.596246</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>21000000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/2d/2d49ac61-b0a6-422d-b5c2-1a58c220dc08/1-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/2d/2d49ac61-b0a6-422d-b5c2-1a58c220dc08/2-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/2d/2d49ac61-b0a6-422d-b5c2-1a58c220dc08/3-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/2d/2d49ac61-b0a6-422d-b5c2-1a58c220dc08/4-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/2d/2d49ac61-b0a6-422d-b5c2-1a58c220dc08/5-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/2d/2d49ac61-b0a6-422d-b5c2-1a58c220dc08/6-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/2d/2d49ac61-b0a6-422d-b5c2-1a58c220dc08/7-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/2d/2d49ac61-b0a6-422d-b5c2-1a58c220dc08/8-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/2d/2d49ac61-b0a6-422d-b5c2-1a58c220dc08/9-full.jpg</image>
+    <description>Не угловая, тихий двор.
+
+Преимущества:
+Монолитный дом 2020.п.
+Общая площадь 45
+КШТ
+Полностью меблирована
+
+• Полностью меблирована Квартира расположена в экологически чистом районе — КШТ
+Рядом с домом: хороший мини-маркет, аптека, развивающий центр для детей, два медцентра.
+Недалеко - школа Nº46, детский сад, центр матери и ребёнка.
+Остановка общественного транспорта в любом направлении города: маршруты Nº60, 46a, 17, 356, 22, 43а, 9. Вся инфраструктура под рукой.
+Планировка: просторная, окна выходят на две стороны. Большая кухня.
+Состояние: чистая, аккуратная. Можно заезжать и жить первое время без вложений - или сразу сдавать.
+Квартира подходит под ипотеку в любом банке.</description>
+    <area>
+      <value>45</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>2</floor>
+    <floors-total>10</floors-total>
+    <building-type>монолит</building-type>
+    <balcony>балкон</balcony>
+    <built-year>2020</built-year>
+    <floor-covering>ламинат</floor-covering>
   </offer>
   <offer internal-id="1012993269">
     <type>продажа</type>
@@ -142793,5 +142855,54 @@ AB Residence — это не просто квартира, а инвестиц�
     <ceiling-height>2.5</ceiling-height>
     <built-year>1968</built-year>
     <floor-covering>ламинат</floor-covering>
+  </offer>
+  <offer internal-id="1018471367">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1018471367</url>
+    <newobject-id />
+    <last-update-date>2026-12-23T13:46:33+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Жастар, 37/1</address>
+      <latitude>49.909095</latitude>
+      <longitude>82.613691</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>15500000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/76/767a02ad-21f4-4f80-87c4-d81cd6eb6118/1-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/76/767a02ad-21f4-4f80-87c4-d81cd6eb6118/2-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/76/767a02ad-21f4-4f80-87c4-d81cd6eb6118/3-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/76/767a02ad-21f4-4f80-87c4-d81cd6eb6118/4-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/76/767a02ad-21f4-4f80-87c4-d81cd6eb6118/5-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/76/767a02ad-21f4-4f80-87c4-d81cd6eb6118/6-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/76/767a02ad-21f4-4f80-87c4-d81cd6eb6118/7-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/76/767a02ad-21f4-4f80-87c4-d81cd6eb6118/8-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/76/767a02ad-21f4-4f80-87c4-d81cd6eb6118/9-full.jpg</image>
+    <description>В залоге , панельный дом, 2005 г.п., потолки 2.5м., санузел раздельный, меблирована полностью, Продам квартиру, в залоге в бцк банке, сама выведу по факту продажи, сдается по месячно. РИЭЛТОРОВ ПРОСЬБА НЕ БЕСПОКОИТЬ!!!!</description>
+    <area>
+      <value>36</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <bathroom-unit>раздельный</bathroom-unit>
+    <floor>4</floor>
+    <floors-total>5</floors-total>
+    <building-type>панельный</building-type>
+    <balcony>балкон</balcony>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>2005</built-year>
+    <floor-covering>линолеум</floor-covering>
   </offer>
 </realty-feed>

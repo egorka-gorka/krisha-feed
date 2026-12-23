@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-24T01:26:18+03:00</generation-date>
+  <generation-date>2026-12-24T01:32:00+03:00</generation-date>
   <offer internal-id="20803557">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -5840,14 +5840,14 @@ Cчётчики горячей и холодной воды.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/682106589</url>
     <newobject-id />
-    <last-update-date>2026-12-22T13:01:24+03:00</last-update-date>
+    <last-update-date>2026-12-24T01:29:50+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
       <locality-name>Усть-Каменогорск</locality-name>
-      <address>Протозанова, 21</address>
-      <latitude>49.95764087625</latitude>
-      <longitude>82.629585991538</longitude>
+      <address>Протозанова</address>
+      <latitude>49.885425</latitude>
+      <longitude>82.635709</longitude>
     </location>
     <sales-agent>
       <phone />
@@ -5865,7 +5865,15 @@ Cчётчики горячей и холодной воды.
     <image>https://kzala2-photos-kr.kcdn.kz/webp/7d/7d602ddc-7a2f-4707-bfdf-cf79d3dd1ac1/9-full.jpg</image>
     <image>https://kzala2-photos-kr.kcdn.kz/webp/7d/7d602ddc-7a2f-4707-bfdf-cf79d3dd1ac1/10-full.jpg</image>
     <image>https://kzala2-photos-kr.kcdn.kz/webp/7d/7d602ddc-7a2f-4707-bfdf-cf79d3dd1ac1/11-full.jpg</image>
-    <description>панельный дом, 1967 г.п., состояние: свежий ремонт, потолки 2.5м., санузел совмещенный, телефон: отдельный, Квартира очень тёплая, ремонт свежий, район тихий, двор большой. Соседи хорошие. В пешей доступности набережная Ульбы, центр. рынок, ЦДК, автобусные и трамвайные остановки</description>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/7d/7d602ddc-7a2f-4707-bfdf-cf79d3dd1ac1/12-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/7d/7d602ddc-7a2f-4707-bfdf-cf79d3dd1ac1/13-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/7d/7d602ddc-7a2f-4707-bfdf-cf79d3dd1ac1/14-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/7d/7d602ddc-7a2f-4707-bfdf-cf79d3dd1ac1/15-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/7d/7d602ddc-7a2f-4707-bfdf-cf79d3dd1ac1/16-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/7d/7d602ddc-7a2f-4707-bfdf-cf79d3dd1ac1/17-full.jpg</image>
+    <description>Пластиковые окна, не угловая, комнаты изолированы, кухня-студия, счётчики, тихий двор, кондиционер.
+
+Квартира очень тёплая, ремонт свежий, район тихий, двор большой. Соседи хорошие. В пешей доступности набережная Ульбы, центр. рынок, ЦДК, автобусные и трамвайные остановки. Двор большой обустроен и облагорожен, также выделена стоянка для авто.</description>
     <area>
       <value>60</value>
       <unit>кв.м</unit>
@@ -15302,7 +15310,7 @@ Cчётчики горячей и холодной воды.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/695779633</url>
     <newobject-id />
-    <last-update-date>2026-12-18T00:13:35+03:00</last-update-date>
+    <last-update-date>2026-12-24T01:30:33+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -36439,7 +36447,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1005470452</url>
     <newobject-id />
-    <last-update-date>2026-12-23T17:33:40+03:00</last-update-date>
+    <last-update-date>2026-12-24T01:31:16+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -36562,7 +36570,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1005527215</url>
     <newobject-id />
-    <last-update-date>2026-12-21T14:10:58+03:00</last-update-date>
+    <last-update-date>2026-12-24T01:32:00+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -96793,7 +96801,7 @@ AB Residence — это не просто квартира, а инвестиц�
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1016215818</url>
     <newobject-id />
-    <last-update-date>2026-12-21T02:21:57+03:00</last-update-date>
+    <last-update-date>2026-12-24T01:27:01+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -119002,7 +119010,7 @@ AB Residence — это не просто квартира, а инвестиц�
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1017602198</url>
     <newobject-id />
-    <last-update-date>2026-12-18T00:09:17+03:00</last-update-date>
+    <last-update-date>2026-12-24T01:28:23+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -124696,80 +124704,6 @@ AB Residence — это не просто квартира, а инвестиц�
     <floors-total>5</floors-total>
     <ceiling-height>2.7</ceiling-height>
     <built-year>1960</built-year>
-  </offer>
-  <offer internal-id="1017770449">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <url>https://krisha.kz/a/show/1017770449</url>
-    <newobject-id />
-    <last-update-date>2026-12-18T00:11:21+03:00</last-update-date>
-    <location>
-      <country>Казахстан</country>
-      <region>Восточно-Казахстанская область</region>
-      <locality-name>Усть-Каменогорск</locality-name>
-      <address>увалиева, 9/3</address>
-      <latitude>49.88701</latitude>
-      <longitude>82.617625</longitude>
-    </location>
-    <sales-agent>
-      <phone />
-      <category>владелец</category>
-      <agency-id />
-      <url />
-    </sales-agent>
-    <price>
-      <value>26000000</value>
-      <currency>KZT</currency>
-    </price>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/06/063d3440-6ae5-4942-9085-e92d25f02a2d/1-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/06/063d3440-6ae5-4942-9085-e92d25f02a2d/2-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/06/063d3440-6ae5-4942-9085-e92d25f02a2d/3-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/06/063d3440-6ae5-4942-9085-e92d25f02a2d/4-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/06/063d3440-6ae5-4942-9085-e92d25f02a2d/5-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/06/063d3440-6ae5-4942-9085-e92d25f02a2d/6-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/06/063d3440-6ae5-4942-9085-e92d25f02a2d/7-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/06/063d3440-6ae5-4942-9085-e92d25f02a2d/8-full.jpg</image>
-    <description>ПРОДАЁТСЯ 2-КОМНАТНАЯ КВАРТИРА !
-
-Район КШТ
-
-Продаётся уютная, светлая и тёплая 2-комнатная квартира площадью 56 м² в кирпичном доме.
-
-Характеристики квартиры:
-
-* 2 этаж из 5
-* Свежий косметический ремонт
-* Есть лоджия
-* Раздельный санузел
-* Высота потолков — 2,7 м
-* Тёплый кирпичный дом
-
-Отличное расположение!
-В шаговой доступности несколько школ, детские сады, остановки общественного транспорта и продуктовые магазины.
-
-Удобное расположение для комфортной жизни всей семьи!
-
-Цена: 26 000 000 тенге
-Торг уместен!
-
-Продажа от собственника.
-Без посредников и агентств!
-
-По всем вопросам и просмотру звоните или пишите в личные сообщения.</description>
-    <area>
-      <value>56</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>2</rooms>
-    <bathroom-unit>раздельный</bathroom-unit>
-    <floor>2</floor>
-    <floors-total>5</floors-total>
-    <building-type>кирпичный</building-type>
-    <balcony>лоджия</balcony>
-    <ceiling-height>2.7</ceiling-height>
-    <built-year>2015</built-year>
-    <floor-covering>ламинат</floor-covering>
   </offer>
   <offer internal-id="1017772334">
     <type>продажа</type>

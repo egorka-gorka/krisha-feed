@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-25T00:43:02+03:00</generation-date>
+  <generation-date>2026-12-25T00:48:49+03:00</generation-date>
   <offer internal-id="20803557">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -5248,7 +5248,7 @@
     <category>квартира</category>
     <url>https://krisha.kz/a/show/681412927</url>
     <newobject-id />
-    <last-update-date>2026-12-18T16:31:08+03:00</last-update-date>
+    <last-update-date>2026-12-25T00:44:29+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -71765,83 +71765,6 @@ P.S. Риэлторов и агентства прошу не утруждать
     <built-year>1960</built-year>
     <floor-covering>линолеум</floor-covering>
   </offer>
-  <offer internal-id="1014016619">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <url>https://krisha.kz/a/show/1014016619</url>
-    <newobject-id />
-    <last-update-date>2026-12-18T16:35:28+03:00</last-update-date>
-    <location>
-      <country>Казахстан</country>
-      <region>Восточно-Казахстанская область</region>
-      <locality-name>Усть-Каменогорск</locality-name>
-      <address>Есенберлина, 76</address>
-      <latitude>49.919779</latitude>
-      <longitude>82.615407</longitude>
-    </location>
-    <sales-agent>
-      <phone />
-      <category>владелец</category>
-      <agency-id />
-      <url />
-    </sales-agent>
-    <price>
-      <value>31000000</value>
-      <currency>KZT</currency>
-    </price>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a43a9cae-1db1-4d8c-a3a7-19dd518cbf42/1-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a43a9cae-1db1-4d8c-a3a7-19dd518cbf42/2-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a43a9cae-1db1-4d8c-a3a7-19dd518cbf42/3-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a43a9cae-1db1-4d8c-a3a7-19dd518cbf42/4-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a43a9cae-1db1-4d8c-a3a7-19dd518cbf42/5-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a43a9cae-1db1-4d8c-a3a7-19dd518cbf42/6-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a43a9cae-1db1-4d8c-a3a7-19dd518cbf42/7-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a43a9cae-1db1-4d8c-a3a7-19dd518cbf42/8-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a43a9cae-1db1-4d8c-a3a7-19dd518cbf42/9-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a43a9cae-1db1-4d8c-a3a7-19dd518cbf42/10-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a43a9cae-1db1-4d8c-a3a7-19dd518cbf42/11-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a43a9cae-1db1-4d8c-a3a7-19dd518cbf42/12-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a43a9cae-1db1-4d8c-a3a7-19dd518cbf42/13-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a43a9cae-1db1-4d8c-a3a7-19dd518cbf42/14-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a43a9cae-1db1-4d8c-a3a7-19dd518cbf42/15-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a43a9cae-1db1-4d8c-a3a7-19dd518cbf42/16-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a43a9cae-1db1-4d8c-a3a7-19dd518cbf42/17-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a43a9cae-1db1-4d8c-a3a7-19dd518cbf42/18-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a43a9cae-1db1-4d8c-a3a7-19dd518cbf42/19-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a43a9cae-1db1-4d8c-a3a7-19dd518cbf42/20-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a43a9cae-1db1-4d8c-a3a7-19dd518cbf42/21-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a43a9cae-1db1-4d8c-a3a7-19dd518cbf42/22-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a43a9cae-1db1-4d8c-a3a7-19dd518cbf42/23-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a43a9cae-1db1-4d8c-a3a7-19dd518cbf42/24-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a43a9cae-1db1-4d8c-a3a7-19dd518cbf42/25-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a43a9cae-1db1-4d8c-a3a7-19dd518cbf42/26-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a43a9cae-1db1-4d8c-a3a7-19dd518cbf42/27-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a43a9cae-1db1-4d8c-a3a7-19dd518cbf42/28-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a43a9cae-1db1-4d8c-a3a7-19dd518cbf42/29-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a43a9cae-1db1-4d8c-a3a7-19dd518cbf42/30-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a43a9cae-1db1-4d8c-a3a7-19dd518cbf42/31-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a43a9cae-1db1-4d8c-a3a7-19dd518cbf42/32-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a43a9cae-1db1-4d8c-a3a7-19dd518cbf42/33-full.jpg</image>
-    <description>Пластиковые окна, не угловая, улучшенная, комнаты изолированы, встроенная кухня, новая сантехника, кладовка, счётчики, тихий двор, кондиционер, удобно под коммерцию.
-
-Продаётся 2х комнатная квартира улучшенной планировки.
-Вариант обмена.
-На ипотеку согласны.</description>
-    <area>
-      <value>53.5</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>2</rooms>
-    <bathroom-unit>совмещенный</bathroom-unit>
-    <floor>10</floor>
-    <floors-total>11</floors-total>
-    <building-type>монолит</building-type>
-    <balcony>балкон</balcony>
-    <ceiling-height>3</ceiling-height>
-    <built-year>2023</built-year>
-    <floor-covering>ламинат</floor-covering>
-  </offer>
   <offer internal-id="1014048647">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -129134,49 +129057,6 @@ AB Residence — это не просто квартира, а инвестиц�
     <ceiling-height>2.5</ceiling-height>
     <built-year>1982</built-year>
     <floor-covering>ламинат</floor-covering>
-  </offer>
-  <offer internal-id="1018027671">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <url>https://krisha.kz/a/show/1018027671</url>
-    <newobject-id />
-    <last-update-date>2026-12-22T13:03:36+03:00</last-update-date>
-    <location>
-      <country>Казахстан</country>
-      <region>Восточно-Казахстанская область</region>
-      <locality-name>Усть-Каменогорск</locality-name>
-      <address>Бурова</address>
-      <latitude>49.951594</latitude>
-      <longitude>82.641637</longitude>
-    </location>
-    <sales-agent>
-      <phone />
-      <category>владелец</category>
-      <agency-id />
-      <url />
-    </sales-agent>
-    <price>
-      <value>15700000</value>
-      <currency>KZT</currency>
-    </price>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/98/98c4fdb9-c17f-4b71-b534-2246ab012146/1-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/98/98c4fdb9-c17f-4b71-b534-2246ab012146/2-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/98/98c4fdb9-c17f-4b71-b534-2246ab012146/3-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/98/98c4fdb9-c17f-4b71-b534-2246ab012146/4-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/98/98c4fdb9-c17f-4b71-b534-2246ab012146/5-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/98/98c4fdb9-c17f-4b71-b534-2246ab012146/6-full.jpg</image>
-    <description>панельный дом, 1965 г.п., потолки 2.5м., Светлая и тёплая 2-комнатная квартира с балконом на 4 этаже после свежего ремонта. Удобный район с развитой инфраструктурой: рядом магазин «Волна», школа № 35, детский сад и поликлиника. Просьба к риелторам не звонить и не писать. Торг есть</description>
-    <area>
-      <value>45.7</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>2</rooms>
-    <floor>4</floor>
-    <floors-total>5</floors-total>
-    <building-type>панельный</building-type>
-    <ceiling-height>2.5</ceiling-height>
-    <built-year>1965</built-year>
   </offer>
   <offer internal-id="1018029163">
     <type>продажа</type>

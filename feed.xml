@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-25T11:46:55+03:00</generation-date>
+  <generation-date>2026-12-25T11:51:57+03:00</generation-date>
   <offer internal-id="20803557">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -2429,7 +2429,7 @@
     <category>квартира</category>
     <url>https://krisha.kz/a/show/673306213</url>
     <newobject-id />
-    <last-update-date>2026-12-25T10:16:03+03:00</last-update-date>
+    <last-update-date>2026-12-25T11:49:48+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -32010,55 +32010,6 @@ S квартиры =47м2.
     <floors-total>5</floors-total>
     <building-type>кирпичный</building-type>
     <built-year>1978</built-year>
-    <floor-covering>линолеум</floor-covering>
-  </offer>
-  <offer internal-id="1004225994">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <url>https://krisha.kz/a/show/1004225994</url>
-    <newobject-id />
-    <last-update-date>2026-12-21T19:42:37+03:00</last-update-date>
-    <location>
-      <country>Казахстан</country>
-      <region>Восточно-Казахстанская область</region>
-      <locality-name>Усть-Каменогорск</locality-name>
-      <address>Аль-Фараби, 26</address>
-      <latitude>49.889523</latitude>
-      <longitude>82.600827</longitude>
-    </location>
-    <sales-agent>
-      <phone />
-      <category>владелец</category>
-      <agency-id />
-      <url />
-    </sales-agent>
-    <price>
-      <value>16500000</value>
-      <currency>KZT</currency>
-    </price>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/97/9785078f-5337-4465-88fc-2323bd330759/1-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/97/9785078f-5337-4465-88fc-2323bd330759/2-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/97/9785078f-5337-4465-88fc-2323bd330759/3-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/97/9785078f-5337-4465-88fc-2323bd330759/4-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/97/9785078f-5337-4465-88fc-2323bd330759/5-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/97/9785078f-5337-4465-88fc-2323bd330759/6-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/97/9785078f-5337-4465-88fc-2323bd330759/7-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/97/9785078f-5337-4465-88fc-2323bd330759/8-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/97/9785078f-5337-4465-88fc-2323bd330759/9-full.jpg</image>
-    <description>В залоге , монолитный дом, 2021 г.п., потолки 2.5м., санузел совмещенный, телефон: есть возможность подключения, интернет проводной, меблирована частично, Квартира новая, рядом школа, детский сад. Остановка в шаговой доступности. Есть парковочные места, рядом больница ЦМИР, парки</description>
-    <area>
-      <value>41</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>1</rooms>
-    <bathroom-unit>совмещенный</bathroom-unit>
-    <floor>3</floor>
-    <floors-total>9</floors-total>
-    <building-type>монолит</building-type>
-    <balcony>балкон</balcony>
-    <ceiling-height>2.5</ceiling-height>
-    <built-year>2021</built-year>
     <floor-covering>линолеум</floor-covering>
   </offer>
   <offer internal-id="1004239986">
@@ -123956,7 +123907,7 @@ AB Residence — это не просто квартира, а инвестиц�
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1017922412</url>
     <newobject-id />
-    <last-update-date>2026-12-24T01:01:42+03:00</last-update-date>
+    <last-update-date>2026-12-25T11:49:04+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -124087,7 +124038,7 @@ AB Residence — это не просто квартира, а инвестиц�
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1017933016</url>
     <newobject-id />
-    <last-update-date>2026-12-23T12:53:25+03:00</last-update-date>
+    <last-update-date>2026-12-25T11:51:14+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -124103,7 +124054,7 @@ AB Residence — это не просто квартира, а инвестиц�
       <url />
     </sales-agent>
     <price>
-      <value>18900000</value>
+      <value>18000000</value>
       <currency>KZT</currency>
     </price>
     <image>https://kzala2-photos-kr.kcdn.kz/webp/3c/3cf013d2-560e-49c1-afa5-2fdb9504250d/1-full.jpg</image>

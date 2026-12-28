@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-28T07:53:28+03:00</generation-date>
+  <generation-date>2026-12-28T07:59:15+03:00</generation-date>
   <offer internal-id="20803557">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -2426,7 +2426,7 @@
     <category>квартира</category>
     <url>https://krisha.kz/a/show/672490018</url>
     <newobject-id />
-    <last-update-date>2026-12-23T05:09:56+03:00</last-update-date>
+    <last-update-date>2026-12-28T07:59:15+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -43244,7 +43244,7 @@ S квартиры =47м2.
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1008622027</url>
     <newobject-id />
-    <last-update-date>2026-12-23T05:04:53+03:00</last-update-date>
+    <last-update-date>2026-12-28T07:54:11+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -66070,7 +66070,7 @@ P.S. Риэлторов и агентства прошу не утруждать
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1013236588</url>
     <newobject-id />
-    <last-update-date>2026-12-23T05:06:19+03:00</last-update-date>
+    <last-update-date>2026-12-28T07:55:38+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -76293,7 +76293,7 @@ P.S. Риэлторов и агентства прошу не утруждать
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1014578254</url>
     <newobject-id />
-    <last-update-date>2026-12-23T05:07:02+03:00</last-update-date>
+    <last-update-date>2026-12-28T07:56:21+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -76312,12 +76312,12 @@ P.S. Риэлторов и агентства прошу не утруждать
       <value>23000000</value>
       <currency>KZT</currency>
     </price>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/cc/cc3a2115-f98e-4658-81db-41b149c8bff3/3-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/cc/cc3a2115-f98e-4658-81db-41b149c8bff3/14-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/cc/cc3a2115-f98e-4658-81db-41b149c8bff3/4-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/cc/cc3a2115-f98e-4658-81db-41b149c8bff3/12-full.jpg</image>
     <image>https://kzala2-photos-kr.kcdn.kz/webp/cc/cc3a2115-f98e-4658-81db-41b149c8bff3/1-full.jpg</image>
     <image>https://kzala2-photos-kr.kcdn.kz/webp/cc/cc3a2115-f98e-4658-81db-41b149c8bff3/2-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/cc/cc3a2115-f98e-4658-81db-41b149c8bff3/3-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/cc/cc3a2115-f98e-4658-81db-41b149c8bff3/14-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/cc/cc3a2115-f98e-4658-81db-41b149c8bff3/12-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/cc/cc3a2115-f98e-4658-81db-41b149c8bff3/4-full.jpg</image>
     <image>https://kzala2-photos-kr.kcdn.kz/webp/cc/cc3a2115-f98e-4658-81db-41b149c8bff3/15-full.jpg</image>
     <image>https://kzala2-photos-kr.kcdn.kz/webp/cc/cc3a2115-f98e-4658-81db-41b149c8bff3/17-full.jpg</image>
     <image>https://kzala2-photos-kr.kcdn.kz/webp/cc/cc3a2115-f98e-4658-81db-41b149c8bff3/19-full.jpg</image>
@@ -79502,94 +79502,6 @@ P.S. Риэлторов и агентства прошу не утруждать
     <balcony>лоджия</balcony>
     <ceiling-height>2.5</ceiling-height>
     <built-year>2020</built-year>
-    <floor-covering>линолеум</floor-covering>
-  </offer>
-  <offer internal-id="1014890750">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <url>https://krisha.kz/a/show/1014890750</url>
-    <newobject-id />
-    <last-update-date>2026-12-23T05:08:29+03:00</last-update-date>
-    <location>
-      <country>Казахстан</country>
-      <region>Восточно-Казахстанская область</region>
-      <locality-name>Усть-Каменогорск</locality-name>
-      <address>Бульвар Гагарина, 32</address>
-      <latitude>49.966928</latitude>
-      <longitude>82.575944</longitude>
-    </location>
-    <sales-agent>
-      <phone />
-      <category>владелец</category>
-      <agency-id />
-      <url />
-    </sales-agent>
-    <price>
-      <value>15100000</value>
-      <currency>KZT</currency>
-    </price>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a4442e89-3018-4893-af61-ea32aa13b0c8/1-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a4442e89-3018-4893-af61-ea32aa13b0c8/2-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a4442e89-3018-4893-af61-ea32aa13b0c8/3-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a4442e89-3018-4893-af61-ea32aa13b0c8/4-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a4442e89-3018-4893-af61-ea32aa13b0c8/5-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a4442e89-3018-4893-af61-ea32aa13b0c8/6-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a4442e89-3018-4893-af61-ea32aa13b0c8/7-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a4442e89-3018-4893-af61-ea32aa13b0c8/8-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a4442e89-3018-4893-af61-ea32aa13b0c8/9-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a4442e89-3018-4893-af61-ea32aa13b0c8/10-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a4442e89-3018-4893-af61-ea32aa13b0c8/11-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a4442e89-3018-4893-af61-ea32aa13b0c8/12-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a4442e89-3018-4893-af61-ea32aa13b0c8/13-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a4442e89-3018-4893-af61-ea32aa13b0c8/14-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a4442e89-3018-4893-af61-ea32aa13b0c8/15-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a4442e89-3018-4893-af61-ea32aa13b0c8/16-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a4442e89-3018-4893-af61-ea32aa13b0c8/17-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/a4/a4442e89-3018-4893-af61-ea32aa13b0c8/18-full.jpg</image>
-    <description>Улучшенная, кухня-студия.
-
-Отличный вариант для жизни или сдачи в аренду!
-
-Бульвар Гагарина, 32
-
-Площадь — 35, 5 м²
-Жилая комната — 17, 5 м²
-Кухня — 7 м²
-Балкон
-5 этаж из 6
-Дом 1984 года постройки
-
-Главное преимущество — шикарная локация!
-
-Остановка — рядом с домом
-Магазин Mango — рядом
-Университеты — в шаговой доступности
-Ивушка
-Парк Самал — рядом для прогулок и отдыха
-
-Мебель остаётся, поэтому можно сразу заехать и жить или сдавать квартиру без дополнительных больших затрат.
-
-Удобный район
-Развитая инфраструктура
-Всё необходимое рядом
-Хороший вариант для студентов, молодой семьи или под аренду
-
-Звоните/пишите для просмотра!
-
-Квартира в отличном месте</description>
-    <area>
-      <value>35.5</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>1</rooms>
-    <bathroom-unit>совмещенный</bathroom-unit>
-    <floor>5</floor>
-    <floors-total>6</floors-total>
-    <building-type>панельный</building-type>
-    <balcony>балкон</balcony>
-    <ceiling-height>2.5</ceiling-height>
-    <built-year>1984</built-year>
     <floor-covering>линолеум</floor-covering>
   </offer>
   <offer internal-id="1014906132">
@@ -93717,7 +93629,7 @@ AB Residence — это не просто квартира, а инвестиц�
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1016095122</url>
     <newobject-id />
-    <last-update-date>2026-12-23T05:09:12+03:00</last-update-date>
+    <last-update-date>2026-12-28T07:58:31+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>

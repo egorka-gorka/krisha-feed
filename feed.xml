@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-28T06:02:23+03:00</generation-date>
+  <generation-date>2026-12-28T06:07:25+03:00</generation-date>
   <offer internal-id="20803557">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -52660,6 +52660,66 @@ P.S. Риэлторов и агентства прошу не утруждать
     <ceiling-height>3</ceiling-height>
     <built-year>1972</built-year>
     <floor-covering>линолеум</floor-covering>
+  </offer>
+  <offer internal-id="1010914921">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1010914921</url>
+    <newobject-id />
+    <last-update-date>2026-12-28T06:04:31+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Михаэлиса, 18/1</address>
+      <latitude>49.967316</latitude>
+      <longitude>82.606558</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>18000000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/b4/b432da12-b510-4cf4-a20c-7a1cb2e9ffe2/1-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/b4/b432da12-b510-4cf4-a20c-7a1cb2e9ffe2/2-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/b4/b432da12-b510-4cf4-a20c-7a1cb2e9ffe2/3-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/b4/b432da12-b510-4cf4-a20c-7a1cb2e9ffe2/4-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/b4/b432da12-b510-4cf4-a20c-7a1cb2e9ffe2/5-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/b4/b432da12-b510-4cf4-a20c-7a1cb2e9ffe2/6-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/b4/b432da12-b510-4cf4-a20c-7a1cb2e9ffe2/7-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/b4/b432da12-b510-4cf4-a20c-7a1cb2e9ffe2/8-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/b4/b432da12-b510-4cf4-a20c-7a1cb2e9ffe2/9-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/b4/b432da12-b510-4cf4-a20c-7a1cb2e9ffe2/10-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/b4/b432da12-b510-4cf4-a20c-7a1cb2e9ffe2/11-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/b4/b432da12-b510-4cf4-a20c-7a1cb2e9ffe2/12-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/b4/b432da12-b510-4cf4-a20c-7a1cb2e9ffe2/13-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/b4/b432da12-b510-4cf4-a20c-7a1cb2e9ffe2/14-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/b4/b432da12-b510-4cf4-a20c-7a1cb2e9ffe2/15-full.jpg</image>
+    <description>Срочно!Продам квартиру светлую и теплую в хорошем районе. Удобная планировка. В квартире сделан аккуратный ремонт.
+Преимущества: пластиковые окна, хорошие соседи, есть балкон, удобный этаж, чистый подъезд.
+Рядом находятся школы и садики …больница, рынок и торговые дома!
+Улица не шумная и все находится в шаговой доступности !
+Двор - есть парковка и детская площадка.
+Прошу риэлторов не беспокоить!
+Подходит под ипотеку (Отбасы Банк и др)</description>
+    <area>
+      <value>44.5</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <bathroom-unit>совмещенный</bathroom-unit>
+    <floor>3</floor>
+    <floors-total>5</floors-total>
+    <building-type>панельный</building-type>
+    <balcony>балкон</balcony>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>1977</built-year>
   </offer>
   <offer internal-id="1010917038">
     <type>продажа</type>
@@ -129628,7 +129688,7 @@ AB Residence — это не просто квартира, а инвестиц�
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1018076638</url>
     <newobject-id />
-    <last-update-date>2026-12-25T20:55:30+03:00</last-update-date>
+    <last-update-date>2026-12-28T06:07:25+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>

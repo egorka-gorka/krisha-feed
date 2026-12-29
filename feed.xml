@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-29T12:13:35+03:00</generation-date>
+  <generation-date>2026-12-29T12:15:45+03:00</generation-date>
   <offer internal-id="20803557">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -51292,6 +51292,63 @@ S квартиры =47м2.
     <floors-total>5</floors-total>
     <built-year>1986</built-year>
     <floor-covering>линолеум</floor-covering>
+  </offer>
+  <offer internal-id="1010442697">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1010442697</url>
+    <newobject-id />
+    <last-update-date>2026-12-29T12:14:19+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Славского, 64/1</address>
+      <latitude>49.948168</latitude>
+      <longitude>82.590532</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>83000000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/52/52a059ec-865f-4348-b9d5-5231576235e1/1-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/52/52a059ec-865f-4348-b9d5-5231576235e1/2-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/52/52a059ec-865f-4348-b9d5-5231576235e1/3-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/52/52a059ec-865f-4348-b9d5-5231576235e1/4-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/52/52a059ec-865f-4348-b9d5-5231576235e1/5-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/52/52a059ec-865f-4348-b9d5-5231576235e1/6-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/52/52a059ec-865f-4348-b9d5-5231576235e1/7-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/52/52a059ec-865f-4348-b9d5-5231576235e1/8-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/52/52a059ec-865f-4348-b9d5-5231576235e1/9-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/52/52a059ec-865f-4348-b9d5-5231576235e1/10-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/52/52a059ec-865f-4348-b9d5-5231576235e1/11-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/52/52a059ec-865f-4348-b9d5-5231576235e1/12-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/52/52a059ec-865f-4348-b9d5-5231576235e1/13-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/52/52a059ec-865f-4348-b9d5-5231576235e1/15-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/52/52a059ec-865f-4348-b9d5-5231576235e1/16-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/52/52a059ec-865f-4348-b9d5-5231576235e1/17-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/52/52a059ec-865f-4348-b9d5-5231576235e1/18-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/52/52a059ec-865f-4348-b9d5-5231576235e1/19-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/52/52a059ec-865f-4348-b9d5-5231576235e1/20-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/52/52a059ec-865f-4348-b9d5-5231576235e1/21-full.jpg</image>
+    <description>кирпичный дом, 2006 г.п., потолки 2.7м., Хорошая уютная квартира, с хорошим ремонтом, в хорошем районе. Обмен на дом в большом приоритете!</description>
+    <area>
+      <value>119</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>3</rooms>
+    <floor>5</floor>
+    <floors-total>12</floors-total>
+    <building-type>кирпичный</building-type>
+    <ceiling-height>2.7</ceiling-height>
+    <built-year>2006</built-year>
   </offer>
   <offer internal-id="1010447610">
     <type>продажа</type>
@@ -122153,7 +122210,7 @@ AB Residence — это не просто квартира, а инвестиц�
     <category>квартира</category>
     <url>https://krisha.kz/a/show/1017773212</url>
     <newobject-id />
-    <last-update-date>2026-12-23T12:57:03+03:00</last-update-date>
+    <last-update-date>2026-12-29T12:15:02+03:00</last-update-date>
     <location>
       <country>Казахстан</country>
       <region>Восточно-Казахстанская область</region>
@@ -122172,22 +122229,22 @@ AB Residence — это не просто квартира, а инвестиц�
       <value>15200000</value>
       <currency>KZT</currency>
     </price>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/93/93e204ee-f596-4872-ae1f-15bd20b93b44/1-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/93/93e204ee-f596-4872-ae1f-15bd20b93b44/2-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/93/93e204ee-f596-4872-ae1f-15bd20b93b44/3-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/93/93e204ee-f596-4872-ae1f-15bd20b93b44/4-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/93/93e204ee-f596-4872-ae1f-15bd20b93b44/5-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/93/93e204ee-f596-4872-ae1f-15bd20b93b44/6-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/93/93e204ee-f596-4872-ae1f-15bd20b93b44/7-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/93/93e204ee-f596-4872-ae1f-15bd20b93b44/8-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/93/93e204ee-f596-4872-ae1f-15bd20b93b44/9-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/93/93e204ee-f596-4872-ae1f-15bd20b93b44/10-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/93/93e204ee-f596-4872-ae1f-15bd20b93b44/11-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/93/93e204ee-f596-4872-ae1f-15bd20b93b44/12-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/93/93e204ee-f596-4872-ae1f-15bd20b93b44/13-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/93/93e204ee-f596-4872-ae1f-15bd20b93b44/14-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/93/93e204ee-f596-4872-ae1f-15bd20b93b44/15-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/93/93e204ee-f596-4872-ae1f-15bd20b93b44/16-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/93/93e204ee-f596-4872-ae1f-15bd20b93b44/1-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/93/93e204ee-f596-4872-ae1f-15bd20b93b44/2-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/93/93e204ee-f596-4872-ae1f-15bd20b93b44/3-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/93/93e204ee-f596-4872-ae1f-15bd20b93b44/4-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/93/93e204ee-f596-4872-ae1f-15bd20b93b44/5-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/93/93e204ee-f596-4872-ae1f-15bd20b93b44/6-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/93/93e204ee-f596-4872-ae1f-15bd20b93b44/7-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/93/93e204ee-f596-4872-ae1f-15bd20b93b44/8-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/93/93e204ee-f596-4872-ae1f-15bd20b93b44/9-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/93/93e204ee-f596-4872-ae1f-15bd20b93b44/10-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/93/93e204ee-f596-4872-ae1f-15bd20b93b44/11-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/93/93e204ee-f596-4872-ae1f-15bd20b93b44/12-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/93/93e204ee-f596-4872-ae1f-15bd20b93b44/13-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/93/93e204ee-f596-4872-ae1f-15bd20b93b44/14-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/93/93e204ee-f596-4872-ae1f-15bd20b93b44/15-full.jpg</image>
+    <image>https://alaps-photos-kr.kcdn.kz/webp/93/93e204ee-f596-4872-ae1f-15bd20b93b44/16-full.jpg</image>
     <renovation>требует ремонта</renovation>
     <description>Не угловая, улучшенная, комнаты изолированы, кладовка, счётчики, тихий двор.
 
@@ -122205,51 +122262,6 @@ AB Residence — это не просто квартира, а инвестиц�
     <building-type>кирпичный</building-type>
     <balcony>лоджия</balcony>
     <built-year>1981</built-year>
-  </offer>
-  <offer internal-id="1017773369">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <url>https://krisha.kz/a/show/1017773369</url>
-    <newobject-id />
-    <last-update-date>2026-12-23T07:27:55+03:00</last-update-date>
-    <location>
-      <country>Казахстан</country>
-      <region>Восточно-Казахстанская область</region>
-      <locality-name>Усть-Каменогорск</locality-name>
-      <address>Абая, 16</address>
-      <latitude>49.963156574854</latitude>
-      <longitude>82.615685</longitude>
-    </location>
-    <sales-agent>
-      <phone />
-      <category>владелец</category>
-      <agency-id />
-      <url />
-    </sales-agent>
-    <price>
-      <value>12800000</value>
-      <currency>KZT</currency>
-    </price>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/8d/8d0a0746-9a57-42a0-aaea-b459e66ef00b/1-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/8d/8d0a0746-9a57-42a0-aaea-b459e66ef00b/2-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/8d/8d0a0746-9a57-42a0-aaea-b459e66ef00b/3-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/8d/8d0a0746-9a57-42a0-aaea-b459e66ef00b/4-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/8d/8d0a0746-9a57-42a0-aaea-b459e66ef00b/5-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/8d/8d0a0746-9a57-42a0-aaea-b459e66ef00b/6-full.jpg</image>
-    <image>https://kzala2-photos-kr.kcdn.kz/webp/8d/8d0a0746-9a57-42a0-aaea-b459e66ef00b/7-full.jpg</image>
-    <description>кирпичный дом, 1980 г.п., санузел раздельный, телефон: нет, интернет через TV кабель, меблирована полностью, Квартира находится в очень удобном месте всё рядом оп автовокзал школа базар больница свежий ремонт квартира с мебелью остается торг минимальный под ипотеку подойдёт в любом банке</description>
-    <area>
-      <value>34</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>1</rooms>
-    <bathroom-unit>раздельный</bathroom-unit>
-    <floor>2</floor>
-    <floors-total>9</floors-total>
-    <building-type>кирпичный</building-type>
-    <built-year>1980</built-year>
-    <floor-covering>линолеум</floor-covering>
   </offer>
   <offer internal-id="1017775953">
     <type>продажа</type>

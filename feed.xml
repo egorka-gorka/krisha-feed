@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-30T13:05:31+03:00</generation-date>
+  <generation-date>2026-12-30T13:06:15+03:00</generation-date>
   <offer internal-id="20803557">
     <type>продажа</type>
     <property-type>жилая</property-type>
@@ -30860,6 +30860,49 @@ S квартиры =47м2.
     <ceiling-height>2.5</ceiling-height>
     <built-year>1992</built-year>
     <floor-covering>линолеум</floor-covering>
+  </offer>
+  <offer internal-id="1003271387">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://krisha.kz/a/show/1003271387</url>
+    <newobject-id />
+    <last-update-date>2026-12-30T13:06:15+03:00</last-update-date>
+    <location>
+      <country>Казахстан</country>
+      <region>Восточно-Казахстанская область</region>
+      <locality-name>Усть-Каменогорск</locality-name>
+      <address>Егорова, 2/3</address>
+      <latitude>50.027626</latitude>
+      <longitude>82.740874</longitude>
+    </location>
+    <sales-agent>
+      <phone />
+      <category>владелец</category>
+      <agency-id />
+      <url />
+    </sales-agent>
+    <price>
+      <value>25000000</value>
+      <currency>KZT</currency>
+    </price>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/5f/5f136e32-1b8a-48f4-810e-67c0e150e8e2/1-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/5f/5f136e32-1b8a-48f4-810e-67c0e150e8e2/2-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/5f/5f136e32-1b8a-48f4-810e-67c0e150e8e2/3-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/5f/5f136e32-1b8a-48f4-810e-67c0e150e8e2/4-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/5f/5f136e32-1b8a-48f4-810e-67c0e150e8e2/5-full.jpg</image>
+    <image>https://kzala2-photos-kr.kcdn.kz/webp/5f/5f136e32-1b8a-48f4-810e-67c0e150e8e2/6-full.jpg</image>
+    <description>В залоге , панельный дом, 1985 г.п., потолки 2.5м</description>
+    <area>
+      <value>70</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>3</rooms>
+    <floor>2</floor>
+    <floors-total>5</floors-total>
+    <building-type>панельный</building-type>
+    <ceiling-height>2.5</ceiling-height>
+    <built-year>1985</built-year>
   </offer>
   <offer internal-id="1003283675">
     <type>продажа</type>
